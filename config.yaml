@@ -1,0 +1,54 @@
+project:
+  name: who_outbreak_tracker
+  twist: "Window: 2020-01-01 .. today (UTC); focus diseases: cholera, measles, dengue, mpox"
+
+paths:
+  raw: data/raw
+  pages: data/raw/pages
+  interim: data/interim
+  rejected: data/rejected
+  final: data/final
+  reports: reports
+  figures: reports/figures
+  logs: logs
+  lookups: lookups
+
+scraper:
+  mode: html            # html = scrape listing pages | json = WHO's JSON endpoint behind the page
+  base_url: https://www.who.int/emergencies/disease-outbreak-news
+  page_url_template: "{base}?page={n}"     # VERIFY in browser: click "next page" and copy the URL pattern
+  json_api_url: https://www.who.int/api/news/diseaseoutbreaknews
+  item_base_url: https://www.who.int/emergencies/disease-outbreak-news/item/
+  user_agent: "CourseProject/1.0 (solo student; yousifmamdouh697@gmail.com)"
+  delay_seconds: 2
+  max_pages: 80
+  max_article_fetches: 5   # cap on article-page fetches when filling missing dates;
+                           # ALL discovered article pages are visited and cached regardless,
+                           # this limit only bounds how many dates we look up per run
+
+api:
+  timeout: 30
+  max_retries: 5
+  backoff_base: 2
+
+worldbank:
+  url: https://api.worldbank.org/v2/country
+  per_page: 100
+  population_indicator: SP.POP.TOTL   # World Bank indicator for total population
+
+gho:
+  countries_url: https://ghoapi.azureedge.net/api/DIMENSION/COUNTRY/DimensionValues
+  # A second GHO endpoint: an indicator queried with OData $filter on TimeDim and $select,
+  # demonstrating the GHO API beyond the country dimension (years + filtering syntax).
+  # MORT_100 = Number of deaths in children aged <5 years, by cause (works with TimeDim/SpatialDim)
+  indicator_url: https://ghoapi.azureedge.net/api/MORT_100
+  indicator_year_from: 2020
+  indicator_year_to: 2024
+
+window:
+  start: "2020-01-01"
+  end: today
+
+date_formats: ["%d %B %Y", "ISO8601"]   # tried in this order, explicit formats only
+diseases_focus: [cholera, measles, dengue, mpox]
+fuzzy_threshold: 90
