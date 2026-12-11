@@ -1,0 +1,333 @@
+country_code,iso_year,iso_week,week_start_utc,reports_cholera,reports_measles,reports_dengue,reports_mpox,reports_other,total_reports,item_ids,country_name,iso2,region,income_level,population,population_year,country_in_wb
+AFG,2022,6,2022-02-07,0,1,0,0,0,1,measles-afghanistan,Afghanistan,AF,"Middle East, North Africa, Afghanistan & Pakistan",Low income,43844111,2025,True
+AGO,2025,13,2025-03-24,1,0,0,0,0,1,2025-DON562,Angola,AO,Sub-Saharan Africa ,Lower middle income,39040039,2025,True
+ARE,2020,2,2020-01-06,0,0,0,0,1,1,2020-DON231,United Arab Emirates,AE,"Middle East, North Africa, Afghanistan & Pakistan",High income,11513149,2025,True
+ARE,2020,5,2020-01-27,0,0,0,0,1,1,2020-DON239,United Arab Emirates,AE,"Middle East, North Africa, Afghanistan & Pakistan",High income,11513149,2025,True
+ARE,2021,11,2021-03-15,0,0,0,0,1,1,2021-DON314,United Arab Emirates,AE,"Middle East, North Africa, Afghanistan & Pakistan",High income,11513149,2025,True
+ARE,2021,50,2021-12-13,0,0,0,0,1,1,middle-east-respiratory-syndrome-coronavirus-(mers-cov)-united-arab-emirates,United Arab Emirates,AE,"Middle East, North Africa, Afghanistan & Pakistan",High income,11513149,2025,True
+ARE,2023,30,2023-07-24,0,0,0,0,1,1,2023-DON478,United Arab Emirates,AE,"Middle East, North Africa, Afghanistan & Pakistan",High income,11513149,2025,True
+ARG,2022,36,2022-09-05,0,0,0,0,1,1,2022-DON407,Argentina,AR,Latin America & Caribbean ,Upper middle income,45851378,2025,True
+ARG,2023,52,2023-12-25,0,0,0,0,1,1,2023-DON499,Argentina,AR,Latin America & Caribbean ,Upper middle income,45851378,2025,True
+AUS,2022,17,2022-04-25,0,0,0,0,1,1,2022-DON365,Australia,AU,East Asia & Pacific,High income,27614411,2025,True
+AUS,2024,23,2024-06-03,0,0,0,0,1,1,2024-DON519,Australia,AU,East Asia & Pacific,High income,27614411,2025,True
+BDI,2020,19,2020-05-04,0,1,0,0,0,1,2020-DON264,Burundi,BI,Sub-Saharan Africa ,Low income,14390003,2025,True
+BDI,2023,16,2023-04-17,0,0,0,0,1,1,2023-DON457,Burundi,BI,Sub-Saharan Africa ,Low income,14390003,2025,True
+BEN,2022,4,2022-01-24,1,0,0,0,0,1,cholera-benin,Benin,BJ,Sub-Saharan Africa ,Lower middle income,14814460,2025,True
+BFA,2020,48,2020-11-23,0,0,0,0,1,1,2020-DON300,Burkina Faso,BF,Sub-Saharan Africa ,Low income,24074580,2025,True
+BGD,2022,31,2022-08-01,0,0,1,0,0,1,2022-DON401,Bangladesh,BD,South Asia,Lower middle income,175686899,2025,True
+BGD,2022,48,2022-11-28,0,0,1,0,0,1,2022-DON424,Bangladesh,BD,South Asia,Lower middle income,175686899,2025,True
+BGD,2023,7,2023-02-13,0,0,0,0,1,1,2023-DON442,Bangladesh,BD,South Asia,Lower middle income,175686899,2025,True
+BGD,2023,32,2023-08-07,0,0,1,0,0,1,2023-DON481,Bangladesh,BD,South Asia,Lower middle income,175686899,2025,True
+BGD,2024,9,2024-02-26,0,0,0,0,1,1,2024-DON508,Bangladesh,BD,South Asia,Lower middle income,175686899,2025,True
+BGD,2025,38,2025-09-15,0,0,0,0,1,1,2025-DON582,Bangladesh,BD,South Asia,Lower middle income,175686899,2025,True
+BGD,2026,6,2026-02-02,0,0,0,0,1,1,2026-DON594,Bangladesh,BD,South Asia,Lower middle income,175686899,2025,True
+BGD,2026,17,2026-04-20,0,1,0,0,0,1,2026-DON598,Bangladesh,BD,South Asia,Lower middle income,175686899,2025,True
+BRA,2020,28,2020-07-06,0,0,0,0,1,1,influenza-a(h1n2)-variant-virus-brazil,Brazil,BR,Latin America & Caribbean ,Upper middle income,212812405,2025,True
+BRA,2021,1,2021-01-04,0,0,0,0,1,1,2021-DON306,Brazil,BR,Latin America & Caribbean ,Upper middle income,212812405,2025,True
+BRA,2023,24,2023-06-12,0,0,0,0,1,1,2023-DON473,Brazil,BR,Latin America & Caribbean ,Upper middle income,212812405,2025,True
+BRB,2024,40,2024-09-30,0,0,0,0,1,1,2024-DON538,Barbados,BB,Latin America & Caribbean ,High income,282623,2025,True
+CAF,2020,10,2020-03-02,0,1,0,0,0,1,2020-DON246,Central African Republic,CF,Sub-Saharan Africa ,Low income,5513282,2025,True
+CHE,2026,47,2026-11-16,0,0,0,0,1,1,2026-DON627,Switzerland,CH,Europe & Central Asia,High income,9092436,2025,True
+CHL,2020,8,2020-02-17,0,0,1,0,0,1,2020-DON250,Chile,CL,Latin America & Caribbean ,High income,19859921,2025,True
+CHL,2023,14,2023-04-03,0,0,0,0,1,1,2023-DON453,Chile,CL,Latin America & Caribbean ,High income,19859921,2025,True
+CHL,2023,16,2023-04-17,0,0,0,0,1,1,2023-DON461,Chile,CL,Latin America & Caribbean ,High income,19859921,2025,True
+CHL,2023,34,2023-08-21,0,1,0,0,0,1,2023-DON483,Chile,CL,Latin America & Caribbean ,High income,19859921,2025,True
+CHN,2020,1,2019-12-30,0,0,0,0,1,1,2020-DON229,China,CN,East Asia & Pacific,Upper middle income,1406585000,2025,True
+CHN,2020,2,2020-01-06,0,0,0,0,1,1,2020-DON233,China,CN,East Asia & Pacific,Upper middle income,1406585000,2025,True
+CHN,2021,23,2021-06-07,0,0,0,0,1,1,human-infection-with-avian-influenza-a(h10n3)-china,China,CN,East Asia & Pacific,Upper middle income,1406585000,2025,True
+CHN,2022,19,2022-05-09,0,0,0,0,1,1,2022-DON378,China,CN,East Asia & Pacific,Upper middle income,1406585000,2025,True
+CHN,2023,47,2023-11-20,0,0,0,0,1,1,2023-DON494,China,CN,East Asia & Pacific,Upper middle income,1406585000,2025,True
+CMR,2021,50,2021-12-13,1,0,0,0,0,1,cholera-cameroon,Cameroon,CM,Sub-Saharan Africa ,Lower middle income,29879337,2025,True
+CMR,2022,20,2022-05-16,1,0,0,0,0,1,2022-DON374,Cameroon,CM,Sub-Saharan Africa ,Lower middle income,29879337,2025,True
+COD,2020,1,2019-12-30,0,0,0,0,1,1,2020-DON228,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,2,2020-01-06,0,0,0,0,1,1,2020-DON230,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,4,2020-01-20,0,0,0,0,1,1,2020-DON241,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,5,2020-01-27,0,0,0,0,1,1,2020-DON242,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,6,2020-02-03,0,0,0,0,1,1,2020-DON243,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,7,2020-02-10,0,0,0,0,1,1,2020-DON244,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,8,2020-02-17,0,0,0,0,1,1,2020-DON248,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,9,2020-02-24,0,0,0,0,1,1,2020-DON252,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,10,2020-03-02,0,0,0,0,1,1,2020-DON253,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,11,2020-03-09,0,0,0,0,1,1,2020-DON255,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,12,2020-03-16,0,0,0,0,1,1,2020-DON258,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,13,2020-03-23,0,0,0,0,1,1,2020-DON259,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,14,2020-03-30,0,0,0,0,1,1,2020-DON260,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,15,2020-04-06,0,0,0,0,1,1,2020-DON266,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,16,2020-04-13,0,0,0,0,1,1,2020-DON268,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,17,2020-04-20,0,0,0,0,1,1,2020-DON269,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,18,2020-04-27,0,0,0,0,1,1,2020-DON271,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,19,2020-05-04,0,0,0,0,1,1,2020-DON272,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,20,2020-05-11,0,0,0,0,1,1,2020-DON274,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,21,2020-05-18,0,0,0,0,1,1,2020-DON275,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,22,2020-05-25,0,0,0,0,1,1,2020-DON276,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,23,2020-06-01,0,0,0,0,2,2,2020-DON277|2020-DON278,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,24,2020-06-08,0,0,0,0,1,1,2020-DON281,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,25,2020-06-15,0,0,0,0,1,1,2020-DON283,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,26,2020-06-22,0,0,0,0,1,1,2020-DON284,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,30,2020-07-20,0,0,0,0,1,1,plague-democratic-republic-of-the-congo,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,36,2020-08-31,0,0,0,0,1,1,ebola-virus-disease-democratic-republic-of-the-congo,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,40,2020-09-28,0,0,0,1,0,1,monkeypox-democratic-republic-of-the-congo,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2020,47,2020-11-16,0,0,0,0,1,1,ebola-virus-disease-democratic-republic-of-the-congo-draft,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2021,6,2021-02-08,0,0,0,0,1,1,2021-DON310,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2021,18,2021-05-03,0,0,0,0,1,1,2021-DON325,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2021,38,2021-09-20,0,0,0,0,1,1,2021-DON334,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2021,40,2021-10-04,0,0,0,0,1,1,ebola-virus-disease-democratic-republic-of-the-congo_1,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2021,50,2021-12-13,0,0,0,0,1,1,2021-DON351,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2022,17,2022-04-25,0,0,0,0,1,1,2022-DON377,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2022,27,2022-07-04,0,0,0,0,1,1,2022-DON398,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2022,34,2022-08-22,0,0,0,0,1,1,2022-DON404,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2022,39,2022-09-26,0,0,0,0,1,1,2022-DON411,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2023,6,2023-02-06,1,0,0,0,0,1,2023-DON441,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2023,47,2023-11-20,0,0,0,1,0,1,2023-DON493,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2024,24,2024-06-10,0,0,0,1,0,1,2024-DON522,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2024,49,2024-12-02,0,0,0,0,1,1,2024-DON546,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2024,52,2024-12-23,0,0,0,0,1,1,2024-DON547,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2025,10,2025-03-03,0,0,0,0,1,1,2025-DON557,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2025,36,2025-09-01,0,0,0,0,1,1,2025-DON580,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2025,49,2025-12-01,0,0,0,0,1,1,2025-DON589,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2026,20,2026-05-11,0,0,0,0,1,1,2026-DON602,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2026,21,2026-05-18,0,0,0,0,1,1,2026-DON603,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2026,22,2026-05-25,0,0,0,0,1,1,2026-DON605,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2026,24,2026-06-08,0,0,0,0,2,2,2026-DON606|2026-DON607,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2026,25,2026-06-15,0,0,0,0,1,1,2026-DON608,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2026,27,2026-06-29,0,0,0,0,1,1,2026-DON612,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2026,29,2026-07-13,0,0,0,0,1,1,2026-DON613,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2026,31,2026-07-27,0,0,0,0,1,1,2026-DON614,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2026,33,2026-08-10,0,0,0,0,1,1,2026-DON615,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2026,35,2026-08-24,0,0,0,0,1,1,2026-DON616,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2026,37,2026-09-07,0,0,0,0,1,1,2026-DON617,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2026,39,2026-09-21,0,0,0,0,1,1,2026-DON621,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2026,41,2026-10-05,0,0,0,0,1,1,2026-DON619,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2026,43,2026-10-19,0,0,0,0,1,1,2026-DON622,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2026,45,2026-11-02,0,0,0,0,1,1,2026-DON625,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2026,47,2026-11-16,0,0,0,0,1,1,2026-DON630,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COD,2026,49,2026-11-30,0,0,0,0,1,1,2026-DON632,"Congo, Dem. Rep.",CD,Sub-Saharan Africa ,Low income,112832473,2025,True
+COG,2023,38,2023-09-18,1,0,0,0,0,1,2023-DON488,"Congo, Rep.",CG,Sub-Saharan Africa ,Lower middle income,6484437,2025,True
+CUB,2024,24,2024-06-10,0,0,0,0,1,1,2024-DON521,Cuba,CU,Latin America & Caribbean ,Upper middle income,10937203,2025,True
+DEU,2022,20,2022-05-16,0,0,0,0,1,1,2022-DON384,Germany,DE,Europe & Central Asia,High income,83491249,2025,True
+DNK,2020,49,2020-11-30,0,0,0,0,1,1,2020-DON301,Denmark,DK,Europe & Central Asia,High income,6009169,2025,True
+DZA,2022,37,2022-09-12,0,0,0,0,1,1,2022-DON406,Algeria,DZ,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,47435312,2025,True
+ECU,2023,3,2023-01-16,0,0,0,0,1,1,2023-DON434,Ecuador,EC,Latin America & Caribbean ,Upper middle income,18289896,2025,True
+ESP,2022,44,2022-10-31,0,0,0,0,1,1,2022-DON420,Spain,ES,Europe & Central Asia,High income,49355143,2025,True
+ESP,2024,6,2024-02-05,0,0,0,0,1,1,2024-DON503,Spain,ES,Europe & Central Asia,High income,49355143,2025,True
+ETH,2020,17,2020-04-20,0,0,0,0,1,1,2020-DON263,Ethiopia,ET,Sub-Saharan Africa ,Low income,135472051,2025,True
+ETH,2020,22,2020-05-25,0,0,0,0,1,1,2020-DON273,Ethiopia,ET,Sub-Saharan Africa ,Low income,135472051,2025,True
+ETH,2023,18,2023-05-01,0,1,0,0,0,1,2023-DON460,Ethiopia,ET,Sub-Saharan Africa ,Low income,135472051,2025,True
+ETH,2024,44,2024-10-28,0,0,0,0,1,1,2024-DON542,Ethiopia,ET,Sub-Saharan Africa ,Low income,135472051,2025,True
+ETH,2025,47,2025-11-17,0,0,0,0,1,1,2025-DON585,Ethiopia,ET,Sub-Saharan Africa ,Low income,135472051,2025,True
+ETH,2026,5,2026-01-26,0,0,0,0,1,1,2026-DON592,Ethiopia,ET,Sub-Saharan Africa ,Low income,135472051,2025,True
+FRA,2020,17,2020-04-20,0,0,1,0,0,1,2020-DON265,France,FR,Europe & Central Asia,High income,68720337,2025,True
+FRA,2020,31,2020-07-27,0,0,0,0,1,1,2020-DON288,France,FR,Europe & Central Asia,High income,68720337,2025,True
+FRA,2020,42,2020-10-12,0,0,0,0,1,1,oropouche-virus-disease---french-guiana-france,France,FR,Europe & Central Asia,High income,68720337,2025,True
+FRA,2020,43,2020-10-19,0,0,0,0,1,1,mayaro-virus-disease---french-guiana-france,France,FR,Europe & Central Asia,High income,68720337,2025,True
+FRA,2023,22,2023-05-29,0,0,0,0,1,1,2023-DON469,France,FR,Europe & Central Asia,High income,68720337,2025,True
+FRA,2023,38,2023-09-18,0,0,0,0,1,1,2023-DON489,France,FR,Europe & Central Asia,High income,68720337,2025,True
+FRA,2026,45,2026-11-02,0,0,0,0,1,1,2026-DON623,France,FR,Europe & Central Asia,High income,68720337,2025,True
+GAB,2020,25,2020-06-15,0,0,0,0,1,1,2020-DON282,Gabon,GA,Sub-Saharan Africa ,Upper middle income,2593130,2025,True
+GBR,2020,52,2020-12-21,0,0,0,0,1,1,2020-DON304,United Kingdom,GB,Europe & Central Asia,High income,69487000,2025,True
+GBR,2021,23,2021-06-07,0,0,0,1,0,1,monkeypox---united-kingdom-of-great-britain-and-northern-ireland-ex-nigeria,United Kingdom,GB,Europe & Central Asia,High income,69487000,2025,True
+GBR,2021,27,2021-07-05,0,0,0,1,0,1,monkeypox---united-kingdom-of-great-britain-and-northern-ireland,United Kingdom,GB,Europe & Central Asia,High income,69487000,2025,True
+GBR,2022,2,2022-01-10,0,0,0,0,1,1,influenza-a-(h5)---united-kingdom-of-great-britain-and-northern-ireland,United Kingdom,GB,Europe & Central Asia,High income,69487000,2025,True
+GBR,2022,8,2022-02-21,0,0,0,0,1,1,lassa-fever-united-kingdom-of-great-britain-and-northern-ireland,United Kingdom,GB,Europe & Central Asia,High income,69487000,2025,True
+GBR,2022,15,2022-04-11,0,0,0,0,1,1,2022-DON368,United Kingdom,GB,Europe & Central Asia,High income,69487000,2025,True
+GBR,2022,20,2022-05-16,0,0,0,2,0,2,2022-DON381|2022-DON383,United Kingdom,GB,Europe & Central Asia,High income,69487000,2025,True
+GBR,2022,37,2022-09-12,0,0,0,0,1,1,2022-DON408,United Kingdom,GB,Europe & Central Asia,High income,69487000,2025,True
+GBR,2023,20,2023-05-15,0,0,0,0,1,1,2023-DON465,United Kingdom,GB,Europe & Central Asia,High income,69487000,2025,True
+GBR,2023,22,2023-05-29,0,0,0,0,1,1,2023-DON468,United Kingdom,GB,Europe & Central Asia,High income,69487000,2025,True
+GBR,2023,48,2023-11-27,0,0,0,0,1,1,2023-DON496,United Kingdom,GB,Europe & Central Asia,High income,69487000,2025,True
+GHA,2021,48,2021-11-29,0,0,0,0,1,1,yellow-fever---ghana,Ghana,GH,Sub-Saharan Africa ,Lower middle income,35064272,2025,True
+GHA,2022,29,2022-07-18,0,0,0,0,1,1,2022-DON402,Ghana,GH,Sub-Saharan Africa ,Lower middle income,35064272,2025,True
+GHA,2022,39,2022-09-26,0,0,0,0,1,1,2022-DON409,Ghana,GH,Sub-Saharan Africa ,Lower middle income,35064272,2025,True
+GIN,2020,52,2020-12-21,0,0,0,0,1,1,2020-DON302,Guinea,GN,Sub-Saharan Africa ,Lower middle income,15099727,2025,True
+GIN,2021,7,2021-02-15,0,0,0,0,1,1,2021-DON312,Guinea,GN,Sub-Saharan Africa ,Lower middle income,15099727,2025,True
+GIN,2021,24,2021-06-14,0,0,0,0,1,1,2021-DON328,Guinea,GN,Sub-Saharan Africa ,Lower middle income,15099727,2025,True
+GIN,2021,32,2021-08-09,0,0,0,0,1,1,2021-DON331,Guinea,GN,Sub-Saharan Africa ,Lower middle income,15099727,2025,True
+GIN,2021,37,2021-09-13,0,0,0,0,1,1,marburg-virus-disease---guinea,Guinea,GN,Sub-Saharan Africa ,Lower middle income,15099727,2025,True
+GIN,2022,19,2022-05-09,0,0,0,0,1,1,2022-DON382,Guinea,GN,Sub-Saharan Africa ,Lower middle income,15099727,2025,True
+GIN,2023,42,2023-10-16,0,0,0,0,1,1,2023-DON492,Guinea,GN,Sub-Saharan Africa ,Lower middle income,15099727,2025,True
+GNQ,2023,8,2023-02-20,0,0,0,0,1,1,2023-DON444,Equatorial Guinea,GQ,Sub-Saharan Africa ,Upper middle income,1938431,2025,True
+GNQ,2023,12,2023-03-20,0,0,0,0,1,1,2023-DON449,Equatorial Guinea,GQ,Sub-Saharan Africa ,Upper middle income,1938431,2025,True
+GNQ,2023,15,2023-04-10,0,0,0,0,1,1,2023-DON459,Equatorial Guinea,GQ,Sub-Saharan Africa ,Upper middle income,1938431,2025,True
+GNQ,2023,19,2023-05-08,0,0,0,0,1,1,2023-DON467,Equatorial Guinea,GQ,Sub-Saharan Africa ,Upper middle income,1938431,2025,True
+GNQ,2023,23,2023-06-05,0,0,0,0,1,1,2023-DON472,Equatorial Guinea,GQ,Sub-Saharan Africa ,Upper middle income,1938431,2025,True
+GUF,2020,31,2020-07-27,0,0,0,0,1,1,2020-DON288,,,,Not in World Bank country list,,,False
+GUF,2020,42,2020-10-12,0,0,0,0,1,1,oropouche-virus-disease---french-guiana-france,,,,Not in World Bank country list,,,False
+GUF,2020,43,2020-10-19,0,0,0,0,1,1,mayaro-virus-disease---french-guiana-france,,,,Not in World Bank country list,,,False
+HTI,2022,41,2022-10-10,1,0,0,0,0,1,2022-DON415,Haiti,HT,Latin America & Caribbean ,Lower middle income,11906095,2025,True
+HTI,2022,50,2022-12-12,1,0,0,0,0,1,2022-DON427,Haiti,HT,Latin America & Caribbean ,Lower middle income,11906095,2025,True
+IDN,2022,51,2022-12-19,0,0,0,0,1,1,2022-DON430,Indonesia,ID,East Asia & Pacific,Upper middle income,285721236,2025,True
+IDN,2023,16,2023-04-17,0,0,0,0,1,1,2023-DON458,Indonesia,ID,East Asia & Pacific,Upper middle income,285721236,2025,True
+IDN,2023,17,2023-04-24,0,1,0,0,0,1,2023-DON462,Indonesia,ID,East Asia & Pacific,Upper middle income,285721236,2025,True
+IDN,2024,2,2024-01-08,0,0,0,0,1,1,2024-DON500,Indonesia,ID,East Asia & Pacific,Upper middle income,285721236,2025,True
+IND,2021,33,2021-08-16,0,0,0,0,1,1,human-infection-with-avian-influenza-a(h5n1)-ｰ-india,India,IN,South Asia,Lower middle income,1463865525,2025,True
+IND,2021,38,2021-09-20,0,0,0,0,1,1,nipah-virus-disease---india,India,IN,South Asia,Lower middle income,1463865525,2025,True
+IND,2021,41,2021-10-11,0,0,0,0,1,1,zika-virus-disease-india,India,IN,South Asia,Lower middle income,1463865525,2025,True
+IND,2023,40,2023-10-02,0,0,0,0,1,1,2023-DON490,India,IN,South Asia,Lower middle income,1463865525,2025,True
+IND,2024,24,2024-06-10,0,0,0,0,1,1,2024-DON523,India,IN,South Asia,Lower middle income,1463865525,2025,True
+IND,2024,34,2024-08-19,0,0,0,0,1,1,2024-DON529,India,IN,South Asia,Lower middle income,1463865525,2025,True
+IND,2025,5,2025-01-27,0,0,0,0,1,1,2025-DON549,India,IN,South Asia,Lower middle income,1463865525,2025,True
+IND,2025,32,2025-08-04,0,0,0,0,1,1,2025-DON577,India,IN,South Asia,Lower middle income,1463865525,2025,True
+IND,2026,5,2026-01-26,0,0,0,0,1,1,2026-DON593,India,IN,South Asia,Lower middle income,1463865525,2025,True
+IND,2026,26,2026-06-22,0,0,0,0,1,1,2026-DON609,India,IN,South Asia,Lower middle income,1463865525,2025,True
+IRN,2024,30,2024-07-22,0,0,1,0,0,1,2024-DON526,"Iran, Islamic Rep.",IR,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,92417681,2025,True
+IRQ,2022,22,2022-05-30,0,0,0,0,1,1,2022-DON386,Iraq,IQ,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,47020774,2025,True
+ISR,2022,15,2022-04-11,0,0,0,0,1,1,2022-DON366,Israel,IL,"Middle East, North Africa, Afghanistan & Pakistan",High income,10122800,2025,True
+ISR,2025,34,2025-08-18,0,0,0,0,1,1,2025-DON578,Israel,IL,"Middle East, North Africa, Afghanistan & Pakistan",High income,10122800,2025,True
+ITA,2026,15,2026-04-06,0,0,0,0,1,1,2026-DON597,Italy,IT,Europe & Central Asia,High income,58915656,2025,True
+JPN,2020,3,2020-01-13,0,0,0,0,2,2,2020-DON236|2020-DON237,Japan,JP,East Asia & Pacific,High income,123366734,2025,True
+KEN,2021,6,2021-02-08,0,0,0,0,1,1,2021-DON311,Kenya,KE,Sub-Saharan Africa ,Lower middle income,57532493,2025,True
+KEN,2022,12,2022-03-21,0,0,0,0,1,1,2022-DON361,Kenya,KE,Sub-Saharan Africa ,Lower middle income,57532493,2025,True
+KEN,2023,30,2023-07-24,0,0,0,0,1,1,2023-DON479,Kenya,KE,Sub-Saharan Africa ,Lower middle income,57532493,2025,True
+KEN,2026,43,2026-10-19,0,0,0,0,1,1,2026-DON622,Kenya,KE,Sub-Saharan Africa ,Lower middle income,57532493,2025,True
+KEN,2026,45,2026-11-02,0,0,0,0,1,1,2026-DON625,Kenya,KE,Sub-Saharan Africa ,Lower middle income,57532493,2025,True
+KEN,2026,47,2026-11-16,0,0,0,0,1,1,2026-DON630,Kenya,KE,Sub-Saharan Africa ,Lower middle income,57532493,2025,True
+KHM,2023,8,2023-02-20,0,0,0,0,1,1,2023-DON445,Cambodia,KH,East Asia & Pacific,Lower middle income,17847982,2025,True
+KHM,2023,48,2023-11-27,0,0,0,0,1,1,2023-DON495,Cambodia,KH,East Asia & Pacific,Lower middle income,17847982,2025,True
+KHM,2024,6,2024-02-05,0,0,0,0,1,1,2024-DON501,Cambodia,KH,East Asia & Pacific,Lower middle income,17847982,2025,True
+KHM,2024,36,2024-09-02,0,0,0,0,1,1,2024-DON533,Cambodia,KH,East Asia & Pacific,Lower middle income,17847982,2025,True
+KHM,2025,27,2025-06-30,0,0,0,0,1,1,2025-DON575,Cambodia,KH,East Asia & Pacific,Lower middle income,17847982,2025,True
+LAO,2020,47,2020-11-16,0,0,0,0,1,1,avian-influenza-a(h5n1)--lao-people-s-democratic-republic,Lao PDR,LA,East Asia & Pacific,Lower middle income,7873046,2025,True
+LBN,2022,42,2022-10-17,1,0,0,0,0,1,2022-DON416,Lebanon,LB,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,5849421,2025,True
+MAR,2025,20,2025-05-12,0,1,0,0,0,1,2025-DON568,Morocco,MA,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,38430770,2025,True
+MDG,2021,39,2021-09-27,0,0,0,0,1,1,plague---madagascar,Madagascar,MG,Sub-Saharan Africa ,Low income,32740678,2025,True
+MEX,2020,17,2020-04-20,0,1,0,0,0,1,2020-DON267,Mexico,MX,Latin America & Caribbean ,Upper middle income,131946900,2025,True
+MEX,2023,22,2023-05-29,0,0,0,0,1,1,2023-DON470,Mexico,MX,Latin America & Caribbean ,Upper middle income,131946900,2025,True
+MEX,2024,23,2024-06-03,0,0,0,0,1,1,2024-DON520,Mexico,MX,Latin America & Caribbean ,Upper middle income,131946900,2025,True
+MEX,2024,24,2024-06-10,0,0,0,0,1,1,2024-DON524,Mexico,MX,Latin America & Caribbean ,Upper middle income,131946900,2025,True
+MEX,2025,16,2025-04-14,0,0,0,0,1,1,2025-DON564,Mexico,MX,Latin America & Caribbean ,Upper middle income,131946900,2025,True
+MOZ,2022,25,2022-06-20,0,0,0,0,1,1,2022-DON395,Mozambique,MZ,Sub-Saharan Africa ,Low income,35631653,2025,True
+MOZ,2023,8,2023-02-20,1,0,0,0,0,1,2023-DON443,Mozambique,MZ,Sub-Saharan Africa ,Low income,35631653,2025,True
+MRT,2020,46,2020-11-09,0,0,0,0,1,1,rift-valley-fever-mauritania,Mauritania,MR,Sub-Saharan Africa ,Lower middle income,5315065,2025,True
+MRT,2022,42,2022-10-17,0,0,0,0,1,1,2022-DON417,Mauritania,MR,Sub-Saharan Africa ,Lower middle income,5315065,2025,True
+MRT,2025,45,2025-11-03,0,0,0,0,1,1,2025-DON584,Mauritania,MR,Sub-Saharan Africa ,Lower middle income,5315065,2025,True
+MWI,2022,9,2022-02-28,0,0,0,0,1,1,wild-poliovirus-type-1-(WPV1)-malawi,Malawi,MW,Sub-Saharan Africa ,Low income,22216120,2025,True
+MWI,2022,17,2022-04-25,1,0,0,0,0,1,2022-DON372,Malawi,MW,Sub-Saharan Africa ,Low income,22216120,2025,True
+MWI,2022,45,2022-11-07,1,0,0,0,0,1,2022-DON419,Malawi,MW,Sub-Saharan Africa ,Low income,22216120,2025,True
+MWI,2023,6,2023-02-06,1,0,0,0,0,1,2022-DON435,Malawi,MW,Sub-Saharan Africa ,Low income,22216120,2025,True
+MYT,2020,17,2020-04-20,0,0,1,0,0,1,2020-DON265,,,,Not in World Bank country list,,,False
+MYT,2025,20,2025-05-12,0,0,0,0,1,1,2025-DON567,,,,Not in World Bank country list,,,False
+NGA,2020,8,2020-02-17,0,0,0,0,1,1,2020-DON245,Nigeria,NG,Sub-Saharan Africa ,Lower middle income,237527782,2025,True
+NGA,2020,48,2020-11-23,0,0,0,0,1,1,2020-DON299,Nigeria,NG,Sub-Saharan Africa ,Lower middle income,237527782,2025,True
+NGA,2021,39,2021-09-27,0,0,0,0,1,1,2021-DON336,Nigeria,NG,Sub-Saharan Africa ,Lower middle income,237527782,2025,True
+NGA,2022,7,2022-02-14,0,0,0,0,1,1,lassa-fever---nigeria,Nigeria,NG,Sub-Saharan Africa ,Lower middle income,237527782,2025,True
+NGA,2023,17,2023-04-24,0,0,0,0,2,2,2023-DON452|2023-DON454,Nigeria,NG,Sub-Saharan Africa ,Lower middle income,237527782,2025,True
+NGA,2023,18,2023-05-01,0,0,0,0,1,1,2023-DON463,Nigeria,NG,Sub-Saharan Africa ,Lower middle income,237527782,2025,True
+NGA,2023,37,2023-09-11,0,0,0,0,1,1,2023-DON485,Nigeria,NG,Sub-Saharan Africa ,Lower middle income,237527782,2025,True
+NGA,2026,43,2026-10-19,0,0,0,0,1,1,2026-DON622,Nigeria,NG,Sub-Saharan Africa ,Lower middle income,237527782,2025,True
+NGA,2026,45,2026-11-02,0,0,0,0,1,1,2026-DON625,Nigeria,NG,Sub-Saharan Africa ,Lower middle income,237527782,2025,True
+NGA,2026,47,2026-11-16,0,0,0,0,1,1,2026-DON630,Nigeria,NG,Sub-Saharan Africa ,Lower middle income,237527782,2025,True
+NLD,2023,37,2023-09-11,0,0,0,0,1,1,2023-DON486,Netherlands,NL,Europe & Central Asia,High income,18087633,2025,True
+NPL,2022,41,2022-10-10,0,0,1,0,0,1,2022-DON412,Nepal,NP,South Asia,Lower middle income,29618118,2025,True
+NPL,2023,11,2023-03-13,0,1,0,0,0,1,2023-DON446,Nepal,NP,South Asia,Lower middle income,29618118,2025,True
+OMN,2022,20,2022-05-16,0,0,0,0,1,1,2022-DON380,Oman,OM,"Middle East, North Africa, Afghanistan & Pakistan",High income,5494691,2025,True
+OMN,2023,6,2023-02-06,0,0,0,0,1,1,2023-DON436,Oman,OM,"Middle East, North Africa, Afghanistan & Pakistan",High income,5494691,2025,True
+PAK,2021,50,2021-12-13,0,0,1,0,0,1,dengue-fever-pakistan,Pakistan,PK,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,255219554,2025,True
+PAK,2022,24,2022-06-13,1,0,0,0,0,1,2022-DON391,Pakistan,PK,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,255219554,2025,True
+PAK,2022,41,2022-10-10,0,0,1,0,0,1,2022-DON414,Pakistan,PK,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,255219554,2025,True
+PAK,2022,42,2022-10-17,0,0,0,0,1,1,2022-DON413,Pakistan,PK,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,255219554,2025,True
+PER,2023,30,2023-07-24,0,0,0,0,1,1,2023-DON477,Peru,PE,Latin America & Caribbean ,Upper middle income,34576665,2025,True
+PNG,2025,21,2025-05-19,0,0,0,0,1,1,2025-DON571,Papua New Guinea,PG,East Asia & Pacific,Lower middle income,10762817,2025,True
+POL,2023,28,2023-07-10,0,0,0,0,1,1,2023-DON476,Poland,PL,Europe & Central Asia,High income,36435861,2025,True
+POL,2023,37,2023-09-11,0,0,0,0,1,1,2023-DON487,Poland,PL,Europe & Central Asia,High income,36435861,2025,True
+PRY,2023,5,2023-01-30,0,1,0,0,0,1,2023-DON438,Paraguay,PY,Latin America & Caribbean ,Upper middle income,7013078,2025,True
+QAT,2020,11,2020-03-09,0,0,0,0,1,1,2020-DON254,Qatar,QA,"Middle East, North Africa, Afghanistan & Pakistan",High income,2972215,2025,True
+QAT,2022,19,2022-05-09,0,0,0,0,1,1,2022-DON370,Qatar,QA,"Middle East, North Africa, Afghanistan & Pakistan",High income,2972215,2025,True
+QAT,2026,46,2026-11-09,0,0,0,0,1,1,2026-DON626,Qatar,QA,"Middle East, North Africa, Afghanistan & Pakistan",High income,2972215,2025,True
+REU,2025,20,2025-05-12,0,0,0,0,1,1,2025-DON567,,,,Not in World Bank country list,,,False
+RUS,2021,8,2021-02-22,0,0,0,0,1,1,2021-DON313,Russian Federation,RU,Europe & Central Asia,High income,143513328,2025,True
+RUS,2026,41,2026-10-05,0,0,0,0,1,1,2026-DON620,Russian Federation,RU,Europe & Central Asia,High income,143513328,2025,True
+RWA,2024,40,2024-09-30,0,0,0,0,1,1,2024-DON537,Rwanda,RW,Sub-Saharan Africa ,Low income,14569341,2025,True
+RWA,2024,41,2024-10-07,0,0,0,0,1,1,2024-DON539,Rwanda,RW,Sub-Saharan Africa ,Low income,14569341,2025,True
+RWA,2024,42,2024-10-14,0,0,0,0,1,1,2024-DON540,Rwanda,RW,Sub-Saharan Africa ,Low income,14569341,2025,True
+RWA,2024,43,2024-10-21,0,0,0,0,1,1,2024-DON541,Rwanda,RW,Sub-Saharan Africa ,Low income,14569341,2025,True
+RWA,2024,44,2024-10-28,0,0,0,0,1,1,2024-DON543,Rwanda,RW,Sub-Saharan Africa ,Low income,14569341,2025,True
+RWA,2024,46,2024-11-11,0,0,0,0,1,1,2024-DON544,Rwanda,RW,Sub-Saharan Africa ,Low income,14569341,2025,True
+RWA,2024,51,2024-12-16,0,0,0,0,1,1,2024-DON548,Rwanda,RW,Sub-Saharan Africa ,Low income,14569341,2025,True
+SAU,2020,9,2020-02-24,0,0,0,0,1,1,2020-DON247,Saudi Arabia,SA,"Middle East, North Africa, Afghanistan & Pakistan",High income,36973555,2025,True
+SAU,2020,15,2020-04-06,0,0,0,0,1,1,2020-DON261,Saudi Arabia,SA,"Middle East, North Africa, Afghanistan & Pakistan",High income,36973555,2025,True
+SAU,2020,19,2020-05-04,0,0,0,0,1,1,2020-DON270,Saudi Arabia,SA,"Middle East, North Africa, Afghanistan & Pakistan",High income,36973555,2025,True
+SAU,2020,27,2020-06-29,0,0,0,0,1,1,2020-DON285,Saudi Arabia,SA,"Middle East, North Africa, Afghanistan & Pakistan",High income,36973555,2025,True
+SAU,2021,5,2021-02-01,0,0,0,0,1,1,2021-DON308,Saudi Arabia,SA,"Middle East, North Africa, Afghanistan & Pakistan",High income,36973555,2025,True
+SAU,2021,33,2021-08-16,0,0,0,0,1,1,2021-DON333,Saudi Arabia,SA,"Middle East, North Africa, Afghanistan & Pakistan",High income,36973555,2025,True
+SAU,2022,14,2022-04-04,0,0,0,0,1,1,2022-DON363,Saudi Arabia,SA,"Middle East, North Africa, Afghanistan & Pakistan",High income,36973555,2025,True
+SAU,2022,46,2022-11-14,0,0,0,0,1,1,2022-DON422,Saudi Arabia,SA,"Middle East, North Africa, Afghanistan & Pakistan",High income,36973555,2025,True
+SAU,2023,35,2023-08-28,0,0,0,0,1,1,2023-DON484,Saudi Arabia,SA,"Middle East, North Africa, Afghanistan & Pakistan",High income,36973555,2025,True
+SAU,2024,19,2024-05-06,0,0,0,0,1,1,2024-DON516,Saudi Arabia,SA,"Middle East, North Africa, Afghanistan & Pakistan",High income,36973555,2025,True
+SAU,2024,40,2024-09-30,0,0,0,0,1,1,2024-DON536,Saudi Arabia,SA,"Middle East, North Africa, Afghanistan & Pakistan",High income,36973555,2025,True
+SAU,2025,11,2025-03-10,0,0,0,0,1,1,2025-DON560,Saudi Arabia,SA,"Middle East, North Africa, Afghanistan & Pakistan",High income,36973555,2025,True
+SAU,2025,15,2025-04-07,0,0,0,0,1,1,2025-DON563,Saudi Arabia,SA,"Middle East, North Africa, Afghanistan & Pakistan",High income,36973555,2025,True
+SAU,2025,20,2025-05-12,0,0,0,0,1,1,2025-DON569,Saudi Arabia,SA,"Middle East, North Africa, Afghanistan & Pakistan",High income,36973555,2025,True
+SAU,2026,42,2026-10-12,0,0,0,0,1,1,middle-east-respiratory-syndrome-coronavirus---kingdom-of-saudi-arabia,Saudi Arabia,SA,"Middle East, North Africa, Afghanistan & Pakistan",High income,36973555,2025,True
+SDN,2020,36,2020-08-31,0,0,0,0,1,1,circulating-vaccine-derived-poliovirus-type-2-sudan,Sudan,SD,Sub-Saharan Africa ,Low income,51662147,2025,True
+SDN,2023,2,2023-01-09,0,0,0,0,1,1,2023-DON362,Sudan,SD,Sub-Saharan Africa ,Low income,51662147,2025,True
+SEN,2020,53,2020-12-28,0,0,0,0,1,1,2020-DON303,Senegal,SN,Sub-Saharan Africa ,Lower middle income,18931966,2025,True
+SEN,2025,45,2025-11-03,0,0,0,0,1,1,2025-DON584,Senegal,SN,Sub-Saharan Africa ,Lower middle income,18931966,2025,True
+SOM,2022,17,2022-04-25,0,1,0,0,0,1,2022-DON371,"Somalia, Fed. Rep.",SO,Sub-Saharan Africa ,Low income,19654739,2025,True
+SOM,2022,29,2022-07-18,1,0,0,0,0,1,2022-DON398_1,"Somalia, Fed. Rep.",SO,Sub-Saharan Africa ,Low income,19654739,2025,True
+SSD,2020,16,2020-04-13,0,0,0,0,1,1,2020-DON262,South Sudan,SS,Sub-Saharan Africa ,Low income,12188788,2025,True
+SSD,2021,51,2021-12-20,0,0,0,0,1,1,hepatitis-e-virus-republic-of-south-sudan,South Sudan,SS,Sub-Saharan Africa ,Low income,12188788,2025,True
+SSD,2023,6,2023-02-06,0,1,0,0,0,1,2023-DON440,South Sudan,SS,Sub-Saharan Africa ,Low income,12188788,2025,True
+SSD,2023,18,2023-05-01,0,0,0,0,1,1,2023-DON466,South Sudan,SS,Sub-Saharan Africa ,Low income,12188788,2025,True
+STP,2022,21,2022-05-23,0,0,1,0,0,1,2022-DON387,Sao Tome and Principe,ST,Sub-Saharan Africa ,Lower middle income,240254,2025,True
+SWE,2024,35,2024-08-26,0,0,0,1,0,1,2024-DON531,Sweden,SE,Europe & Central Asia,High income,10596620,2025,True
+SYR,2026,48,2026-11-23,0,0,0,0,1,1,2026-DON628,Syrian Arab Republic,SY,"Middle East, North Africa, Afghanistan & Pakistan",Low income,25620427,2025,True
+TCD,2020,39,2020-09-21,0,0,0,0,1,1,chikungunya-chad,Chad,TD,Sub-Saharan Africa ,Low income,21003705,2025,True
+TCD,2022,3,2022-01-17,0,0,0,0,1,1,2022-DON352,Chad,TD,Sub-Saharan Africa ,Low income,21003705,2025,True
+TCD,2023,42,2023-10-16,0,0,1,0,0,1,2023-DON491,Chad,TD,Sub-Saharan Africa ,Low income,21003705,2025,True
+TCD,2024,19,2024-05-06,0,0,0,0,1,1,2024-DON517,Chad,TD,Sub-Saharan Africa ,Low income,21003705,2025,True
+TGO,2020,23,2020-06-01,0,0,0,0,1,1,2020-DON279,Togo,TG,Sub-Saharan Africa ,Lower middle income,8591626,2025,True
+TGO,2021,1,2021-01-04,1,0,0,0,0,1,cholera-togo,Togo,TG,Sub-Saharan Africa ,Lower middle income,8591626,2025,True
+TGO,2022,12,2022-03-21,0,0,0,0,1,1,2022-DON362,Togo,TG,Sub-Saharan Africa ,Lower middle income,8591626,2025,True
+TGO,2023,15,2023-04-10,0,0,0,0,1,1,2023-DON455,Togo,TG,Sub-Saharan Africa ,Lower middle income,8591626,2025,True
+THA,2020,3,2020-01-13,0,0,0,0,1,1,2020-DON234,Thailand,TH,East Asia & Pacific,Upper middle income,71619863,2025,True
+THA,2025,22,2025-05-26,0,0,0,0,1,1,2025-DON573,Thailand,TH,East Asia & Pacific,Upper middle income,71619863,2025,True
+TLS,2022,5,2022-01-31,0,0,1,0,0,1,dengue---timor-leste,Timor-Leste,TL,East Asia & Pacific,Lower middle income,1418517,2025,True
+TLS,2025,30,2025-07-21,0,0,0,0,1,1,2025-DON576,Timor-Leste,TL,East Asia & Pacific,Lower middle income,1418517,2025,True
+TZA,2022,32,2022-08-08,0,0,0,0,1,1,2022-DON403,Tanzania,TZ,Sub-Saharan Africa ,Lower middle income,70545865,2025,True
+TZA,2023,12,2023-03-20,0,0,0,0,1,1,2023-DON451,Tanzania,TZ,Sub-Saharan Africa ,Lower middle income,70545865,2025,True
+TZA,2023,19,2023-05-08,0,0,0,0,1,1,2023-DON467,Tanzania,TZ,Sub-Saharan Africa ,Lower middle income,70545865,2025,True
+TZA,2023,22,2023-05-29,0,0,0,0,1,1,2023-DON471,Tanzania,TZ,Sub-Saharan Africa ,Lower middle income,70545865,2025,True
+TZA,2023,30,2023-07-24,0,0,0,0,1,1,2023-DON480,Tanzania,TZ,Sub-Saharan Africa ,Lower middle income,70545865,2025,True
+TZA,2025,3,2025-01-13,0,0,0,0,1,1,2025-DON552,Tanzania,TZ,Sub-Saharan Africa ,Lower middle income,70545865,2025,True
+TZA,2025,7,2025-02-10,0,0,0,0,1,1,2025-DON554,Tanzania,TZ,Sub-Saharan Africa ,Lower middle income,70545865,2025,True
+TZA,2025,11,2025-03-10,0,0,0,0,1,1,2025-DON559,Tanzania,TZ,Sub-Saharan Africa ,Lower middle income,70545865,2025,True
+UGA,2020,8,2020-02-17,0,0,0,0,1,1,2020-DON249,Uganda,UG,Sub-Saharan Africa ,Low income,51384894,2025,True
+UGA,2022,17,2022-04-25,0,0,0,0,1,1,2022-DON367,Uganda,UG,Sub-Saharan Africa ,Low income,51384894,2025,True
+UGA,2022,39,2022-09-26,0,0,0,0,1,1,2022-DON410,Uganda,UG,Sub-Saharan Africa ,Low income,51384894,2025,True
+UGA,2022,43,2022-10-24,0,0,0,0,1,1,2022-DON421,Uganda,UG,Sub-Saharan Africa ,Low income,51384894,2025,True
+UGA,2022,45,2022-11-07,0,0,0,0,1,1,2022-DON423,Uganda,UG,Sub-Saharan Africa ,Low income,51384894,2025,True
+UGA,2022,47,2022-11-21,0,0,0,0,1,1,2022-DON425,Uganda,UG,Sub-Saharan Africa ,Low income,51384894,2025,True
+UGA,2022,49,2022-12-05,0,0,0,0,1,1,2022-DON428,Uganda,UG,Sub-Saharan Africa ,Low income,51384894,2025,True
+UGA,2023,2,2023-01-09,0,0,0,0,1,1,2023-DON433,Uganda,UG,Sub-Saharan Africa ,Low income,51384894,2025,True
+UGA,2025,5,2025-01-27,0,0,0,0,1,1,2025-DON555,Uganda,UG,Sub-Saharan Africa ,Low income,51384894,2025,True
+UGA,2025,8,2025-02-17,0,0,0,0,1,1,2025-DON556,Uganda,UG,Sub-Saharan Africa ,Low income,51384894,2025,True
+UGA,2025,10,2025-03-03,0,0,0,0,1,1,2025-DON558,Uganda,UG,Sub-Saharan Africa ,Low income,51384894,2025,True
+UGA,2025,17,2025-04-21,0,0,0,0,1,1,2025-DON566,Uganda,UG,Sub-Saharan Africa ,Low income,51384894,2025,True
+UGA,2026,20,2026-05-11,0,0,0,0,1,1,2026-DON602,Uganda,UG,Sub-Saharan Africa ,Low income,51384894,2025,True
+UGA,2026,22,2026-05-25,0,0,0,0,1,1,2026-DON605,Uganda,UG,Sub-Saharan Africa ,Low income,51384894,2025,True
+UGA,2026,24,2026-06-08,0,0,0,0,2,2,2026-DON606|2026-DON607,Uganda,UG,Sub-Saharan Africa ,Low income,51384894,2025,True
+UGA,2026,25,2026-06-15,0,0,0,0,1,1,2026-DON608,Uganda,UG,Sub-Saharan Africa ,Low income,51384894,2025,True
+UGA,2026,27,2026-06-29,0,0,0,0,1,1,2026-DON612,Uganda,UG,Sub-Saharan Africa ,Low income,51384894,2025,True
+UGA,2026,29,2026-07-13,0,0,0,0,1,1,2026-DON613,Uganda,UG,Sub-Saharan Africa ,Low income,51384894,2025,True
+UKR,2021,42,2021-10-18,0,0,0,0,1,1,circulating-vaccine-derived-poliovirus-type-2-(cvdpv2)-ukraine,Ukraine,UA,Europe & Central Asia,Upper middle income,38980376,2025,True
+URY,2024,6,2024-02-05,0,0,0,0,1,1,2024-DON505,Uruguay,UY,Latin America & Caribbean ,High income,3384688,2025,True
+USA,2021,5,2021-02-01,0,0,0,0,1,1,2021-DON309,United States,US,North America,High income,341784857,2025,True
+USA,2021,30,2021-07-26,0,0,0,1,0,1,monkeypox---the-united-states-of-america,United States,US,North America,High income,341784857,2025,True
+USA,2021,47,2021-11-22,0,0,0,1,0,1,2021-DON344,United States,US,North America,High income,341784857,2025,True
+USA,2022,17,2022-04-25,0,0,0,0,1,1,2022-DON369,United States,US,North America,High income,341784857,2025,True
+USA,2022,18,2022-05-02,0,0,0,0,1,1,2022-DON379,United States,US,North America,High income,341784857,2025,True
+USA,2022,37,2022-09-12,0,0,0,0,1,1,2022-DON408,United States,US,North America,High income,341784857,2025,True
+USA,2023,22,2023-05-29,0,0,0,0,1,1,2023-DON470,United States,US,North America,High income,341784857,2025,True
+USA,2023,32,2023-08-07,0,0,0,0,1,1,2023-DON482,United States,US,North America,High income,341784857,2025,True
+USA,2024,15,2024-04-08,0,0,0,0,1,1,2024-DON512,United States,US,North America,High income,341784857,2025,True
+USA,2025,13,2025-03-24,0,1,0,0,0,1,2025-DON561,United States,US,North America,High income,341784857,2025,True
+USA,2025,49,2025-12-01,0,0,0,0,1,1,2025-DON590,United States,US,North America,High income,341784857,2025,True
+USA,2026,48,2026-11-23,0,0,0,0,1,1,2026-DON629,United States,US,North America,High income,341784857,2025,True
+VEN,2021,41,2021-10-11,0,0,0,0,1,1,yellow-fever---bolivarian-republic-of-venezuela,"Venezuela, RB",VE,Latin America & Caribbean ,Lower middle income,28516896,2025,True
+VNM,2024,14,2024-04-01,0,0,0,0,1,1,2024-DON511,Viet Nam,VN,East Asia & Pacific,Upper middle income,101598527,2025,True
+VNM,2024,16,2024-04-15,0,0,0,0,1,1,2024-DON514,Viet Nam,VN,East Asia & Pacific,Upper middle income,101598527,2025,True
+VNM,2024,36,2024-09-02,0,0,0,0,1,1,2024-DON532,Viet Nam,VN,East Asia & Pacific,Upper middle income,101598527,2025,True
+YEM,2021,49,2021-12-06,0,0,0,0,1,1,circulating-vaccine-derived-poliovirus-type-2-(cvdpv2)-yemen,"Yemen, Rep.",YE,"Middle East, North Africa, Afghanistan & Pakistan",Low income,41773878,2025,True
+ZAF,2023,12,2023-03-20,0,1,0,0,0,1,2023-DON447,South Africa,ZA,Sub-Saharan Africa ,Upper middle income,64747319,2025,True
+ZAF,2024,28,2024-07-08,0,0,0,1,0,1,2024-DON525,South Africa,ZA,Sub-Saharan Africa ,Upper middle income,64747319,2025,True
+ZMB,2023,49,2023-12-04,0,0,0,0,1,1,2023-DON497,Zambia,ZM,Sub-Saharan Africa ,Lower middle income,21913874,2025,True

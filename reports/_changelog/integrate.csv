@@ -1,0 +1,3 @@
+stage,step,column,rule,rows_affected,example
+integrate,drop_regional_aggregates,region,remove World Bank rows with region 'Aggregates' BEFORE merging,79,
+integrate,merge_country_attributes,country_code,"left join weekly table to WB master, many_to_one",6,6 weekly rows have no World Bank country (income set to 'Not in World Bank country list')

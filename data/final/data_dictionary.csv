@@ -1,0 +1,19 @@
+column,dtype,description,source
+country_code,string,ISO-3166 alpha-3 country code,WHO title -> matched to WB/GHO names
+iso_year,int,ISO-8601 week-year (can differ from calendar year at year ends),derived from publication date
+iso_week,int,ISO-8601 week number 1-53,derived from publication date
+week_start_utc,date,"Monday of the ISO week, UTC (YYYY-MM-DD)",derived from publication date
+reports_cholera,int,distinct reports about 'cholera' in the country-week,WHO DON
+reports_measles,int,distinct reports about 'measles' in the country-week,WHO DON
+reports_dengue,int,distinct reports about 'dengue' in the country-week,WHO DON
+reports_mpox,int,distinct reports about 'mpox' in the country-week,WHO DON
+reports_other,int,distinct reports about 'other' in the country-week,WHO DON
+total_reports,int,distinct WHO DON reports concerning the country in the week,WHO DON
+item_ids,string,pipe-separated DON article ids (lineage back to raw pages),WHO DON
+country_name,string,World Bank country name,World Bank API
+iso2,string,ISO alpha-2 code,World Bank API
+region,string,World Bank region,World Bank API
+income_level,string,"World Bank income group, or 'Not in World Bank country list'",World Bank API
+population,int,"Total population of the country (World Bank, latest year available)",World Bank API SP.POP.TOTL
+population_year,int,Year the World Bank population value refers to,World Bank API SP.POP.TOTL
+country_in_wb,bool,True if the country code exists in the World Bank master,integration
