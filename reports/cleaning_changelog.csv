@@ -1,0 +1,24 @@
+stage,step,column,rule,rows_affected,example
+ingest,dedupe_listing,url,one row per article URL,0,
+ingest,fill_dates_from_article,date_raw,open article page when listing has no date,0,
+dates,parse_dates,pub_date,"formats ['%d %B %Y', 'ISO8601'] -> UTC",3200,all parsed
+dates,reject_invalid_date,pub_date,no explicit format matched,0,
+dates,reject_future,pub_date,date after now (UTC),0,
+dates,reject_out_of_window,pub_date,outside 2020-01-01..2026-12-11,2818,
+parse,split_title,title,split on first dash -> disease | countries,382,Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo
+parse,explode_multi_country,country_raw,one row per country named in title,27,23 titles name >1 country: 382 items -> 348 rows (+27)
+parse,tight_hyphen_fallback,title,no spaced dash -> split at tight hyphen 'Disease-Country',9,
+parse,comma_fallback,title,no dash found -> split at first comma (newer WHO title style),8,
+parse,reject_title,title,title could not be split: non_country,27,
+parse,reject_title,title,title could not be split: multi_country_unspecified,18,
+parse,reject_title,title,title could not be split: no_separator,16,
+clean,disease_synonyms,disease,map to canonical name via lookups/disease_synonyms.csv,134,Ebola disease caused by Bundibugyo virus -> ebola virus disease
+clean,country_match,country_code,match_method=exact,216,
+clean,country_match,country_code,match_method=exception,122,
+clean,country_match,country_code,match_method=unmatched,10,
+clean,reject_unmatched_country,country_code,no match with score >= 90,10,including human metapneumovirus
+clean,dedupe,"url,country_code,disease",keep first,0,
+transform,aggregate_country_week,n_reports,distinct reports per country/ISO week/disease,5,338 report-country rows -> 333 country-week-disease rows
+transform,pivot_wide,disease,"one column per focus disease ['cholera', 'measles', 'dengue', 'mpox'] + other",332,
+integrate,drop_regional_aggregates,region,remove World Bank rows with region 'Aggregates' BEFORE merging,79,
+integrate,merge_country_attributes,country_code,"left join weekly table to WB master, many_to_one",6,6 weekly rows have no World Bank country (income set to 'Not in World Bank country list')

@@ -1,0 +1,7 @@
+country_raw,normalized,country_code,match_method,match_score,closest_name
+including human metapneumovirus,including human metapneumovirus,,unmatched,46.5,occupied palestinian territory including east jerusalem
+East,east,,unmatched,54.5,austria
+West,west,,unmatched,54.5,estonia
+in the Northern Hemisphere,in the northern hemisphere,,unmatched,56.0,northern mariana islands
+French Territories of the Americas,french territories of the americas,,unmatched,62.1,united states of america
+Central Africa,central africa,,unmatched,73.7,central african republic

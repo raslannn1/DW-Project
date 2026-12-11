@@ -1,0 +1,28 @@
+pattern,canonical
+monkeypox,mpox
+mpox,mpox
+cholera,cholera
+measles,measles
+dengue,dengue
+avian influenza,avian influenza
+h5n1,avian influenza
+h7n9,avian influenza
+h9n2,avian influenza
+swine influenza,swine influenza
+middle east respiratory,mers
+mers-cov,mers
+covid,covid-19
+novel coronavirus,covid-19
+2019-ncov,covid-19
+ebola,ebola virus disease
+sudan virus,sudan virus disease
+marburg,marburg virus disease
+yellow fever,yellow fever
+zika,zika virus disease
+chikungunya,chikungunya
+polio,poliomyelitis
+nipah,nipah virus infection
+lassa,lassa fever
+rift valley,rift valley fever
+meningitis,meningitis
+diphtheria,diphtheria

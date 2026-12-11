@@ -1,0 +1,7 @@
+stage,step,column,rule,rows_affected,example
+clean,disease_synonyms,disease,map to canonical name via lookups/disease_synonyms.csv,134,Ebola disease caused by Bundibugyo virus -> ebola virus disease
+clean,country_match,country_code,match_method=exact,216,
+clean,country_match,country_code,match_method=exception,122,
+clean,country_match,country_code,match_method=unmatched,10,
+clean,reject_unmatched_country,country_code,no match with score >= 90,10,including human metapneumovirus
+clean,dedupe,"url,country_code,disease",keep first,0,

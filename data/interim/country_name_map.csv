@@ -1,0 +1,103 @@
+country_raw,normalized,country_code,match_method,match_score,closest_name
+Democratic Republic of the Congo,democratic republic of the congo,COD,exception,100.0,
+United States of America,united states of america,USA,exception,100.0,
+Syrian Arab Republic,syrian arab republic,SYR,exception,100.0,
+Kenya,kenya,KEN,exact,100.0,kenya
+Nigeria,nigeria,NGA,exact,100.0,nigeria
+Switzerland,switzerland,CHE,exact,100.0,switzerland
+Qatar,qatar,QAT,exact,100.0,qatar
+France,france,FRA,exact,100.0,france
+Kingdom of Saudi Arabia,kingdom of saudi arabia,SAU,exception,100.0,
+Russian Federation,russian federation,RUS,exception,100.0,
+Uganda,uganda,UGA,exact,100.0,uganda
+India,india,IND,exact,100.0,india
+Bangladesh,bangladesh,BGD,exact,100.0,bangladesh
+Italy,italy,ITA,exact,100.0,italy
+Ethiopia,ethiopia,ETH,exact,100.0,ethiopia
+Mauritania,mauritania,MRT,exact,100.0,mauritania
+Senegal,senegal,SEN,exact,100.0,senegal
+Israel,israel,ISR,exact,100.0,israel
+Timor-Leste,timor leste,TLS,exact,100.0,timor leste
+Cambodia,cambodia,KHM,exact,100.0,cambodia
+Thailand,thailand,THA,exact,100.0,thailand
+Papua New Guinea,papua new guinea,PNG,exact,100.0,papua new guinea
+Morocco,morocco,MAR,exact,100.0,morocco
+La Réunion,la reunion,REU,exception,100.0,
+Mayotte,mayotte,MYT,exact,100.0,mayotte
+Mexico,mexico,MEX,exact,100.0,mexico
+Angola,angola,AGO,exact,100.0,angola
+United Republic of Tanzania,united republic of tanzania,TZA,exception,100.0,
+including human metapneumovirus,including human metapneumovirus,,unmatched,46.5,occupied palestinian territory including east jerusalem
+in the Northern Hemisphere,in the northern hemisphere,,unmatched,56.0,northern mariana islands
+Rwanda,rwanda,RWA,exact,100.0,rwanda
+Barbados,barbados,BRB,exact,100.0,barbados
+The Republic of Rwanda,republic of rwanda,RWA,exception,100.0,
+Viet Nam,viet nam,VNM,exception,100.0,
+Sweden,sweden,SWE,exact,100.0,sweden
+Iran (Islamic Republic of),iran islamic republic of,IRN,exception,100.0,
+South Africa,south africa,ZAF,exact,100.0,south africa
+Cuba,cuba,CUB,exact,100.0,cuba
+Australia,australia,AUS,exact,100.0,australia
+Chad,chad,TCD,exact,100.0,chad
+Spain,spain,ESP,exact,100.0,spain
+Uruguay,uruguay,URY,exact,100.0,uruguay
+Indonesia,indonesia,IDN,exact,100.0,indonesia
+Argentina,argentina,ARG,exact,100.0,argentina
+Zambia,zambia,ZMB,exact,100.0,zambia
+United Kingdom of Great Britain and Northern Ireland,united kingdom of great britain and northern ireland,GBR,exception,100.0,
+Northern China,northern china,CHN,exception,100.0,
+Guinea,guinea,GIN,exact,100.0,guinea
+Congo,congo,COG,exception,100.0,
+Poland,poland,POL,exact,100.0,poland
+the Netherlands,netherlands,NLD,exact,100.0,netherlands
+Chile,chile,CHL,exact,100.0,chile
+Peru,peru,PER,exact,100.0,peru
+United Arab Emirates,united arab emirates,ARE,exact,100.0,united arab emirates
+Brazil,brazil,BRA,exact,100.0,brazil
+Equatorial Guinea,equatorial guinea,GNQ,exact,100.0,equatorial guinea
+the United States of America,united states of america,USA,exception,100.0,
+United Kingdom,united kingdom,GBR,exact,100.0,united kingdom
+the United Republic of Tanzania,united republic of tanzania,TZA,exception,100.0,
+South Sudan,south sudan,SSD,exact,100.0,south sudan
+Burundi,burundi,BDI,exact,100.0,burundi
+Togo,togo,TGO,exact,100.0,togo
+Nepal,nepal,NPL,exact,100.0,nepal
+Mozambique,mozambique,MOZ,exact,100.0,mozambique
+Malawi,malawi,MWI,exact,100.0,malawi
+Oman,oman,OMN,exact,100.0,oman
+Paraguay,paraguay,PRY,exact,100.0,paraguay
+Ecuador,ecuador,ECU,exact,100.0,ecuador
+Sudan,sudan,SDN,exact,100.0,sudan
+East,east,,unmatched,54.5,austria
+West,west,,unmatched,54.5,estonia
+Haiti,haiti,HTI,exact,100.0,haiti
+Saudi Arabia,saudi arabia,SAU,exact,100.0,saudi arabia
+Lebanon,lebanon,LBN,exact,100.0,lebanon
+Pakistan,pakistan,PAK,exact,100.0,pakistan
+Ghana,ghana,GHA,exact,100.0,ghana
+the United Kingdom of Great Britain and Northern Ireland,united kingdom of great britain and northern ireland,GBR,exception,100.0,
+Algeria,algeria,DZA,exact,100.0,algeria
+Central Africa,central africa,,unmatched,73.7,central african republic
+Somalia,somalia,SOM,exact,100.0,somalia
+Iraq,iraq,IRQ,exact,100.0,iraq
+São Tomé and Príncipe,sao tome and principe,STP,exact,100.0,sao tome and principe
+Germany,germany,DEU,exact,100.0,germany
+Cameroon,cameroon,CMR,exact,100.0,cameroon
+China,china,CHN,exact,100.0,china
+Afghanistan,afghanistan,AFG,exact,100.0,afghanistan
+Benin,benin,BEN,exact,100.0,benin
+Republic of South Sudan,republic of south sudan,SSD,exception,100.0,
+Yemen,yemen,YEM,exception,100.0,
+Ukraine,ukraine,UKR,exact,100.0,ukraine
+Venezuela (Bolivarian Republic of),venezuela bolivarian republic of,VEN,exception,100.0,
+Madagascar,madagascar,MDG,exact,100.0,madagascar
+The Kingdom of Saudi Arabia,kingdom of saudi arabia,SAU,exception,100.0,
+Denmark,denmark,DNK,exact,100.0,denmark
+Burkina Faso,burkina faso,BFA,exact,100.0,burkina faso
+Lao People's Democratic Republic,lao people s democratic republic,LAO,exception,100.0,
+French Guiana,french guiana,GUF,exact,100.0,french guiana
+Gabon,gabon,GAB,exact,100.0,gabon
+French Territories of the Americas,french territories of the americas,,unmatched,62.1,united states of america
+Central African Republic,central african republic,CAF,exact,100.0,central african republic
+The United Arab Emirates,united arab emirates,ARE,exact,100.0,united arab emirates
+Japan,japan,JPN,exact,100.0,japan
