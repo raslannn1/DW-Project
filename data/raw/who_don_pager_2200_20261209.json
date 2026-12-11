@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2004DON145",
+   "PublicationDateAndTime": "2004-09-27T10:00:00Z",
+   "Title": "Cholera - Chad"
+  },
+  {
+   "UrlName": "2004_09_27a-en",
+   "PublicationDateAndTime": "2004-09-27T00:00:00Z",
+   "Title": "Hepatitis E in Chad - update 4"
+  },
+  {
+   "UrlName": "2004_09_15-en",
+   "PublicationDateAndTime": "2004-09-15T00:00:00Z",
+   "Title": "Hepatitis E in Chad - update 3"
+  },
+  {
+   "UrlName": "2004_09_14-en",
+   "PublicationDateAndTime": "2004-09-14T00:00:00Z",
+   "Title": "Yellow fever in Venezuela"
+  },
+  {
+   "UrlName": "2004_09_09-en",
+   "PublicationDateAndTime": "2004-09-09T00:00:00Z",
+   "Title": "Avian influenza – situation in Thailand"
+  },
+  {
+   "UrlName": "2004_09_08-en",
+   "PublicationDateAndTime": "2004-09-08T00:00:00Z",
+   "Title": "Hepatitis E in Sudan - update 2"
+  },
+  {
+   "UrlName": "2004_09_07-en",
+   "PublicationDateAndTime": "2004-09-07T00:00:00Z",
+   "Title": "Avian influenza – update: situation in Viet Nam"
+  },
+  {
+   "UrlName": "2004_09_06-en",
+   "PublicationDateAndTime": "2004-09-06T00:00:00Z",
+   "Title": "Hepatitis E in Chad - update 2"
+  },
+  {
+   "UrlName": "2004DON144",
+   "PublicationDateAndTime": "2004-09-01T10:00:00Z",
+   "Title": "Cholera - Chad"
+  },
+  {
+   "UrlName": "2004_09_01a-en",
+   "PublicationDateAndTime": "2004-09-01T00:00:00Z",
+   "Title": "Rabies in France"
+  },
+  {
+   "UrlName": "2004_08_31-en",
+   "PublicationDateAndTime": "2004-08-31T00:00:00Z",
+   "Title": "Hepatitis E in Chad - update"
+  },
+  {
+   "UrlName": "2004_08_30-en",
+   "PublicationDateAndTime": "2004-08-30T00:00:00Z",
+   "Title": "Hepatitis E in Sudan - update"
+  },
+  {
+   "UrlName": "2004_08_25-en",
+   "PublicationDateAndTime": "2004-08-25T00:00:00Z",
+   "Title": "Avian influenza - update: Implications of H5N1 infections in pigs in China"
+  },
+  {
+   "UrlName": "2004_08_20-en",
+   "PublicationDateAndTime": "2004-08-20T00:00:00Z",
+   "Title": "Avian influenza: H5N1 detected in pigs in China"
+  },
+  {
+   "UrlName": "2004_08_19-en",
+   "PublicationDateAndTime": "2004-08-19T00:00:00Z",
+   "Title": "Hepatitis E in Chad"
+  },
+  {
+   "UrlName": "2004_08_18-en",
+   "PublicationDateAndTime": "2004-08-18T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam"
+  },
+  {
+   "UrlName": "2004_08_13-en",
+   "PublicationDateAndTime": "2004-08-13T00:00:00Z",
+   "Title": "Human cases of avian influenza: situation in Viet Nam"
+  },
+  {
+   "UrlName": "2004_08_12-en",
+   "PublicationDateAndTime": "2004-08-12T00:00:00Z",
+   "Title": "Three fatal human cases of avian influenza confirmed in Viet Nam"
+  },
+  {
+   "UrlName": "2004_08_10-en",
+   "PublicationDateAndTime": "2004-08-10T00:00:00Z",
+   "Title": "Hepatitis E in Sudan"
+  },
+  {
+   "UrlName": "2004_08_07-en",
+   "PublicationDateAndTime": "2004-08-07T00:00:00Z",
+   "Title": "WHO announces end of Ebola outbreak in southern Sudan"
+  },
+  {
+   "UrlName": "2004_07_30-en",
+   "PublicationDateAndTime": "2004-07-30T00:00:00Z",
+   "Title": "Avian Influenza - Assessment of the current situation"
+  },
+  {
+   "UrlName": "2004_07_16-en",
+   "PublicationDateAndTime": "2004-07-16T00:00:00Z",
+   "Title": "Avian Influenza - Necessary precautions to prevent human infection of H5N1, need for virus sharing"
+  },
+  {
+   "UrlName": "2004_07_14-en",
+   "PublicationDateAndTime": "2004-07-14T00:00:00Z",
+   "Title": "Shigellosis in Sudan"
+  },
+  {
+   "UrlName": "2004_07_08-en",
+   "PublicationDateAndTime": "2004-07-08T00:00:00Z",
+   "Title": "Avian influenza - Current evaluation of risks to humans from H5N1 following recent reports"
+  },
+  {
+   "UrlName": "2004_07_06-en",
+   "PublicationDateAndTime": "2004-07-06T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in south Sudan - update 8"
+  },
+  {
+   "UrlName": "2004_06_22-en",
+   "PublicationDateAndTime": "2004-06-22T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in south Sudan - update 7"
+  },
+  {
+   "UrlName": "2004DON143",
+   "PublicationDateAndTime": "2004-06-17T10:00:00Z",
+   "Title": "Ebola virus disease - South Sudan"
+  },
+  {
+   "UrlName": "2004_06_17a-en",
+   "PublicationDateAndTime": "2004-06-17T00:00:00Z",
+   "Title": "Leptospirosis in Kenya"
+  },
+  {
+   "UrlName": "2004_06_15-en",
+   "PublicationDateAndTime": "2004-06-15T00:00:00Z",
+   "Title": "Cholera in Cameroon"
+  },
+  {
+   "UrlName": "2004_06_11-en",
+   "PublicationDateAndTime": "2004-06-11T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in south Sudan - update 5"
+  },
+  {
+   "UrlName": "2004_06_07-en",
+   "PublicationDateAndTime": "2004-06-07T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in south Sudan - update 4"
+  },
+  {
+   "UrlName": "2004DON142",
+   "PublicationDateAndTime": "2004-06-02T10:00:00Z",
+   "Title": "Cholera - Niger"
+  },
+  {
+   "UrlName": "2004_06_02a-en",
+   "PublicationDateAndTime": "2004-06-02T00:00:00Z",
+   "Title": "Salmonella Enteritidis in the United States of America"
+  },
+  {
+   "UrlName": "2004DON141",
+   "PublicationDateAndTime": "2004-06-01T10:00:00Z",
+   "Title": "Yellow fever - Burkina Faso"
+  },
+  {
+   "UrlName": "2004_06_01a-en",
+   "PublicationDateAndTime": "2004-06-01T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in south Sudan - update 3"
+  },
+  {
+   "UrlName": "2004_05_26-en",
+   "PublicationDateAndTime": "2004-05-26T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in south Sudan - update 2"
+  },
+  {
+   "UrlName": "2004_05_24-en",
+   "PublicationDateAndTime": "2004-05-24T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in south Sudan - update"
+  },
+  {
+   "UrlName": "2004DON140",
+   "PublicationDateAndTime": "2004-05-18T10:00:00Z",
+   "Title": "Suspected acute haemorrhagic fever syndrome - South Sudan"
+  },
+  {
+   "UrlName": "2004_05_18a-en",
+   "PublicationDateAndTime": "2004-05-18T00:00:00Z",
+   "Title": "China’s latest SARS outbreak has been contained, but biosafety concerns remain – Update 7"
+  },
+  {
+   "UrlName": "2004DON139",
+   "PublicationDateAndTime": "2004-05-11T10:00:00Z",
+   "Title": "Yellow fever - Burkina Faso"
+  }
+ ]
+}

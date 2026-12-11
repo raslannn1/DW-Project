@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2002_10_18-en",
+   "PublicationDateAndTime": "2002-10-18T00:00:00Z",
+   "Title": "2002 - Yellow fever in Senegal - Update 2"
+  },
+  {
+   "UrlName": "2002DON194",
+   "PublicationDateAndTime": "2002-10-15T10:00:00Z",
+   "Title": "West Nile virus - United States of America"
+  },
+  {
+   "UrlName": "2002_10_15a-en",
+   "PublicationDateAndTime": "2002-10-15T00:00:00Z",
+   "Title": "2002 - West Nile virus in Canada - Update 4"
+  },
+  {
+   "UrlName": "2002_10_11-en",
+   "PublicationDateAndTime": "2002-10-11T00:00:00Z",
+   "Title": "2002 - Yellow fever in Senegal - Update"
+  },
+  {
+   "UrlName": "2002_10_04-en",
+   "PublicationDateAndTime": "2002-10-04T00:00:00Z",
+   "Title": "2002 - Yellow fever in Senegal"
+  },
+  {
+   "UrlName": "2002_10_02-en",
+   "PublicationDateAndTime": "2002-10-02T00:00:00Z",
+   "Title": "2002 - Meningococcal disease in the Great Lakes area (Burundi, United Republic of Tanzania) - Update 3"
+  },
+  {
+   "UrlName": "2002DON193",
+   "PublicationDateAndTime": "2002-10-01T10:00:00Z",
+   "Title": "West Nile virus - United States of America"
+  },
+  {
+   "UrlName": "2002_10_01a-en",
+   "PublicationDateAndTime": "2002-10-01T00:00:00Z",
+   "Title": "2002 - West Nile virus in Canada - Update 3"
+  },
+  {
+   "UrlName": "2002_09_24-en",
+   "PublicationDateAndTime": "2002-09-24T00:00:00Z",
+   "Title": "2002 - West Nile virus in the United States - Update 4"
+  },
+  {
+   "UrlName": "2002_09_20-en",
+   "PublicationDateAndTime": "2002-09-20T00:00:00Z",
+   "Title": "2002 - West Nile virus in Canada - Update 2"
+  },
+  {
+   "UrlName": "2002_09_18-en",
+   "PublicationDateAndTime": "2002-09-18T00:00:00Z",
+   "Title": "2002 - West Nile virus in Canada - Update"
+  },
+  {
+   "UrlName": "2002_09_17-en",
+   "PublicationDateAndTime": "2002-09-17T00:00:00Z",
+   "Title": "2002 - West Nile virus in the United States - Update 3"
+  },
+  {
+   "UrlName": "2002_09_16-en",
+   "PublicationDateAndTime": "2002-09-16T00:00:00Z",
+   "Title": "2002 - Cholera in Democratic Republic of Congo"
+  },
+  {
+   "UrlName": "2002DON191",
+   "PublicationDateAndTime": "2002-09-13T10:00:00Z",
+   "Title": "Cholera - Malawi"
+  },
+  {
+   "UrlName": "2002_09_13a-en",
+   "PublicationDateAndTime": "2002-09-13T00:00:00Z",
+   "Title": "2002 - Cholera in Liberia"
+  },
+  {
+   "UrlName": "2002DON190",
+   "PublicationDateAndTime": "2002-09-12T10:00:00Z",
+   "Title": "West Nile virus - United States of America"
+  },
+  {
+   "UrlName": "2002_09_12a-en",
+   "PublicationDateAndTime": "2002-09-12T00:00:00Z",
+   "Title": "2002 - Meningococcal disease in the Great Lakes area (Burundi, Rwanda, United Republic of Tanzania) - Update 2"
+  },
+  {
+   "UrlName": "2002_09_12b-en",
+   "PublicationDateAndTime": "2002-09-12T00:00:00Z",
+   "Title": "2002 - West Nile virus in Canada"
+  },
+  {
+   "UrlName": "2002_09_06-en",
+   "PublicationDateAndTime": "2002-09-06T00:00:00Z",
+   "Title": "2002 - Cholera in Malawi"
+  },
+  {
+   "UrlName": "2002_09_04-en",
+   "PublicationDateAndTime": "2002-09-04T00:00:00Z",
+   "Title": "2002 - Meningococcal disease in the Great Lakes area (Burundi, Rwanda, United Republic of Tanzania) - Update"
+  },
+  {
+   "UrlName": "2002_09_03a-en",
+   "PublicationDateAndTime": "2002-09-03T00:00:00Z",
+   "Title": "2002 - West Nile virus in the United States Update"
+  },
+  {
+   "UrlName": "2002DON189",
+   "PublicationDateAndTime": "2002-08-30T10:00:00Z",
+   "Title": "Influenza A (H3N2) virus - Madagascar"
+  },
+  {
+   "UrlName": "2002_08_30a-en",
+   "PublicationDateAndTime": "2002-08-30T00:00:00Z",
+   "Title": "2002- Acute neurological syndrome in Bangladesh - Update 3"
+  },
+  {
+   "UrlName": "2002_08_29-en",
+   "PublicationDateAndTime": "2002-08-29T00:00:00Z",
+   "Title": "2002 - Cholera in Burundi- Update 2"
+  },
+  {
+   "UrlName": "2002_08_28-en",
+   "PublicationDateAndTime": "2002-08-28T00:00:00Z",
+   "Title": "2002 - Influenza in Madagascar - Update 5"
+  },
+  {
+   "UrlName": "2002_08_27-en",
+   "PublicationDateAndTime": "2002-08-27T00:00:00Z",
+   "Title": "2002 - West Nile virus in the United States"
+  },
+  {
+   "UrlName": "2002DON188",
+   "PublicationDateAndTime": "2002-08-23T10:00:00Z",
+   "Title": "Influenza A (H3N2) virus - Madagascar"
+  },
+  {
+   "UrlName": "2002_08_23a-en",
+   "PublicationDateAndTime": "2002-08-23T00:00:00Z",
+   "Title": "2002 - Meningococcal disease in the Great Lakes area (Burundi, Rwanda)"
+  },
+  {
+   "UrlName": "2002_03_21a-en",
+   "PublicationDateAndTime": "2002-08-21T00:00:00Z",
+   "Title": "2002 - Meningococcal disease in Burkina Faso - Update 2"
+  },
+  {
+   "UrlName": "2002DON187",
+   "PublicationDateAndTime": "2002-08-16T10:00:00Z",
+   "Title": "Dengue - Ecuador"
+  },
+  {
+   "UrlName": "2002_08_16a-en",
+   "PublicationDateAndTime": "2002-08-16T00:00:00Z",
+   "Title": "2002 - Influenza in Madagascar - Update 3"
+  },
+  {
+   "UrlName": "2002_08_14-en",
+   "PublicationDateAndTime": "2002-08-14T00:00:00Z",
+   "Title": "2002 - Cholera in Burundi- Update"
+  },
+  {
+   "UrlName": "2002DON186",
+   "PublicationDateAndTime": "2002-08-13T10:00:00Z",
+   "Title": "Influenza - Madagascar"
+  },
+  {
+   "UrlName": "2002_08_13a-en",
+   "PublicationDateAndTime": "2002-08-13T00:00:00Z",
+   "Title": "2002 - Cholera in Côte d'Ivoir"
+  },
+  {
+   "UrlName": "2002_08_07-en",
+   "PublicationDateAndTime": "2002-08-07T00:00:00Z",
+   "Title": "2002 - Influenza in Madagascar - Update"
+  },
+  {
+   "UrlName": "2002_08_05-en",
+   "PublicationDateAndTime": "2002-08-05T00:00:00Z",
+   "Title": "2002 - Acute respiratory syndrome in Madagascar"
+  },
+  {
+   "UrlName": "2002_07_24-en",
+   "PublicationDateAndTime": "2002-07-24T00:00:00Z",
+   "Title": "2002 - Cholera in Niger"
+  },
+  {
+   "UrlName": "2002DON185",
+   "PublicationDateAndTime": "2002-07-19T10:00:00Z",
+   "Title": "Cholera - Burundi"
+  },
+  {
+   "UrlName": "2002_07_19b-en",
+   "PublicationDateAndTime": "2002-07-19T00:00:00Z",
+   "Title": "2002 - Dengue/dengue haemorrhagic fever in Honduras"
+  },
+  {
+   "UrlName": "2002_07_19a-en",
+   "PublicationDateAndTime": "2002-07-19T00:00:00Z",
+   "Title": "2002 - Dengue/dengue haemorrhagic fever in El Salvador - Update 2"
+  }
+ ]
+}

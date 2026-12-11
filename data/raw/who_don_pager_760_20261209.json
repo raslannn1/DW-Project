@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "6-april-2016-yellow-fever-kenya-en",
+   "PublicationDateAndTime": "2016-04-06T00:00:00Z",
+   "Title": "Yellow Fever – Kenya"
+  },
+  {
+   "UrlName": "6-april-2016-yellow-fever-china-en",
+   "PublicationDateAndTime": "2016-04-06T00:00:00Z",
+   "Title": "Yellow Fever – China"
+  },
+  {
+   "UrlName": "1-april-2016-microcephaly-france-en",
+   "PublicationDateAndTime": "2016-04-01T00:00:00Z",
+   "Title": "Microcephaly – France - Martinique"
+  },
+  {
+   "UrlName": "29-march-2016-zika-dominica-and-cuba-en",
+   "PublicationDateAndTime": "2016-03-29T00:00:00Z",
+   "Title": "Zika virus infection – Dominica and Cuba"
+  },
+  {
+   "UrlName": "29-march-2016-gbs-panama-en",
+   "PublicationDateAndTime": "2016-03-29T00:00:00Z",
+   "Title": "Guillain-Barré syndrome – Panama"
+  },
+  {
+   "UrlName": "29-march-2016-microcephaly-panama-en",
+   "PublicationDateAndTime": "2016-03-29T00:00:00Z",
+   "Title": "Microcephaly – Panama"
+  },
+  {
+   "UrlName": "29-march-2016-yellow-fever-china-en",
+   "PublicationDateAndTime": "2016-03-29T00:00:00Z",
+   "Title": "Yellow Fever – China"
+  },
+  {
+   "UrlName": "29-march-2016-avian-ah7n9-china-en",
+   "PublicationDateAndTime": "2016-03-29T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "23-march-2016-lassa-fever-germany-en",
+   "PublicationDateAndTime": "2016-03-23T00:00:00Z",
+   "Title": "Lassa Fever – Germany"
+  },
+  {
+   "UrlName": "23-march-2016-lassa-fever-togo-en",
+   "PublicationDateAndTime": "2016-03-23T00:00:00Z",
+   "Title": "Lassa Fever – Togo"
+  },
+  {
+   "UrlName": "23-march-2016-ah5n6-china-en",
+   "PublicationDateAndTime": "2016-03-23T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H5N6) virus – China"
+  },
+  {
+   "UrlName": "23-march-2016-avian-ah7n9-china-en",
+   "PublicationDateAndTime": "2016-03-23T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "23-march-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-03-23T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "22-march-2016-yellow-fever-angola-en",
+   "PublicationDateAndTime": "2016-03-22T00:00:00Z",
+   "Title": "Yellow Fever – Angola"
+  },
+  {
+   "UrlName": "21-march-2016-gbs-usa-en",
+   "PublicationDateAndTime": "2016-03-21T00:00:00Z",
+   "Title": "Guillain-Barré syndrome – United States of America"
+  },
+  {
+   "UrlName": "21-march-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-03-21T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "18-march-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-03-18T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "16-march-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-03-16T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "14-march-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-03-14T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "14-march-2016-chikungunya-argentina-en",
+   "PublicationDateAndTime": "2016-03-14T00:00:00Z",
+   "Title": "Chikungunya – Argentina"
+  },
+  {
+   "UrlName": "10-march-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-03-10T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "10-march-2016-mers-qatar-en",
+   "PublicationDateAndTime": "2016-03-10T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Qatar"
+  },
+  {
+   "UrlName": "10-march-2016-dengue-uruguay-en",
+   "PublicationDateAndTime": "2016-03-10T00:00:00Z",
+   "Title": "Dengue – Uruguay"
+  },
+  {
+   "UrlName": "7-march-2016-zika-argentina-and-france-en",
+   "PublicationDateAndTime": "2016-03-07T00:00:00Z",
+   "Title": "Zika virus disease – Argentina and France"
+  },
+  {
+   "UrlName": "7-march-2016-gbs-french-polynesia-en",
+   "PublicationDateAndTime": "2016-03-07T00:00:00Z",
+   "Title": "Guillain-Barré syndrome – France - French Polynesia"
+  },
+  {
+   "UrlName": "4-march-2016-zika-sint-maarten-en",
+   "PublicationDateAndTime": "2016-03-04T00:00:00Z",
+   "Title": "Zika virus infection – Netherlands - Sint Maarten"
+  },
+  {
+   "UrlName": "1-march-2016-zika-st-vincent-and-grenadines-en",
+   "PublicationDateAndTime": "2016-03-01T00:00:00Z",
+   "Title": "Zika virus infection – Saint Vincent and the Grenadines"
+  },
+  {
+   "UrlName": "29-february-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-02-29T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "29-february-2016-zika-trinidad-and-tobago-en",
+   "PublicationDateAndTime": "2016-02-29T00:00:00Z",
+   "Title": "Zika virus disease – Trinidad and Tobago"
+  },
+  {
+   "UrlName": "25-february-2016-polio-lao-en",
+   "PublicationDateAndTime": "2016-02-25T00:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 1– Lao People’s Democratic Republic"
+  },
+  {
+   "UrlName": "25-february-2016-dengue-en",
+   "PublicationDateAndTime": "2016-02-25T00:00:00Z",
+   "Title": "Dengue – Uruguay"
+  },
+  {
+   "UrlName": "25-february-2016-avian-influenza-china-en",
+   "PublicationDateAndTime": "2016-02-25T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "22-february-2016-zika-netherlands-en",
+   "PublicationDateAndTime": "2016-02-22T00:00:00Z",
+   "Title": "Zika virus disease – Netherlands - Bonaire and Aruba"
+  },
+  {
+   "UrlName": "19-february-2016-lassa-fever-benin-en",
+   "PublicationDateAndTime": "2016-02-19T00:00:00Z",
+   "Title": "Lassa fever – Benin"
+  },
+  {
+   "UrlName": "12-february-2016-yellow-fever-angola-en",
+   "PublicationDateAndTime": "2016-02-12T00:00:00Z",
+   "Title": "Yellow fever – Angola"
+  },
+  {
+   "UrlName": "12-february-2016-microcephaly-usa-en",
+   "PublicationDateAndTime": "2016-02-12T00:00:00Z",
+   "Title": "Microcephaly – United States of America"
+  },
+  {
+   "UrlName": "12-february-2016-zika-usa-en",
+   "PublicationDateAndTime": "2016-02-12T00:00:00Z",
+   "Title": "Zika virus disease – United States of America"
+  },
+  {
+   "UrlName": "12-february-2016-gbs-colombia-venezuela-en",
+   "PublicationDateAndTime": "2016-02-12T00:00:00Z",
+   "Title": "Guillain-Barré syndrome – Colombia and Venezuela"
+  },
+  {
+   "UrlName": "10-february-2016-avian-influenza-china-en",
+   "PublicationDateAndTime": "2016-02-10T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "8-february-2016-zika-maldives-en",
+   "PublicationDateAndTime": "2016-02-08T00:00:00Z",
+   "Title": "Zika virus disease – Maldives"
+  }
+ ]
+}

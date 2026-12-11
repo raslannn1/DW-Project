@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 131,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1961",
+   "value": 3609800,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1960",
+   "value": 3581239,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2025",
+   "value": 5494691,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2024",
+   "value": 5281538,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2023",
+   "value": 5049269,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2022",
+   "value": 4730226,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2021",
+   "value": 4500424,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2020",
+   "value": 4522497,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2019",
+   "value": 4591241,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2018",
+   "value": 4597877,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2017",
+   "value": 4537396,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2016",
+   "value": 4390877,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2015",
+   "value": 4184895,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2014",
+   "value": 4002439,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2013",
+   "value": 3833913,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2012",
+   "value": 3547106,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2011",
+   "value": 3076763,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2010",
+   "value": 2757446,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2009",
+   "value": 2684659,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2008",
+   "value": 2626529,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2007",
+   "value": 2570174,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2006",
+   "value": 2514795,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2005",
+   "value": 2459802,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2004",
+   "value": 2404821,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2003",
+   "value": 2363796,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2002",
+   "value": 2337140,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2001",
+   "value": 2310217,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "2000",
+   "value": 2282131,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1999",
+   "value": 2252909,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1998",
+   "value": 2222489,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1997",
+   "value": 2190720,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1996",
+   "value": 2156926,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1995",
+   "value": 2120528,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1994",
+   "value": 2081834,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1993",
+   "value": 2021675,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1992",
+   "value": 1938238,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1991",
+   "value": 1851473,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1990",
+   "value": 1763954,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1989",
+   "value": 1676228,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1988",
+   "value": 1588568,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1987",
+   "value": 1500996,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1986",
+   "value": 1413419,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1985",
+   "value": 1325480,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1984",
+   "value": 1247716,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1983",
+   "value": 1181459,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1982",
+   "value": 1117678,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1981",
+   "value": 1057320,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1980",
+   "value": 1001248,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1979",
+   "value": 949116,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1978",
+   "value": 900304,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1977",
+   "value": 855314,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1976",
+   "value": 814701,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1975",
+   "value": 778864,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1974",
+   "value": 746988,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1973",
+   "value": 721179,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1972",
+   "value": 700593,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1971",
+   "value": 681119,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1970",
+   "value": 662680,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1969",
+   "value": 645255,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1968",
+   "value": 628798,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1967",
+   "value": 613318,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1966",
+   "value": 598804,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1965",
+   "value": 585236,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1964",
+   "value": 572577,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1963",
+   "value": 560827,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1962",
+   "value": 549941,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1961",
+   "value": 539854,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OM",
+    "value": "Oman"
+   },
+   "countryiso3code": "OMN",
+   "date": "1960",
+   "value": 530485,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2025",
+   "value": 255219554,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2024",
+   "value": 251269164,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2023",
+   "value": 247504495,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2022",
+   "value": 243700667,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2021",
+   "value": 239477801,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2020",
+   "value": 235001746,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2019",
+   "value": 230800899,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2018",
+   "value": 226928892,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2017",
+   "value": 223273967,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2016",
+   "value": 220138869,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2015",
+   "value": 217290883,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2014",
+   "value": 214264647,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2013",
+   "value": 211073978,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2012",
+   "value": 207667125,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2011",
+   "value": 203746065,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2010",
+   "value": 199239047,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2009",
+   "value": 194376534,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2008",
+   "value": 189499113,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2007",
+   "value": 184493231,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2006",
+   "value": 179682690,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2005",
+   "value": 175453212,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2004",
+   "value": 171286000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2003",
+   "value": 167110248,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2002",
+   "value": 163222549,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2001",
+   "value": 159270907,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2000",
+   "value": 154879127,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "1999",
+   "value": 150565377,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "1998",
+   "value": 146522356,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "1997",
+   "value": 142531804,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "1996",
+   "value": 138557092,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "1995",
+   "value": 134582253,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "1994",
+   "value": 130748083,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

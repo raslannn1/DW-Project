@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 76,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1983",
+   "value": 37740817,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1982",
+   "value": 36701290,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1981",
+   "value": 35304012,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1980",
+   "value": 34428514,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1979",
+   "value": 34238652,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1978",
+   "value": 33734592,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1977",
+   "value": 33167272,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1976",
+   "value": 32534418,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1975",
+   "value": 31723252,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1974",
+   "value": 30957273,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1973",
+   "value": 30166785,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1972",
+   "value": 29374608,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1971",
+   "value": 28600106,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1970",
+   "value": 27829128,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1969",
+   "value": 27072571,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1968",
+   "value": 26337930,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1967",
+   "value": 25620276,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1966",
+   "value": 24952689,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1965",
+   "value": 24310612,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1964",
+   "value": 23666548,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1963",
+   "value": 23051637,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1962",
+   "value": 22465126,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1961",
+   "value": 21906102,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ET",
+    "value": "Ethiopia"
+   },
+   "countryiso3code": "ETH",
+   "date": "1960",
+   "value": 21376693,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2025",
+   "value": 54900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2024",
+   "value": 54640,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2023",
+   "value": 54398,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2022",
+   "value": 53903,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2021",
+   "value": 53291,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2020",
+   "value": 52561,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2019",
+   "value": 51790,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2018",
+   "value": 50997,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2017",
+   "value": 50179,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2016",
+   "value": 49463,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2015",
+   "value": 48898,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2014",
+   "value": 48427,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2013",
+   "value": 48245,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2012",
+   "value": 48290,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2011",
+   "value": 48542,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2010",
+   "value": 48656,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2009",
+   "value": 48790,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2008",
+   "value": 48547,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2007",
+   "value": 48378,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2006",
+   "value": 48335,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2005",
+   "value": 48359,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2004",
+   "value": 48384,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2003",
+   "value": 48032,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2002",
+   "value": 47335,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2001",
+   "value": 46635,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "2000",
+   "value": 45754,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1999",
+   "value": 45146,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1998",
+   "value": 44674,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1997",
+   "value": 44132,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1996",
+   "value": 43581,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1995",
+   "value": 43611,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1994",
+   "value": 44695,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1993",
+   "value": 46474,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1992",
+   "value": 47287,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1991",
+   "value": 47447,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1990",
+   "value": 47741,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1989",
+   "value": 47959,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1988",
+   "value": 47356,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1987",
+   "value": 46702,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1986",
+   "value": 46132,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1985",
+   "value": 45709,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1984",
+   "value": 45141,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1983",
+   "value": 44670,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1982",
+   "value": 44171,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1981",
+   "value": 43626,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1980",
+   "value": 43072,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1979",
+   "value": 42521,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1978",
+   "value": 41968,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1977",
+   "value": 41468,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1976",
+   "value": 41020,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1975",
+   "value": 40568,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1974",
+   "value": 40106,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1973",
+   "value": 39636,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1972",
+   "value": 39172,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1971",
+   "value": 38703,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1970",
+   "value": 38269,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1969",
+   "value": 37907,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1968",
+   "value": 37560,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1967",
+   "value": 37202,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1966",
+   "value": 36816,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1965",
+   "value": 36347,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1964",
+   "value": 35847,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1963",
+   "value": 35391,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1962",
+   "value": 34963,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1961",
+   "value": 34557,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FO",
+    "value": "Faroe Islands"
+   },
+   "countryiso3code": "FRO",
+   "date": "1960",
+   "value": 34127,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FJ",
+    "value": "Fiji"
+   },
+   "countryiso3code": "FJI",
+   "date": "2025",
+   "value": 933154,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FJ",
+    "value": "Fiji"
+   },
+   "countryiso3code": "FJI",
+   "date": "2024",
+   "value": 928784,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FJ",
+    "value": "Fiji"
+   },
+   "countryiso3code": "FJI",
+   "date": "2023",
+   "value": 924145,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FJ",
+    "value": "Fiji"
+   },
+   "countryiso3code": "FJI",
+   "date": "2022",
+   "value": 919422,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FJ",
+    "value": "Fiji"
+   },
+   "countryiso3code": "FJI",
+   "date": "2021",
+   "value": 916711,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FJ",
+    "value": "Fiji"
+   },
+   "countryiso3code": "FJI",
+   "date": "2020",
+   "value": 914963,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FJ",
+    "value": "Fiji"
+   },
+   "countryiso3code": "FJI",
+   "date": "2019",
+   "value": 914899,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FJ",
+    "value": "Fiji"
+   },
+   "countryiso3code": "FJI",
+   "date": "2018",
+   "value": 917180,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FJ",
+    "value": "Fiji"
+   },
+   "countryiso3code": "FJI",
+   "date": "2017",
+   "value": 918759,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FJ",
+    "value": "Fiji"
+   },
+   "countryiso3code": "FJI",
+   "date": "2016",
+   "value": 919166,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

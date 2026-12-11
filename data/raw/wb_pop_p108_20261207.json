@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 108,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2017",
+   "value": 6738770,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2016",
+   "value": 6632126,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2015",
+   "value": 6531819,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2014",
+   "value": 6427252,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2013",
+   "value": 6304628,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2012",
+   "value": 6179328,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2011",
+   "value": 6343203,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2010",
+   "value": 6497839,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2009",
+   "value": 6366686,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2008",
+   "value": 6235430,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2007",
+   "value": 6104380,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2006",
+   "value": 5980211,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2005",
+   "value": 5858798,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2004",
+   "value": 5736693,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2003",
+   "value": 5619398,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2002",
+   "value": 5508410,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2001",
+   "value": 5403639,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2000",
+   "value": 5305021,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1999",
+   "value": 5218038,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1998",
+   "value": 5140704,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1997",
+   "value": 5064639,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1996",
+   "value": 4987393,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1995",
+   "value": 4906843,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1994",
+   "value": 4822037,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1993",
+   "value": 4733045,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1992",
+   "value": 4640352,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1991",
+   "value": 4544400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1990",
+   "value": 4445239,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1989",
+   "value": 4342920,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1988",
+   "value": 4237755,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1987",
+   "value": 4129739,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1986",
+   "value": 4017403,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1985",
+   "value": 3898745,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1984",
+   "value": 3773633,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1983",
+   "value": 3718961,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1982",
+   "value": 3724765,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1981",
+   "value": 3621486,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1980",
+   "value": 3424378,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1979",
+   "value": 3233846,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1978",
+   "value": 3052526,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1977",
+   "value": 2881533,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1976",
+   "value": 2721237,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1975",
+   "value": 2571556,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1974",
+   "value": 2432211,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1973",
+   "value": 2314193,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1972",
+   "value": 2226091,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1971",
+   "value": 2153534,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1970",
+   "value": 2082589,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1969",
+   "value": 2014293,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1968",
+   "value": 1952781,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1967",
+   "value": 1898199,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1966",
+   "value": 1849063,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1965",
+   "value": 1804015,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1964",
+   "value": 1753691,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1963",
+   "value": 1690457,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1962",
+   "value": 1621960,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1961",
+   "value": 1555699,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "1960",
+   "value": 1492890,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2025",
+   "value": 41024,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2024",
+   "value": 40450,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2023",
+   "value": 39846,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2022",
+   "value": 39493,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2021",
+   "value": 39182,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2020",
+   "value": 38901,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2019",
+   "value": 38563,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2018",
+   "value": 38246,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2017",
+   "value": 37962,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2016",
+   "value": 37716,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2015",
+   "value": 37494,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2014",
+   "value": 37248,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2013",
+   "value": 36984,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2012",
+   "value": 36657,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2011",
+   "value": 36312,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2010",
+   "value": 36022,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2009",
+   "value": 35742,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2008",
+   "value": 35473,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2007",
+   "value": 35262,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2006",
+   "value": 35037,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2005",
+   "value": 34753,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2004",
+   "value": 34447,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2003",
+   "value": 34079,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2002",
+   "value": 33694,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2001",
+   "value": 33194,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "2000",
+   "value": 32645,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1999",
+   "value": 32221,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1998",
+   "value": 31668,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1997",
+   "value": 31232,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1996",
+   "value": 31033,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1995",
+   "value": 30776,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1994",
+   "value": 30470,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1993",
+   "value": 30089,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1992",
+   "value": 29627,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1991",
+   "value": 29209,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1990",
+   "value": 28742,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1989",
+   "value": 28317,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1988",
+   "value": 27948,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1987",
+   "value": 27557,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1986",
+   "value": 27238,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1985",
+   "value": 26878,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1984",
+   "value": 26596,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

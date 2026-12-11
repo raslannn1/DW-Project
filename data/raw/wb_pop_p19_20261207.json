@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 19,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2007",
+   "value": 5438471388,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2006",
+   "value": 5362644527,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2005",
+   "value": 5286284172,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2004",
+   "value": 5210186432,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2003",
+   "value": 5134151809,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2002",
+   "value": 5058611691,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2001",
+   "value": 4982645927,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2000",
+   "value": 4905832166,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1999",
+   "value": 4828702462,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1998",
+   "value": 4750833060,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1997",
+   "value": 4672049917,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1996",
+   "value": 4593154555,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1995",
+   "value": 4514148949,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1994",
+   "value": 4435669010,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1993",
+   "value": 4357137200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1992",
+   "value": 4277557740,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1991",
+   "value": 4197582653,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1990",
+   "value": 4116772079,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1989",
+   "value": 4032611966,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1988",
+   "value": 3950371125,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1987",
+   "value": 3868162984,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1986",
+   "value": 3786649571,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1985",
+   "value": 3707314771,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1984",
+   "value": 3630123156,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1983",
+   "value": 3554471904,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1982",
+   "value": 3478725710,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1981",
+   "value": 3404152886,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1980",
+   "value": 3333467492,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1979",
+   "value": 3264648676,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1978",
+   "value": 3196950763,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1977",
+   "value": 3131112735,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1976",
+   "value": 3066514851,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1975",
+   "value": 3001487271,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1974",
+   "value": 2935746366,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1973",
+   "value": 2868812682,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1972",
+   "value": 2801673197,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1971",
+   "value": 2735630269,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1970",
+   "value": 2668692269,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1969",
+   "value": 2602334485,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1968",
+   "value": 2537683156,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1967",
+   "value": 2475333466,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1966",
+   "value": 2414825525,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1965",
+   "value": 2354519602,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1964",
+   "value": 2297771319,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1963",
+   "value": 2241921485,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1962",
+   "value": 2186539277,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1961",
+   "value": 2143318773,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "1960",
+   "value": 2113255298,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2025",
+   "value": 767490169,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2024",
+   "value": 747152629,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2023",
+   "value": 727162058,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2022",
+   "value": 707776045,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2021",
+   "value": 689336827,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2020",
+   "value": 670891024,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2019",
+   "value": 652255298,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2018",
+   "value": 633927417,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2017",
+   "value": 616499860,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2016",
+   "value": 600009187,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2015",
+   "value": 584512207,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2014",
+   "value": 570113927,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2013",
+   "value": 556241191,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2012",
+   "value": 542350920,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2011",
+   "value": 527892250,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2010",
+   "value": 513321520,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2009",
+   "value": 499033157,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2008",
+   "value": 485037568,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2007",
+   "value": 471363220,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2006",
+   "value": 457733823,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2005",
+   "value": 444311036,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2004",
+   "value": 431686343,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2003",
+   "value": 419524938,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2002",
+   "value": 407257571,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2001",
+   "value": 395479907,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "2000",
+   "value": 384939694,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1999",
+   "value": 374700262,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1998",
+   "value": 364220998,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1997",
+   "value": 354096506,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1996",
+   "value": 344222271,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1995",
+   "value": 334295649,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1994",
+   "value": 324897112,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1993",
+   "value": 315389686,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1992",
+   "value": 305437236,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1991",
+   "value": 296537361,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1990",
+   "value": 288949479,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1989",
+   "value": 281516990,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1988",
+   "value": 274037671,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1987",
+   "value": 266881625,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1986",
+   "value": 259934182,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1985",
+   "value": 253278316,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1984",
+   "value": 246658220,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1983",
+   "value": 240163911,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1982",
+   "value": 233825735,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1981",
+   "value": 228321642,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1980",
+   "value": 223932037,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1979",
+   "value": 219055116,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1978",
+   "value": 213101315,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1977",
+   "value": 207422518,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1976",
+   "value": 202289903,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1975",
+   "value": 197112817,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1974",
+   "value": 192050905,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

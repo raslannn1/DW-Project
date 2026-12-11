@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "monkeypox-democratic-republic-of-the-congo",
+   "PublicationDateAndTime": "2020-10-01T18:00:00Z",
+   "Title": "Monkeypox – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "chikungunya-chad",
+   "PublicationDateAndTime": "2020-09-24T18:00:00Z",
+   "Title": "Chikungunya – Chad"
+  },
+  {
+   "UrlName": "ebola-virus-disease-democratic-republic-of-the-congo",
+   "PublicationDateAndTime": "2020-09-03T18:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "circulating-vaccine-derived-poliovirus-type-2-sudan",
+   "PublicationDateAndTime": "2020-09-01T18:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 – Sudan"
+  },
+  {
+   "UrlName": "2020-DON288",
+   "PublicationDateAndTime": "2020-08-01T18:00:00Z",
+   "Title": "Yellow fever – French Guiana, France"
+  },
+  {
+   "UrlName": "plague-democratic-republic-of-the-congo",
+   "PublicationDateAndTime": "2020-07-23T18:00:00Z",
+   "Title": "Plague – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2020-DON286",
+   "PublicationDateAndTime": "2020-07-09T18:00:00Z",
+   "Title": "Influenza A(H1N2) variant virus"
+  },
+  {
+   "UrlName": "influenza-a(h1n2)-variant-virus-brazil",
+   "PublicationDateAndTime": "2020-07-08T22:00:00Z",
+   "Title": "Influenza A(H1N2) variant virus – Brazil"
+  },
+  {
+   "UrlName": "2020-DON285",
+   "PublicationDateAndTime": "2020-07-02T19:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "2020-DON284",
+   "PublicationDateAndTime": "2020-06-26T19:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2020-DON283",
+   "PublicationDateAndTime": "2020-06-18T19:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2020-DON282",
+   "PublicationDateAndTime": "2020-06-17T19:00:00Z",
+   "Title": "Yellow fever – Gabon"
+  },
+  {
+   "UrlName": "2020-DON281",
+   "PublicationDateAndTime": "2020-06-11T19:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2020-DON279",
+   "PublicationDateAndTime": "2020-06-05T19:00:00Z",
+   "Title": "Yellow fever – Togo"
+  },
+  {
+   "UrlName": "2020-DON278",
+   "PublicationDateAndTime": "2020-06-04T19:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2020-DON277",
+   "PublicationDateAndTime": "2020-06-03T18:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2020-DON276",
+   "PublicationDateAndTime": "2020-05-28T18:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2020-DON273",
+   "PublicationDateAndTime": "2020-05-25T19:00:00Z",
+   "Title": "Dracunculiasis (Guinea worm disease) – Ethiopia"
+  },
+  {
+   "UrlName": "2020-DON275",
+   "PublicationDateAndTime": "2020-05-21T18:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2020-DON274",
+   "PublicationDateAndTime": "2020-05-14T18:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2020-DON272",
+   "PublicationDateAndTime": "2020-05-07T18:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2020-DON264",
+   "PublicationDateAndTime": "2020-05-06T18:00:00Z",
+   "Title": "Measles – Burundi"
+  },
+  {
+   "UrlName": "2020-DON270",
+   "PublicationDateAndTime": "2020-05-05T18:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "2020-DON271",
+   "PublicationDateAndTime": "2020-04-30T18:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2020-DON267",
+   "PublicationDateAndTime": "2020-04-24T18:00:00Z",
+   "Title": "Measles – Mexico"
+  },
+  {
+   "UrlName": "2020-DON269",
+   "PublicationDateAndTime": "2020-04-23T18:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2020-DON265",
+   "PublicationDateAndTime": "2020-04-23T18:00:00Z",
+   "Title": "Dengue fever – Mayotte, France"
+  },
+  {
+   "UrlName": "2020-DON263",
+   "PublicationDateAndTime": "2020-04-22T18:00:00Z",
+   "Title": "Yellow fever – Ethiopia"
+  },
+  {
+   "UrlName": "2020-DON262",
+   "PublicationDateAndTime": "2020-04-18T18:00:00Z",
+   "Title": "Yellow fever – Republic of South Sudan"
+  },
+  {
+   "UrlName": "2020-DON268",
+   "PublicationDateAndTime": "2020-04-16T18:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2020-DON266",
+   "PublicationDateAndTime": "2020-04-09T18:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2020-DON261",
+   "PublicationDateAndTime": "2020-04-08T18:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – The Kingdom of Saudi Arabia"
+  },
+  {
+   "UrlName": "2020-DON260",
+   "PublicationDateAndTime": "2020-04-02T18:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2020-DON259",
+   "PublicationDateAndTime": "2020-03-26T19:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2020-DON258",
+   "PublicationDateAndTime": "2020-03-19T19:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2020-DON254",
+   "PublicationDateAndTime": "2020-03-12T19:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Qatar"
+  },
+  {
+   "UrlName": "2020-DON255",
+   "PublicationDateAndTime": "2020-03-12T19:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2020-DON251",
+   "PublicationDateAndTime": "2020-03-10T19:00:00Z",
+   "Title": "Dengue fever – French Territories of the Americas"
+  },
+  {
+   "UrlName": "2020-DON253",
+   "PublicationDateAndTime": "2020-03-05T19:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2020-DON246",
+   "PublicationDateAndTime": "2020-03-04T19:00:00Z",
+   "Title": "Measles - Central African Republic"
+  }
+ ]
+}

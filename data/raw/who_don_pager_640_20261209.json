@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "28-june-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-06-28T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "19-june-2017-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2017-06-19T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "13-June-2017-polio-drc-en",
+   "PublicationDateAndTime": "2017-06-13T00:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "13-June-2017-polio-syrian-arab-republic-en",
+   "PublicationDateAndTime": "2017-06-13T00:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 – Syrian Arab Republic"
+  },
+  {
+   "UrlName": "13-june-2017-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2017-06-13T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "08-june-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-06-08T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "07-june-2017-hepatitis-a-en",
+   "PublicationDateAndTime": "2017-06-07T00:00:00Z",
+   "Title": "Hepatitis A outbreaks mostly affecting men who have sex with men – European Region and the Americas"
+  },
+  {
+   "UrlName": "06-june-2017-mers-en",
+   "PublicationDateAndTime": "2017-06-06T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia, United Arab Emirates, and Qatar"
+  },
+  {
+   "UrlName": "26-may-2017-zika-ind-en",
+   "PublicationDateAndTime": "2017-05-26T00:00:00Z",
+   "Title": "Zika virus disease – India"
+  },
+  {
+   "UrlName": "23-may-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-05-23T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "18-may-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-05-18T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "13-may-2017-ebola-drc-en",
+   "PublicationDateAndTime": "2017-05-13T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "09-may-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-05-09T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "05-may-2017-unexplained-cluster-of-deaths-liberia-en",
+   "PublicationDateAndTime": "2017-05-05T00:00:00Z",
+   "Title": "Unexplained cluster of deaths – Liberia"
+  },
+  {
+   "UrlName": "05-may-2017-hepatitis-e-niger-en",
+   "PublicationDateAndTime": "2017-05-05T00:00:00Z",
+   "Title": "Hepatitis E – Niger"
+  },
+  {
+   "UrlName": "01-may-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-05-01T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "27-april-2017-mers-saudi-arabia-and-qatar-en",
+   "PublicationDateAndTime": "2017-04-27T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia and Qatar"
+  },
+  {
+   "UrlName": "24-april-2017-mers-uae-en",
+   "PublicationDateAndTime": "2017-04-24T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – United Arab Emirates"
+  },
+  {
+   "UrlName": "20-april-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-04-20T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "18-april-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-04-18T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "05-april-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-04-05T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "04-april-2017-mers-qatar-en",
+   "PublicationDateAndTime": "2017-04-04T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Qatar"
+  },
+  {
+   "UrlName": "04-april-2017-yellow-fever-brazil-en",
+   "PublicationDateAndTime": "2017-04-04T00:00:00Z",
+   "Title": "Yellow fever – Brazil"
+  },
+  {
+   "UrlName": "03-april-2017-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2017-04-03T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "03-april-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-04-03T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "28-march-2017-yellow-fever-suriname-en",
+   "PublicationDateAndTime": "2017-03-28T00:00:00Z",
+   "Title": "Yellow fever – Suriname"
+  },
+  {
+   "UrlName": "24-march-2017-meningococcal-disease-nigeria-en",
+   "PublicationDateAndTime": "2017-03-24T00:00:00Z",
+   "Title": "Meningococcal disease – Nigeria"
+  },
+  {
+   "UrlName": "23-march-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-03-23T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "20-march-2017-yellow-fever-brazil-en",
+   "PublicationDateAndTime": "2017-03-20T00:00:00Z",
+   "Title": "Yellow fever – Brazil"
+  },
+  {
+   "UrlName": "16-march-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-03-16T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "15-march-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-03-15T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "10-march-2017-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2017-03-10T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "10-march-2017-lassa-fever-benin-togo-burkina-faso-en",
+   "PublicationDateAndTime": "2017-03-10T00:00:00Z",
+   "Title": "Lassa Fever – Benin, Togo and Burkina Faso"
+  },
+  {
+   "UrlName": "06-march-2017-yellow-fever-brazil-en",
+   "PublicationDateAndTime": "2017-03-06T00:00:00Z",
+   "Title": "Yellow fever – Brazil"
+  },
+  {
+   "UrlName": "27-february-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-02-27T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "24-february-2017-yellow-fever-brazil-en",
+   "PublicationDateAndTime": "2017-02-24T00:00:00Z",
+   "Title": "Yellow fever – Brazil"
+  },
+  {
+   "UrlName": "23-february-2017-meningococcal-disease-togo-en",
+   "PublicationDateAndTime": "2017-02-23T00:00:00Z",
+   "Title": "Meningococcal disease – Togo"
+  },
+  {
+   "UrlName": "22-february-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-02-22T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "20-february-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-02-20T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "20-february-2017-seoulvirus-usa-and-canada-en",
+   "PublicationDateAndTime": "2017-02-20T00:00:00Z",
+   "Title": "Seoul virus – United States of America and Canada"
+  }
+ ]
+}

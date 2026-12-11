@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 44,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "2015",
+   "value": 278990,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "2014",
+   "value": 278348,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "2013",
+   "value": 277665,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "2012",
+   "value": 276938,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "2011",
+   "value": 276139,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "2010",
+   "value": 275243,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "2009",
+   "value": 274123,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "2008",
+   "value": 272714,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "2007",
+   "value": 271288,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "2006",
+   "value": 270002,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "2005",
+   "value": 268706,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "2004",
+   "value": 267298,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "2003",
+   "value": 265776,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "2002",
+   "value": 264148,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "2001",
+   "value": 262425,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "2000",
+   "value": 262063,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1999",
+   "value": 262517,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1998",
+   "value": 262436,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1997",
+   "value": 262392,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1996",
+   "value": 262284,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1995",
+   "value": 262039,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1994",
+   "value": 261620,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1993",
+   "value": 261027,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1992",
+   "value": 260267,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1991",
+   "value": 259373,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1990",
+   "value": 258582,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1989",
+   "value": 258109,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1988",
+   "value": 257763,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1987",
+   "value": 257279,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1986",
+   "value": 256618,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1985",
+   "value": 255820,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1984",
+   "value": 254920,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1983",
+   "value": 253992,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1982",
+   "value": 253095,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1981",
+   "value": 252270,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1980",
+   "value": 251524,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1979",
+   "value": 251269,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1978",
+   "value": 251551,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1977",
+   "value": 251626,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1976",
+   "value": 251442,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1975",
+   "value": 251175,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1974",
+   "value": 250777,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1973",
+   "value": 250322,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1972",
+   "value": 249658,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1971",
+   "value": 249168,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1970",
+   "value": 249387,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1969",
+   "value": 249444,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1968",
+   "value": 248540,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1967",
+   "value": 247091,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1966",
+   "value": 244996,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1965",
+   "value": 242417,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1964",
+   "value": 239958,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1963",
+   "value": 237557,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1962",
+   "value": 235224,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1961",
+   "value": 233148,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BB",
+    "value": "Barbados"
+   },
+   "countryiso3code": "BRB",
+   "date": "1960",
+   "value": 230893,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2025",
+   "value": 9085991,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2024",
+   "value": 9132629,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2023",
+   "value": 9178298,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2022",
+   "value": 9228071,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2021",
+   "value": 9302585,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2020",
+   "value": 9379952,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2019",
+   "value": 9419758,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2018",
+   "value": 9438785,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2017",
+   "value": 9458989,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2016",
+   "value": 9469379,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2015",
+   "value": 9461076,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2014",
+   "value": 9448515,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2013",
+   "value": 9443211,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2012",
+   "value": 9446836,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2011",
+   "value": 9461643,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2010",
+   "value": 9483836,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2009",
+   "value": 9504583,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2008",
+   "value": 9527985,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2007",
+   "value": 9560953,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2006",
+   "value": 9604924,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2005",
+   "value": 9663915,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2004",
+   "value": 9730146,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2003",
+   "value": 9796749,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2002",
+   "value": 9865548,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2001",
+   "value": 9928549,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "2000",
+   "value": 9979610,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "1999",
+   "value": 10026738,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "1998",
+   "value": 10071963,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "1997",
+   "value": 10117433,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "1996",
+   "value": 10159569,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "1995",
+   "value": 10193831,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "1994",
+   "value": 10226955,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "1993",
+   "value": 10239050,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "1992",
+   "value": 10216470,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "1991",
+   "value": 10194050,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "1990",
+   "value": 10189348,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "1989",
+   "value": 10170000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "1988",
+   "value": 10140000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "1987",
+   "value": 10111000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "1986",
+   "value": 10043000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "1985",
+   "value": 9975000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "1984",
+   "value": 9910000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "1983",
+   "value": 9843000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BY",
+    "value": "Belarus"
+   },
+   "countryiso3code": "BLR",
+   "date": "1982",
+   "value": 9776000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

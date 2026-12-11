@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2006_08_08a-en",
+   "PublicationDateAndTime": "2006-08-08T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia –  update 24"
+  },
+  {
+   "UrlName": "2006_08_08b-en",
+   "PublicationDateAndTime": "2006-08-08T00:00:00Z",
+   "Title": "Crimean-Congo haemorrhagic fever in Turkey"
+  },
+  {
+   "UrlName": "2006_08_07-en",
+   "PublicationDateAndTime": "2006-08-07T00:00:00Z",
+   "Title": "Avian influenza – situation in Thailand – update"
+  },
+  {
+   "UrlName": "2006_07_26-en",
+   "PublicationDateAndTime": "2006-07-26T00:00:00Z",
+   "Title": "Avian influenza – situation in Thailand"
+  },
+  {
+   "UrlName": "2006_07_25-en",
+   "PublicationDateAndTime": "2006-07-25T00:00:00Z",
+   "Title": "Imported case of Lassa fever in Germany"
+  },
+  {
+   "UrlName": "2006_07_20-en",
+   "PublicationDateAndTime": "2006-07-20T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia –  update 23"
+  },
+  {
+   "UrlName": "2006_07_14-en",
+   "PublicationDateAndTime": "2006-07-14T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia –  update 22"
+  },
+  {
+   "UrlName": "2006_07_04-en",
+   "PublicationDateAndTime": "2006-07-04T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia –  update 21"
+  },
+  {
+   "UrlName": "2006_06_30-en",
+   "PublicationDateAndTime": "2006-06-30T00:00:00Z",
+   "Title": "Avian influenza – epidemiology of human H5N1 cases reported to WHO"
+  },
+  {
+   "UrlName": "2006DON100",
+   "PublicationDateAndTime": "2006-06-21T10:00:00Z",
+   "Title": "Cholera - Angola"
+  },
+  {
+   "UrlName": "2006_06_21a-en",
+   "PublicationDateAndTime": "2006-06-21T00:00:00Z",
+   "Title": "Cholera in Sudan - update 4"
+  },
+  {
+   "UrlName": "2006_06_20-en",
+   "PublicationDateAndTime": "2006-06-20T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 20"
+  },
+  {
+   "UrlName": "2006_06_16-en",
+   "PublicationDateAndTime": "2006-06-16T00:00:00Z",
+   "Title": "Avian influenza – situation in China – update 12"
+  },
+  {
+   "UrlName": "2006_06_15-en",
+   "PublicationDateAndTime": "2006-06-15T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 19"
+  },
+  {
+   "UrlName": "2006_06_14-en",
+   "PublicationDateAndTime": "2006-06-14T00:00:00Z",
+   "Title": "Plague in the Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2006_06_09-en",
+   "PublicationDateAndTime": "2006-06-09T00:00:00Z",
+   "Title": "Cholera in Angola - update 4"
+  },
+  {
+   "UrlName": "2006_06_07-en",
+   "PublicationDateAndTime": "2006-06-07T00:00:00Z",
+   "Title": "Poliomyelitis in Namibia"
+  },
+  {
+   "UrlName": "2006DON099",
+   "PublicationDateAndTime": "2006-06-06T10:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Indonesia"
+  },
+  {
+   "UrlName": "2006_06_06a-en",
+   "PublicationDateAndTime": "2006-06-06T00:00:00Z",
+   "Title": "Cholera in Angola - update 3"
+  },
+  {
+   "UrlName": "2006_06_06b-en",
+   "PublicationDateAndTime": "2006-06-06T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 18"
+  },
+  {
+   "UrlName": "2006_05_31-en",
+   "PublicationDateAndTime": "2006-05-31T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 16"
+  },
+  {
+   "UrlName": "2006_05_29-en",
+   "PublicationDateAndTime": "2006-05-29T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 15"
+  },
+  {
+   "UrlName": "2006_05_25-en",
+   "PublicationDateAndTime": "2006-05-25T00:00:00Z",
+   "Title": "Cholera in Angola - update 2"
+  },
+  {
+   "UrlName": "2006_05_23-en",
+   "PublicationDateAndTime": "2006-05-23T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 14"
+  },
+  {
+   "UrlName": "2006_05_22-en",
+   "PublicationDateAndTime": "2006-05-22T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 14"
+  },
+  {
+   "UrlName": "2006_05_19-en",
+   "PublicationDateAndTime": "2006-05-19T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 13"
+  },
+  {
+   "UrlName": "2006DON098",
+   "PublicationDateAndTime": "2006-05-18T10:00:00Z",
+   "Title": "Cholera - Angola"
+  },
+  {
+   "UrlName": "2006_05_18c-en",
+   "PublicationDateAndTime": "2006-05-18T00:00:00Z",
+   "Title": "Avian influenza – situation in Egypt - update 8"
+  },
+  {
+   "UrlName": "2006_05_18b-en",
+   "PublicationDateAndTime": "2006-05-18T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 12"
+  },
+  {
+   "UrlName": "2006_05_18a-en",
+   "PublicationDateAndTime": "2006-05-18T00:00:00Z",
+   "Title": "Cholera in southern Sudan - update 3"
+  },
+  {
+   "UrlName": "2006_05_12-en",
+   "PublicationDateAndTime": "2006-05-12T00:00:00Z",
+   "Title": "Avian influenza – situation in Djibouti"
+  },
+  {
+   "UrlName": "2006_05_10-en",
+   "PublicationDateAndTime": "2006-05-10T00:00:00Z",
+   "Title": "Cholera in Angola"
+  },
+  {
+   "UrlName": "2006_05_08-en",
+   "PublicationDateAndTime": "2006-05-08T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 11"
+  },
+  {
+   "UrlName": "2006_05_05-en",
+   "PublicationDateAndTime": "2006-05-05T00:00:00Z",
+   "Title": "Avian influenza – situation in Egypt - update 7"
+  },
+  {
+   "UrlName": "2006_05_04-en",
+   "PublicationDateAndTime": "2006-05-04T00:00:00Z",
+   "Title": "Avian influenza – situation in Egypt - update 6"
+  },
+  {
+   "UrlName": "2006_04_27-en",
+   "PublicationDateAndTime": "2006-04-27T00:00:00Z",
+   "Title": "Avian influenza – situation in China – update 11"
+  },
+  {
+   "UrlName": "2006DON097",
+   "PublicationDateAndTime": "2006-04-21T10:00:00Z",
+   "Title": "Influenza A (H5N1) virus - China"
+  },
+  {
+   "UrlName": "2006_04_21a-en",
+   "PublicationDateAndTime": "2006-04-21T00:00:00Z",
+   "Title": "Avian influenza – situation in Egypt - update 5"
+  },
+  {
+   "UrlName": "2006_04_19a-en",
+   "PublicationDateAndTime": "2006-04-19T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 10"
+  },
+  {
+   "UrlName": "2006_04_19-en",
+   "PublicationDateAndTime": "2006-04-19T00:00:00Z",
+   "Title": "Avian influenza – situation in China – update 9"
+  }
+ ]
+}

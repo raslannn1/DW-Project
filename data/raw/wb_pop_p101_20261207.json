@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 101,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1991",
+   "value": 76367,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1990",
+   "value": 74855,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1989",
+   "value": 73147,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1988",
+   "value": 71427,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1987",
+   "value": 69733,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1986",
+   "value": 68059,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1985",
+   "value": 66496,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1984",
+   "value": 65228,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1983",
+   "value": 64169,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1982",
+   "value": 63134,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1981",
+   "value": 62121,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1980",
+   "value": 61148,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1979",
+   "value": 60172,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1978",
+   "value": 59864,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1977",
+   "value": 60267,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1976",
+   "value": 60661,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1975",
+   "value": 60987,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1974",
+   "value": 61219,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1973",
+   "value": 60824,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1972",
+   "value": 59778,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1971",
+   "value": 58652,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1970",
+   "value": 57510,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1969",
+   "value": 56360,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1968",
+   "value": 55529,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1967",
+   "value": 54996,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1966",
+   "value": 54425,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1965",
+   "value": 53439,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1964",
+   "value": 52088,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1963",
+   "value": 50791,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1962",
+   "value": 49538,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1961",
+   "value": 48323,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KI",
+    "value": "Kiribati"
+   },
+   "countryiso3code": "KIR",
+   "date": "1960",
+   "value": 47157,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2025",
+   "value": 26571036,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2024",
+   "value": 26498823,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2023",
+   "value": 26418204,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2022",
+   "value": 26328845,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2021",
+   "value": 26232534,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2020",
+   "value": 26136312,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2019",
+   "value": 26037632,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2018",
+   "value": 25931147,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2017",
+   "value": 25817709,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2016",
+   "value": 25698326,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2015",
+   "value": 25575350,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2014",
+   "value": 25451262,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2013",
+   "value": 25329451,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2012",
+   "value": 25211728,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2011",
+   "value": 25097874,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2010",
+   "value": 24987258,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2009",
+   "value": 24878332,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2008",
+   "value": 24764618,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2007",
+   "value": 24646383,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2006",
+   "value": 24524507,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2005",
+   "value": 24396433,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2004",
+   "value": 24254943,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2003",
+   "value": 24090380,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2002",
+   "value": 23943973,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2001",
+   "value": 23815358,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "2000",
+   "value": 23665910,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1999",
+   "value": 23497599,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1998",
+   "value": 23311564,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1997",
+   "value": 23110830,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1996",
+   "value": 22895746,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1995",
+   "value": 22669304,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1994",
+   "value": 22393975,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1993",
+   "value": 22073352,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1992",
+   "value": 21750911,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1991",
+   "value": 21428638,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1990",
+   "value": 21112137,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1989",
+   "value": 20804367,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1988",
+   "value": 20503161,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1987",
+   "value": 20205483,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1986",
+   "value": 19910855,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1985",
+   "value": 19620388,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1984",
+   "value": 19335043,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1983",
+   "value": 19054034,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1982",
+   "value": 18776357,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1981",
+   "value": 18501295,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1980",
+   "value": 18236786,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1979",
+   "value": 17983470,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1978",
+   "value": 17735995,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1977",
+   "value": 17492798,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1976",
+   "value": 17243450,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1975",
+   "value": 16971055,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1974",
+   "value": 16673121,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1973",
+   "value": 16350367,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1972",
+   "value": 15975069,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1971",
+   "value": 15572457,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1970",
+   "value": 15172775,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1969",
+   "value": 14767615,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1968",
+   "value": 14365596,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1967",
+   "value": 13958350,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1966",
+   "value": 13569094,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1965",
+   "value": 13219369,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1964",
+   "value": 12889770,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1963",
+   "value": 12567057,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1962",
+   "value": 12262882,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1961",
+   "value": 11990713,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KP",
+    "value": "Korea, Dem. People's Rep."
+   },
+   "countryiso3code": "PRK",
+   "date": "1960",
+   "value": 11722953,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2025",
+   "value": 51684564,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KR",
+    "value": "Korea, Rep."
+   },
+   "countryiso3code": "KOR",
+   "date": "2024",
+   "value": 51751065,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

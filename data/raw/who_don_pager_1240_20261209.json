@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2013_07_11-en",
+   "PublicationDateAndTime": "2013-07-11T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) - update"
+  },
+  {
+   "UrlName": "2013_07_07-en",
+   "PublicationDateAndTime": "2013-07-07T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) - update"
+  },
+  {
+   "UrlName": "2013_07_05-en",
+   "PublicationDateAndTime": "2013-07-05T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) - update"
+  },
+  {
+   "UrlName": "2013_07_04-en",
+   "PublicationDateAndTime": "2013-07-04T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – update"
+  },
+  {
+   "UrlName": "2013_06_26-en",
+   "PublicationDateAndTime": "2013-06-26T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) - update"
+  },
+  {
+   "UrlName": "2013_06_23-en",
+   "PublicationDateAndTime": "2013-06-23T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) - update"
+  },
+  {
+   "UrlName": "2013_06_22-en",
+   "PublicationDateAndTime": "2013-06-22T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) - update"
+  },
+  {
+   "UrlName": "2013_06_17-en",
+   "PublicationDateAndTime": "2013-06-17T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) - update"
+  },
+  {
+   "UrlName": "2013_06_15-en",
+   "PublicationDateAndTime": "2013-06-15T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) - update"
+  },
+  {
+   "UrlName": "2013_06_14_yellowfever-en",
+   "PublicationDateAndTime": "2013-06-14T00:00:00Z",
+   "Title": "Yellow fever in the Democratic Republic of Congo"
+  },
+  {
+   "UrlName": "2013_06_14-en",
+   "PublicationDateAndTime": "2013-06-14T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) - update"
+  },
+  {
+   "UrlName": "2013_06_07-en",
+   "PublicationDateAndTime": "2013-06-07T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) - update"
+  },
+  {
+   "UrlName": "2013_06_06_menin-en",
+   "PublicationDateAndTime": "2013-06-06T00:00:00Z",
+   "Title": "Meningococcal disease: 2013 epidemic season in the African Meningitis Belt"
+  },
+  {
+   "UrlName": "2013_06_05-en",
+   "PublicationDateAndTime": "2013-06-05T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) - update"
+  },
+  {
+   "UrlName": "2013_06_03-en",
+   "PublicationDateAndTime": "2013-06-03T00:00:00Z",
+   "Title": "Poliovirus detected from environmental samples in Israel"
+  },
+  {
+   "UrlName": "2013_06_02_ncov-en",
+   "PublicationDateAndTime": "2013-06-02T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) - update"
+  },
+  {
+   "UrlName": "2013_06_01_ncov-en",
+   "PublicationDateAndTime": "2013-06-01T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) - update"
+  },
+  {
+   "UrlName": "2013DON023",
+   "PublicationDateAndTime": "2013-05-31T10:00:00Z",
+   "Title": "Yellow fever - Ethiopia"
+  },
+  {
+   "UrlName": "2013_05_31_ncov-en",
+   "PublicationDateAndTime": "2013-05-31T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) - update"
+  },
+  {
+   "UrlName": "2013DON022",
+   "PublicationDateAndTime": "2013-05-29T10:00:00Z",
+   "Title": "Influenza A(H7N9) virus - China"
+  },
+  {
+   "UrlName": "2013_05_29_ncov-en",
+   "PublicationDateAndTime": "2013-05-29T00:00:00Z",
+   "Title": "Middle East respiratory syndrome- coronavirus  - update"
+  },
+  {
+   "UrlName": "2013_05_23_ncov-en",
+   "PublicationDateAndTime": "2013-05-23T00:00:00Z",
+   "Title": "Novel coronavirus infection - update (Middle East respiratory syndrome- coronavirus)"
+  },
+  {
+   "UrlName": "2013DON021",
+   "PublicationDateAndTime": "2013-05-22T10:00:00Z",
+   "Title": "Wild poliovirus type 1 - Horn of Africa"
+  },
+  {
+   "UrlName": "2013_05_22_ncov-en",
+   "PublicationDateAndTime": "2013-05-22T00:00:00Z",
+   "Title": "Novel coronavirus infection - update"
+  },
+  {
+   "UrlName": "2013_05_18_ncov-en",
+   "PublicationDateAndTime": "2013-05-18T00:00:00Z",
+   "Title": "Novel coronavirus infection - update"
+  },
+  {
+   "UrlName": "2013_05_17-en",
+   "PublicationDateAndTime": "2013-05-17T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – update"
+  },
+  {
+   "UrlName": "2013_05_15_ncov-en",
+   "PublicationDateAndTime": "2013-05-15T00:00:00Z",
+   "Title": "Novel coronavirus infection - update"
+  },
+  {
+   "UrlName": "2013_05_14_ncov-en",
+   "PublicationDateAndTime": "2013-05-14T00:00:00Z",
+   "Title": "Novel coronavirus infection - update"
+  },
+  {
+   "UrlName": "2013_05_12-en",
+   "PublicationDateAndTime": "2013-05-12T00:00:00Z",
+   "Title": "Novel coronavirus infection - update"
+  },
+  {
+   "UrlName": "2013_05_11-en",
+   "PublicationDateAndTime": "2013-05-11T00:00:00Z",
+   "Title": "Wild poliovirus in Somalia"
+  },
+  {
+   "UrlName": "2013_05_09_ncov-en",
+   "PublicationDateAndTime": "2013-05-09T00:00:00Z",
+   "Title": "Novel coronavirus infection - update"
+  },
+  {
+   "UrlName": "2013DON020",
+   "PublicationDateAndTime": "2013-05-08T10:00:00Z",
+   "Title": "Influenza A(H7N9) virus - China"
+  },
+  {
+   "UrlName": "2013_05_08_ncov-en",
+   "PublicationDateAndTime": "2013-05-08T00:00:00Z",
+   "Title": "Novel coronavirus infection - update"
+  },
+  {
+   "UrlName": "2013_05_07-en",
+   "PublicationDateAndTime": "2013-05-07T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – update"
+  },
+  {
+   "UrlName": "2013_05_06_ncov-en",
+   "PublicationDateAndTime": "2013-05-06T00:00:00Z",
+   "Title": "Novel coronavirus infection - update"
+  },
+  {
+   "UrlName": "2013_05_03_ncov-en",
+   "PublicationDateAndTime": "2013-05-03T00:00:00Z",
+   "Title": "Novel coronavirus infection - update"
+  },
+  {
+   "UrlName": "2013DON019",
+   "PublicationDateAndTime": "2013-05-02T10:00:00Z",
+   "Title": "Influenza A(H7N9) virus - China"
+  },
+  {
+   "UrlName": "2013_05_02_ncov-en",
+   "PublicationDateAndTime": "2013-05-02T00:00:00Z",
+   "Title": "Novel coronavirus infection - update"
+  },
+  {
+   "UrlName": "2013_04_29-en",
+   "PublicationDateAndTime": "2013-04-29T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – update"
+  },
+  {
+   "UrlName": "2013_04_25-en",
+   "PublicationDateAndTime": "2013-04-25T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus - update"
+  }
+ ]
+}

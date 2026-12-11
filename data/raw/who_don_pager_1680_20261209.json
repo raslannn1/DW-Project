@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2009_02_17-en",
+   "PublicationDateAndTime": "2009-02-17T00:00:00Z",
+   "Title": "End of Ebola outbreak in the Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2009_02_11-en",
+   "PublicationDateAndTime": "2009-02-11T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update"
+  },
+  {
+   "UrlName": "2009_02_09-en",
+   "PublicationDateAndTime": "2009-02-09T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 4"
+  },
+  {
+   "UrlName": "2009_02_05-en",
+   "PublicationDateAndTime": "2009-02-05T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 3"
+  },
+  {
+   "UrlName": "2009_02_03-en",
+   "PublicationDateAndTime": "2009-02-03T00:00:00Z",
+   "Title": "Ebola Reston in pigs and humans in the Philippines"
+  },
+  {
+   "UrlName": "2009_02_02-en",
+   "PublicationDateAndTime": "2009-02-02T00:00:00Z",
+   "Title": "Avian influenza – situation in China - update 4"
+  },
+  {
+   "UrlName": "2009_01_30-en",
+   "PublicationDateAndTime": "2009-01-30T00:00:00Z",
+   "Title": "Efforts must be intensified to control Zimbabwe cholera outbreak  [WHO PRESS RELEASE]"
+  },
+  {
+   "UrlName": "2009_01_27-en",
+   "PublicationDateAndTime": "2009-01-27T00:00:00Z",
+   "Title": "Avian influenza – situation in China - update 3"
+  },
+  {
+   "UrlName": "2009_01_26-en",
+   "PublicationDateAndTime": "2009-01-26T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 2"
+  },
+  {
+   "UrlName": "2009_01_24-en",
+   "PublicationDateAndTime": "2009-01-24T00:00:00Z",
+   "Title": "Avian influenza – situation in China - update 2"
+  },
+  {
+   "UrlName": "2009_01_22-en",
+   "PublicationDateAndTime": "2009-01-22T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia"
+  },
+  {
+   "UrlName": "2009_01_19-en",
+   "PublicationDateAndTime": "2009-01-19T00:00:00Z",
+   "Title": "Avian influenza – situation in China - update"
+  },
+  {
+   "UrlName": "2009DON046",
+   "PublicationDateAndTime": "2009-01-14T11:00:00Z",
+   "Title": "Yellow fever - Guinea"
+  },
+  {
+   "UrlName": "2009_01_14a-en",
+   "PublicationDateAndTime": "2009-01-14T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update"
+  },
+  {
+   "UrlName": "2009_01_11-en",
+   "PublicationDateAndTime": "2009-01-11T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update"
+  },
+  {
+   "UrlName": "2009DON045",
+   "PublicationDateAndTime": "2009-01-07T11:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Viet Nam"
+  },
+  {
+   "UrlName": "2009_01_07a-en",
+   "PublicationDateAndTime": "2009-01-07T00:00:00Z",
+   "Title": "Avian influenza – situation in China"
+  },
+  {
+   "UrlName": "2009_01_06a-en",
+   "PublicationDateAndTime": "2009-01-06T00:00:00Z",
+   "Title": "Yellow fever in Sierra Leone"
+  },
+  {
+   "UrlName": "2009_01_06-en",
+   "PublicationDateAndTime": "2009-01-06T00:00:00Z",
+   "Title": "Poliomyelitis in Nigeria and West Africa"
+  },
+  {
+   "UrlName": "2009_01_02-en",
+   "PublicationDateAndTime": "2009-01-02T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in the Democratic Republic of the            Congo - update"
+  },
+  {
+   "UrlName": "2008_12_26a-en",
+   "PublicationDateAndTime": "2008-12-26T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in the Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2008_12_26-en",
+   "PublicationDateAndTime": "2008-12-26T00:00:00Z",
+   "Title": "Cholera in Zimbabwe - update"
+  },
+  {
+   "UrlName": "2008_12_16-en",
+   "PublicationDateAndTime": "2008-12-16T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt"
+  },
+  {
+   "UrlName": "2008_12_12-en",
+   "PublicationDateAndTime": "2008-12-12T00:00:00Z",
+   "Title": "Avian influenza – situation in Cambodia"
+  },
+  {
+   "UrlName": "2008_12_09-en",
+   "PublicationDateAndTime": "2008-12-09T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 45"
+  },
+  {
+   "UrlName": "2008_12_02-en",
+   "PublicationDateAndTime": "2008-12-02T00:00:00Z",
+   "Title": "Cholera in Zimbabwe"
+  },
+  {
+   "UrlName": "2008_11_03-en",
+   "PublicationDateAndTime": "2008-11-03T00:00:00Z",
+   "Title": "Yellow fever in Burkina Faso"
+  },
+  {
+   "UrlName": "2008_10_30-en",
+   "PublicationDateAndTime": "2008-10-30T00:00:00Z",
+   "Title": "Yellow fever in the Central African Republic"
+  },
+  {
+   "UrlName": "2008_10_13-en",
+   "PublicationDateAndTime": "2008-10-13T00:00:00Z",
+   "Title": "New virus from Arenaviridae family in South Africa and Zambia - Update"
+  },
+  {
+   "UrlName": "2008_10_10-en",
+   "PublicationDateAndTime": "2008-10-10T00:00:00Z",
+   "Title": "Unknown disease in South Africa and Zambia"
+  },
+  {
+   "UrlName": "2008DON068",
+   "PublicationDateAndTime": "2008-09-29T10:00:00Z",
+   "Title": "Cholera - Iraq"
+  },
+  {
+   "UrlName": "2008_09_29c-en",
+   "PublicationDateAndTime": "2008-09-29T00:00:00Z",
+   "Title": "Cholera in Iraq - update"
+  },
+  {
+   "UrlName": "2008_09_29a-en",
+   "PublicationDateAndTime": "2008-09-29T00:00:00Z",
+   "Title": "Melamine-contaminated powdered infant formula in China - update 2"
+  },
+  {
+   "UrlName": "2008_09_24-en",
+   "PublicationDateAndTime": "2008-09-24T00:00:00Z",
+   "Title": "Cholera in Guinea Bissau"
+  },
+  {
+   "UrlName": "2008_09_22-en",
+   "PublicationDateAndTime": "2008-09-22T00:00:00Z",
+   "Title": "Melamine-contaminated powdered infant formula in China - update"
+  },
+  {
+   "UrlName": "2008_09_19-en",
+   "PublicationDateAndTime": "2008-09-18T00:00:00Z",
+   "Title": "Melamine-contaminated powdered infant formula in China"
+  },
+  {
+   "UrlName": "2008DON67",
+   "PublicationDateAndTime": "2008-09-10T10:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Indonesia"
+  },
+  {
+   "UrlName": "2008_09_10a-en",
+   "PublicationDateAndTime": "2008-09-10T00:00:00Z",
+   "Title": "Cholera in Iraq"
+  },
+  {
+   "UrlName": "2008_08_08-en",
+   "PublicationDateAndTime": "2008-08-08T00:00:00Z",
+   "Title": "Yellow fever in Côte d'Ivoire"
+  },
+  {
+   "UrlName": "2008_07_10-en",
+   "PublicationDateAndTime": "2008-07-10T00:00:00Z",
+   "Title": "Case of Marburg Haemorrhagic Fever imported into the Netherlands from Uganda"
+  }
+ ]
+}

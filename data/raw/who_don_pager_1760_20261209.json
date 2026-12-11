@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2008_01_30-en",
+   "PublicationDateAndTime": "2008-01-30T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 36"
+  },
+  {
+   "UrlName": "2008_01_29-en",
+   "PublicationDateAndTime": "2008-01-29T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 35"
+  },
+  {
+   "UrlName": "2008DON062",
+   "PublicationDateAndTime": "2008-01-24T11:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Viet Nam"
+  },
+  {
+   "UrlName": "2008_01_24a-en",
+   "PublicationDateAndTime": "2008-01-24T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 34"
+  },
+  {
+   "UrlName": "2008_01_23-en",
+   "PublicationDateAndTime": "2008-01-23T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 33"
+  },
+  {
+   "UrlName": "2008_01_22-en",
+   "PublicationDateAndTime": "2008-01-22T00:00:00Z",
+   "Title": "Rift Valley Fever in Sudan - update 5"
+  },
+  {
+   "UrlName": "2008_01_21-en",
+   "PublicationDateAndTime": "2008-01-21T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 32"
+  },
+  {
+   "UrlName": "2008_01_18-en",
+   "PublicationDateAndTime": "2008-01-18T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 31"
+  },
+  {
+   "UrlName": "2008_01_15-en",
+   "PublicationDateAndTime": "2008-01-15T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 30"
+  },
+  {
+   "UrlName": "2008_01_11-en",
+   "PublicationDateAndTime": "2008-01-11T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 29"
+  },
+  {
+   "UrlName": "2008_01_03-en",
+   "PublicationDateAndTime": "2008-01-03T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 3"
+  },
+  {
+   "UrlName": "2008_01_02-en",
+   "PublicationDateAndTime": "2008-01-02T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 2"
+  },
+  {
+   "UrlName": "2007DON083",
+   "PublicationDateAndTime": "2007-12-28T11:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Viet Nam"
+  },
+  {
+   "UrlName": "2007_12_28a-en",
+   "PublicationDateAndTime": "2007-12-28T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update"
+  },
+  {
+   "UrlName": "2007_12_27-en",
+   "PublicationDateAndTime": "2007-12-27T00:00:00Z",
+   "Title": "Avian influenza – situation in Pakistan - update"
+  },
+  {
+   "UrlName": "2007_12_26-en",
+   "PublicationDateAndTime": "2007-12-26T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 28"
+  },
+  {
+   "UrlName": "2007_12_26a-en",
+   "PublicationDateAndTime": "2007-12-26T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt"
+  },
+  {
+   "UrlName": "2007_12_21-en",
+   "PublicationDateAndTime": "2007-12-21T00:00:00Z",
+   "Title": "Rift Valley Fever in Sudan - update 4"
+  },
+  {
+   "UrlName": "2007_12_18-en",
+   "PublicationDateAndTime": "2007-12-18T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 27"
+  },
+  {
+   "UrlName": "2007_12_15-en",
+   "PublicationDateAndTime": "2007-12-15T00:00:00Z",
+   "Title": "Avian influenza – situation in Pakistan"
+  },
+  {
+   "UrlName": "2007_12_14-en",
+   "PublicationDateAndTime": "2007-12-14T00:00:00Z",
+   "Title": "Avian influenza – situation in Myanmar"
+  },
+  {
+   "UrlName": "2007_12_13-en",
+   "PublicationDateAndTime": "2007-12-13T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 26"
+  },
+  {
+   "UrlName": "2007_12_12-en",
+   "PublicationDateAndTime": "2007-12-12T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 25"
+  },
+  {
+   "UrlName": "2007_12_09-en",
+   "PublicationDateAndTime": "2007-12-09T00:00:00Z",
+   "Title": "Avian influenza – situation in China - update 5"
+  },
+  {
+   "UrlName": "2007_12_07-en",
+   "PublicationDateAndTime": "2007-12-07T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in Uganda - update"
+  },
+  {
+   "UrlName": "2007_12_04-en",
+   "PublicationDateAndTime": "2007-12-04T00:00:00Z",
+   "Title": "Avian influenza – situation in China - update 4"
+  },
+  {
+   "UrlName": "2007DON082",
+   "PublicationDateAndTime": "2007-11-30T11:00:00Z",
+   "Title": "Mass Bromide Poisoning - Angola"
+  },
+  {
+   "UrlName": "2007_11_30a-en",
+   "PublicationDateAndTime": "2007-11-30T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in Uganda"
+  },
+  {
+   "UrlName": "2007_11_22-en",
+   "PublicationDateAndTime": "2007-11-22T00:00:00Z",
+   "Title": "Rift Valley Fever in Sudan - update 3"
+  },
+  {
+   "UrlName": "2007_11_21-en",
+   "PublicationDateAndTime": "2007-11-21T00:00:00Z",
+   "Title": "Unknown illness in Angola - Update"
+  },
+  {
+   "UrlName": "2007_11_16-en",
+   "PublicationDateAndTime": "2007-11-16T00:00:00Z",
+   "Title": "Unknown illness in Angola"
+  },
+  {
+   "UrlName": "2007_11_14-en",
+   "PublicationDateAndTime": "2007-11-14T00:00:00Z",
+   "Title": "Rift Valley Fever in Sudan - update 2"
+  },
+  {
+   "UrlName": "2007_11_12-en",
+   "PublicationDateAndTime": "2007-11-12T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 24"
+  },
+  {
+   "UrlName": "2007_11_07-en",
+   "PublicationDateAndTime": "2007-11-07T00:00:00Z",
+   "Title": "Rift Valley Fever in Sudan - update"
+  },
+  {
+   "UrlName": "2007DON081",
+   "PublicationDateAndTime": "2007-11-05T11:00:00Z",
+   "Title": "Rift Valley fever - Sudan"
+  },
+  {
+   "UrlName": "2007_11_05a-en",
+   "PublicationDateAndTime": "2007-11-05T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 23"
+  },
+  {
+   "UrlName": "2007_10_31-en",
+   "PublicationDateAndTime": "2007-10-31T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 22"
+  },
+  {
+   "UrlName": "2007_10_25-en",
+   "PublicationDateAndTime": "2007-10-25T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 21"
+  },
+  {
+   "UrlName": "2007_10_17-en",
+   "PublicationDateAndTime": "2007-10-17T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 20"
+  },
+  {
+   "UrlName": "2007_10_12-en",
+   "PublicationDateAndTime": "2007-10-12T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 19"
+  }
+ ]
+}

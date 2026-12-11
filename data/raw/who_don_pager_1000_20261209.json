@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "16-october-2014-mers-en",
+   "PublicationDateAndTime": "2014-10-16T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "10-october-2014-marburg-en",
+   "PublicationDateAndTime": "2014-10-10T00:00:00Z",
+   "Title": "Marburg virus disease - Uganda"
+  },
+  {
+   "UrlName": "09-october-2014-ebola-en",
+   "PublicationDateAndTime": "2014-10-09T00:00:00Z",
+   "Title": "Ebola virus disease – Spain"
+  },
+  {
+   "UrlName": "02-october-2014-mers-austria-en",
+   "PublicationDateAndTime": "2014-10-02T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Austria"
+  },
+  {
+   "UrlName": "02-october-2014-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2014-10-02T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "01-october-2014-ebola-en",
+   "PublicationDateAndTime": "2014-10-01T00:00:00Z",
+   "Title": "Ebola virus disease – United States of America"
+  },
+  {
+   "UrlName": "17-september-2014-enterovirus-en",
+   "PublicationDateAndTime": "2014-09-17T00:00:00Z",
+   "Title": "Enterovirus D68 in the United States of America"
+  },
+  {
+   "UrlName": "2014_09_10_ebola-en",
+   "PublicationDateAndTime": "2014-09-10T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of Congo"
+  },
+  {
+   "UrlName": "2014_09_06_polio-en",
+   "PublicationDateAndTime": "2014-09-06T00:00:00Z",
+   "Title": "Poliovirus in Cameroon – update"
+  },
+  {
+   "UrlName": "2014_09_04_avian_influenza-en",
+   "PublicationDateAndTime": "2014-09-04T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – update"
+  },
+  {
+   "UrlName": "2014_09_04_ebola-en",
+   "PublicationDateAndTime": "2014-09-04T00:00:00Z",
+   "Title": "Ebola virus disease outbreak – west Africa"
+  },
+  {
+   "UrlName": "2014_08_30_ebola-en",
+   "PublicationDateAndTime": "2014-08-30T00:00:00Z",
+   "Title": "Ebola virus disease update - Senegal"
+  },
+  {
+   "UrlName": "2014_08_28_ebola-en",
+   "PublicationDateAndTime": "2014-08-28T00:00:00Z",
+   "Title": "Ebola virus disease update - west Africa"
+  },
+  {
+   "UrlName": "2014_08_27_ebola-en",
+   "PublicationDateAndTime": "2014-08-27T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of Congo"
+  },
+  {
+   "UrlName": "2014_08_22_ebola-en",
+   "PublicationDateAndTime": "2014-08-22T00:00:00Z",
+   "Title": "Ebola virus disease update - west Africa"
+  },
+  {
+   "UrlName": "2014_08_20_ebola-en",
+   "PublicationDateAndTime": "2014-08-20T00:00:00Z",
+   "Title": "Ebola virus disease update - west Africa"
+  },
+  {
+   "UrlName": "2014_08_19_ebola-en",
+   "PublicationDateAndTime": "2014-08-19T00:00:00Z",
+   "Title": "Ebola virus disease update - west Africa"
+  },
+  {
+   "UrlName": "2014_08_15_ebola-en",
+   "PublicationDateAndTime": "2014-08-15T00:00:00Z",
+   "Title": "Ebola virus disease update - west Africa"
+  },
+  {
+   "UrlName": "2014_08_13_ebola-en",
+   "PublicationDateAndTime": "2014-08-13T00:00:00Z",
+   "Title": "Ebola virus disease update - west Africa"
+  },
+  {
+   "UrlName": "2014_08_11_ebola-en",
+   "PublicationDateAndTime": "2014-08-11T00:00:00Z",
+   "Title": "Ebola virus disease update - west Africa"
+  },
+  {
+   "UrlName": "2014_08_08_ebola-en",
+   "PublicationDateAndTime": "2014-08-08T00:00:00Z",
+   "Title": "Ebola virus disease update - West Africa"
+  },
+  {
+   "UrlName": "2014_08_06_ebola-en",
+   "PublicationDateAndTime": "2014-08-06T00:00:00Z",
+   "Title": "Ebola virus disease update - West Africa"
+  },
+  {
+   "UrlName": "2014_08_04_ebola-en",
+   "PublicationDateAndTime": "2014-08-04T00:00:00Z",
+   "Title": "Ebola virus disease update - West Africa"
+  },
+  {
+   "UrlName": "2014_07_31_ebola-en",
+   "PublicationDateAndTime": "2014-07-31T00:00:00Z",
+   "Title": "Ebola virus disease, West Africa – update"
+  },
+  {
+   "UrlName": "2014_07_27_ebola-en",
+   "PublicationDateAndTime": "2014-07-27T00:00:00Z",
+   "Title": "Ebola virus disease, West Africa – update"
+  },
+  {
+   "UrlName": "2014_07_24_ebola-en",
+   "PublicationDateAndTime": "2014-07-24T00:00:00Z",
+   "Title": "Ebola virus disease, West Africa – update"
+  },
+  {
+   "UrlName": "2014_07_23_mers-en",
+   "PublicationDateAndTime": "2014-07-23T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – update"
+  },
+  {
+   "UrlName": "2014_07_19_ebola-en",
+   "PublicationDateAndTime": "2014-07-19T00:00:00Z",
+   "Title": "Ebola virus disease, West Africa – update"
+  },
+  {
+   "UrlName": "2014_07_17_polio-en",
+   "PublicationDateAndTime": "2014-07-17T00:00:00Z",
+   "Title": "Update on polio in Equatorial Guinea"
+  },
+  {
+   "UrlName": "2014_07_17_ebola-en",
+   "PublicationDateAndTime": "2014-07-17T00:00:00Z",
+   "Title": "Ebola virus disease, West Africa – update"
+  },
+  {
+   "UrlName": "2014_07_15_ebola-en",
+   "PublicationDateAndTime": "2014-07-15T00:00:00Z",
+   "Title": "Ebola virus disease, West Africa – update"
+  },
+  {
+   "UrlName": "2014_07_14_mers-en",
+   "PublicationDateAndTime": "2014-07-14T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – update"
+  },
+  {
+   "UrlName": "2014_07_14_mers2-en",
+   "PublicationDateAndTime": "2014-07-14T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – update (United Arab Emirates)"
+  },
+  {
+   "UrlName": "2014_07_10_ebola-en",
+   "PublicationDateAndTime": "2014-07-10T00:00:00Z",
+   "Title": "Ebola virus disease, West Africa – update"
+  },
+  {
+   "UrlName": "2014_07_08_ebola-en",
+   "PublicationDateAndTime": "2014-07-08T00:00:00Z",
+   "Title": "Ebola virus disease, West Africa – update"
+  },
+  {
+   "UrlName": "2014_07_04_mers-en",
+   "PublicationDateAndTime": "2014-07-04T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – update"
+  },
+  {
+   "UrlName": "2014_07_03_ebola-en",
+   "PublicationDateAndTime": "2014-07-03T00:00:00Z",
+   "Title": "Ebola virus disease, West Africa – update"
+  },
+  {
+   "UrlName": "2014_07_02_mers-en",
+   "PublicationDateAndTime": "2014-07-02T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – update"
+  },
+  {
+   "UrlName": "2014_07_01_ebola-en",
+   "PublicationDateAndTime": "2014-07-01T00:00:00Z",
+   "Title": "Ebola virus disease, West Africa – update"
+  },
+  {
+   "UrlName": "2014_06_27_avian_influenza-en",
+   "PublicationDateAndTime": "2014-06-27T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – update"
+  }
+ ]
+}

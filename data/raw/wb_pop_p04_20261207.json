@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 4,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1989",
+   "value": 110801640,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1988",
+   "value": 110686740,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1987",
+   "value": 110296425,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1986",
+   "value": 109824166,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1985",
+   "value": 109338285,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1984",
+   "value": 108838073,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1983",
+   "value": 108297837,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1982",
+   "value": 107730380,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1981",
+   "value": 107129392,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1980",
+   "value": 106541316,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1979",
+   "value": 105948616,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1978",
+   "value": 105329397,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1977",
+   "value": 104616884,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1976",
+   "value": 103776068,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1975",
+   "value": 102860571,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1974",
+   "value": 101939916,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1973",
+   "value": 101112680,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1972",
+   "value": 100357161,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1971",
+   "value": 99635258,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1970",
+   "value": 99134548,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1969",
+   "value": 98606630,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1968",
+   "value": 97884022,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1967",
+   "value": 97043270,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1966",
+   "value": 96146336,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1965",
+   "value": 95440988,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1964",
+   "value": 94715795,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1963",
+   "value": 93840016,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1962",
+   "value": 93008589,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1961",
+   "value": 92231375,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1960",
+   "value": 91401309,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2025",
+   "value": 3592750579,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2024",
+   "value": 3552306404,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2023",
+   "value": 3511607650,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2022",
+   "value": 3470644834,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2021",
+   "value": 3432026092,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2020",
+   "value": 3396051187,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2019",
+   "value": 3355014793,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2018",
+   "value": 3314245247,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2017",
+   "value": 3274060446,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2016",
+   "value": 3233033717,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2015",
+   "value": 3190318707,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2014",
+   "value": 3146800078,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2013",
+   "value": 3103677284,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2012",
+   "value": 3058869436,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2011",
+   "value": 3013476947,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2010",
+   "value": 2967104472,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2009",
+   "value": 2921563644,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2008",
+   "value": 2875943965,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2007",
+   "value": 2830531957,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2006",
+   "value": 2784726644,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2005",
+   "value": 2738846905,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2004",
+   "value": 2693184997,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2003",
+   "value": 2647109296,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2002",
+   "value": 2601917557,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2001",
+   "value": 2556335424,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "2000",
+   "value": 2509431470,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1999",
+   "value": 2462704115,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1998",
+   "value": 2416119734,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1997",
+   "value": 2369042441,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1996",
+   "value": 2321284245,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1995",
+   "value": 2273692181,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1994",
+   "value": 2228719169,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1993",
+   "value": 2184656122,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1992",
+   "value": 2138854231,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1991",
+   "value": 2092102478,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1990",
+   "value": 2044241467,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1989",
+   "value": 1994666990,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1988",
+   "value": 1947928955,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1987",
+   "value": 1901405537,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1986",
+   "value": 1855391159,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1985",
+   "value": 1810019176,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1984",
+   "value": 1765269111,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1983",
+   "value": 1721104015,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1982",
+   "value": 1677532811,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1981",
+   "value": 1634107159,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1980",
+   "value": 1591961664,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1979",
+   "value": 1552194676,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1978",
+   "value": 1514572817,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1977",
+   "value": 1478479688,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1976",
+   "value": 1442753987,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1975",
+   "value": 1407636737,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1974",
+   "value": 1373219822,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1973",
+   "value": 1339671375,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1972",
+   "value": 1307009646,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1971",
+   "value": 1276141826,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1970",
+   "value": 1245960808,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1969",
+   "value": 1215536741,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1968",
+   "value": 1185936827,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1967",
+   "value": 1156817324,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1966",
+   "value": 1128474732,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1965",
+   "value": 1101264258,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1964",
+   "value": 1074021283,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1963",
+   "value": 1046697479,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1962",
+   "value": 1020130725,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1961",
+   "value": 994176841,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V2",
+    "value": "Early-demographic dividend"
+   },
+   "countryiso3code": "EAR",
+   "date": "1960",
+   "value": 968909356,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2025",
+   "value": 2390873921,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2024",
+   "value": 2388319468,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2023",
+   "value": 2384441485,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2022",
+   "value": 2379617118,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

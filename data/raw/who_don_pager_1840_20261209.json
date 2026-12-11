@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2007_05_09-en",
+   "PublicationDateAndTime": "2007-05-09T00:00:00Z",
+   "Title": "Rift Valley Fever in Kenya, Somalia and the United Republic of Tanzania"
+  },
+  {
+   "UrlName": "2007_04_17-en",
+   "PublicationDateAndTime": "2007-04-17T00:00:00Z",
+   "Title": "Meningococcal disease in Burkina Faso - update 2"
+  },
+  {
+   "UrlName": "2007_04_11-en",
+   "PublicationDateAndTime": "2007-04-11T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 15"
+  },
+  {
+   "UrlName": "2007DON074",
+   "PublicationDateAndTime": "2007-04-10T10:00:00Z",
+   "Title": "Influenza A(H5N1) virus - Egypt"
+  },
+  {
+   "UrlName": "2007_04_10a-en",
+   "PublicationDateAndTime": "2007-04-10T00:00:00Z",
+   "Title": "Avian influenza – situation in Cambodia"
+  },
+  {
+   "UrlName": "2007_04_02-en",
+   "PublicationDateAndTime": "2007-04-02T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 13"
+  },
+  {
+   "UrlName": "2007_03_29-en",
+   "PublicationDateAndTime": "2007-03-29T00:00:00Z",
+   "Title": "Avian influenza – situation in China - update"
+  },
+  {
+   "UrlName": "2007_03_28-en",
+   "PublicationDateAndTime": "2007-03-28T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 12"
+  },
+  {
+   "UrlName": "2007_03_27-en",
+   "PublicationDateAndTime": "2007-03-27T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 11"
+  },
+  {
+   "UrlName": "2007_03_23-en",
+   "PublicationDateAndTime": "2007-03-23T00:00:00Z",
+   "Title": "Rift Valley Fever in the United Republic of Tanzania"
+  },
+  {
+   "UrlName": "2007_03_20-en",
+   "PublicationDateAndTime": "2007-03-20T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 10"
+  },
+  {
+   "UrlName": "2007DON073",
+   "PublicationDateAndTime": "2007-03-19T11:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Egypt"
+  },
+  {
+   "UrlName": "2007_03_19a-en",
+   "PublicationDateAndTime": "2007-03-19T00:00:00Z",
+   "Title": "Meningococcal disease in Burkina Faso - update"
+  },
+  {
+   "UrlName": "2007_03_16-en",
+   "PublicationDateAndTime": "2007-03-16T00:00:00Z",
+   "Title": "Avian influenza – situation in Lao People's Democratic Republic  – update 2"
+  },
+  {
+   "UrlName": "2007_3_15a-en",
+   "PublicationDateAndTime": "2007-03-15T00:00:00Z",
+   "Title": "Meningococcal disease in Sudan - update"
+  },
+  {
+   "UrlName": "2007_03_15-en",
+   "PublicationDateAndTime": "2007-03-15T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 9"
+  },
+  {
+   "UrlName": "2007_03_12-en",
+   "PublicationDateAndTime": "2007-03-12T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 8"
+  },
+  {
+   "UrlName": "2007_03_08-en",
+   "PublicationDateAndTime": "2007-03-08T00:00:00Z",
+   "Title": "Avian influenza – situation in Lao People's Democratic Republic  – update"
+  },
+  {
+   "UrlName": "2007DON072",
+   "PublicationDateAndTime": "2007-03-01T11:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Egypt"
+  },
+  {
+   "UrlName": "2007_03_01a-en",
+   "PublicationDateAndTime": "2007-03-01T00:00:00Z",
+   "Title": "Avian influenza – situation in China"
+  },
+  {
+   "UrlName": "2007_02_27-en",
+   "PublicationDateAndTime": "2007-02-27T00:00:00Z",
+   "Title": "Avian influenza – situation in Lao People's Democratic Republic"
+  },
+  {
+   "UrlName": "2007_02_19-en",
+   "PublicationDateAndTime": "2007-02-19T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 6"
+  },
+  {
+   "UrlName": "2007_02_16-en",
+   "PublicationDateAndTime": "2007-02-16T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 5"
+  },
+  {
+   "UrlName": "2007_2_15-en",
+   "PublicationDateAndTime": "2007-02-15T00:00:00Z",
+   "Title": "Meningococcal disease in Sudan"
+  },
+  {
+   "UrlName": "2007_02_15-en",
+   "PublicationDateAndTime": "2007-02-15T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 4"
+  },
+  {
+   "UrlName": "2007_02_12-en",
+   "PublicationDateAndTime": "2007-02-12T00:00:00Z",
+   "Title": "Yellow fever in Togo - update 3"
+  },
+  {
+   "UrlName": "2007_02_09-en",
+   "PublicationDateAndTime": "2007-02-09T00:00:00Z",
+   "Title": "Malaria in Jamaica"
+  },
+  {
+   "UrlName": "2007DON071",
+   "PublicationDateAndTime": "2007-02-07T11:00:00Z",
+   "Title": "Meningococcal meningitidis - Burkina Faso"
+  },
+  {
+   "UrlName": "2007_02_07a-en",
+   "PublicationDateAndTime": "2007-02-07T00:00:00Z",
+   "Title": "Poliomyelitis in Chad"
+  },
+  {
+   "UrlName": "2007_02_06-en",
+   "PublicationDateAndTime": "2007-02-06T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 3"
+  },
+  {
+   "UrlName": "2007_02_03-en",
+   "PublicationDateAndTime": "2007-02-03T00:00:00Z",
+   "Title": "Avian influenza - situation in Nigeria - update"
+  },
+  {
+   "UrlName": "2007_02_02-en",
+   "PublicationDateAndTime": "2007-02-02T00:00:00Z",
+   "Title": "Meningococcal disease in the Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2007DON070",
+   "PublicationDateAndTime": "2007-01-31T11:00:00Z",
+   "Title": "Rift Valley Fever - Kenya and Somalia"
+  },
+  {
+   "UrlName": "2007_01_31a-en",
+   "PublicationDateAndTime": "2007-01-31T00:00:00Z",
+   "Title": "Avian influenza - situation in Nigeria"
+  },
+  {
+   "UrlName": "2007_01_29-en",
+   "PublicationDateAndTime": "2007-01-29T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 5"
+  },
+  {
+   "UrlName": "2007_01_29a-en",
+   "PublicationDateAndTime": "2007-01-29T00:00:00Z",
+   "Title": "Yellow fever in Togo - update 2"
+  },
+  {
+   "UrlName": "2007_01_24-en",
+   "PublicationDateAndTime": "2007-01-24T00:00:00Z",
+   "Title": "Meningococcal disease in Uganda"
+  },
+  {
+   "UrlName": "2007_01_22-en",
+   "PublicationDateAndTime": "2007-01-22T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 4"
+  },
+  {
+   "UrlName": "2007_01_22a-en",
+   "PublicationDateAndTime": "2007-01-22T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 2"
+  },
+  {
+   "UrlName": "2007_01_18-en",
+   "PublicationDateAndTime": "2007-01-18T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update"
+  }
+ ]
+}

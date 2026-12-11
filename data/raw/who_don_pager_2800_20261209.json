@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2000_05_19-en",
+   "PublicationDateAndTime": "2000-05-19T00:00:00Z",
+   "Title": "2000 - Yellow fever in Nigeria"
+  },
+  {
+   "UrlName": "2000_05_11-en",
+   "PublicationDateAndTime": "2000-05-11T00:00:00Z",
+   "Title": "2000 - Legionnaires' disease in Australia - Update"
+  },
+  {
+   "UrlName": "2000_05_04-en",
+   "PublicationDateAndTime": "2000-05-04T00:00:00Z",
+   "Title": "2000 - Legionnaires' disease in Australia"
+  },
+  {
+   "UrlName": "2000_05_03-en",
+   "PublicationDateAndTime": "2000-05-03T00:00:00Z",
+   "Title": "2000 - Meningococcal disease in Singapore, Indonesia, Iran and Morocco"
+  },
+  {
+   "UrlName": "2000_05_02-en",
+   "PublicationDateAndTime": "2000-05-02T00:00:00Z",
+   "Title": "2000 - Cholera in Somalia"
+  },
+  {
+   "UrlName": "2000DON215",
+   "PublicationDateAndTime": "2000-04-27T10:00:00Z",
+   "Title": "Meningococcal meningitis - Saudi Arabia and the Netherlands"
+  },
+  {
+   "UrlName": "2000_04_27a-en",
+   "PublicationDateAndTime": "2000-04-27T00:00:00Z",
+   "Title": "2000 - Tularemia in Kosovo - Update"
+  },
+  {
+   "UrlName": "2000_04_26-en",
+   "PublicationDateAndTime": "2000-04-26T00:00:00Z",
+   "Title": "2000 - Meningococcal disease in the United States"
+  },
+  {
+   "UrlName": "2000_04_21b-en",
+   "PublicationDateAndTime": "2000-04-21T00:00:00Z",
+   "Title": "2000 - Meningococcal disease in Francen(Update), United Kingdom (Update), Oman, Saudi ARabia, Netherlands"
+  },
+  {
+   "UrlName": "2000_04_21a-en",
+   "PublicationDateAndTime": "2000-04-21T00:00:00Z",
+   "Title": "2000 - Tularemia in Kosovo"
+  },
+  {
+   "UrlName": "2000_04_11-en",
+   "PublicationDateAndTime": "2000-04-11T00:00:00Z",
+   "Title": "2000 - Meningococcal disease in France and the United Kingdom"
+  },
+  {
+   "UrlName": "2000_04_10-en",
+   "PublicationDateAndTime": "2000-04-10T00:00:00Z",
+   "Title": "2000 - Meningococcal disease in Ethiopia - Update"
+  },
+  {
+   "UrlName": "2000_04_07-en",
+   "PublicationDateAndTime": "2000-04-07T00:00:00Z",
+   "Title": "2000 - Meningococcal disease in Sudan"
+  },
+  {
+   "UrlName": "2000_04_04-en",
+   "PublicationDateAndTime": "2000-04-04T00:00:00Z",
+   "Title": "2000 - Imported case of Lassa fever in Germany"
+  },
+  {
+   "UrlName": "2000_03_31-en",
+   "PublicationDateAndTime": "2000-03-31T00:00:00Z",
+   "Title": "2000 - Viral haemorrhagic fever/Marburg in Democratic Republic of Congo - Update 12"
+  },
+  {
+   "UrlName": "2000_03_21-en",
+   "PublicationDateAndTime": "2000-03-21T00:00:00Z",
+   "Title": "2000 - Viral haemorrhaigc fever/Marburg in Democratic Republic of Congo - Update 11"
+  },
+  {
+   "UrlName": "2000_03_17-en",
+   "PublicationDateAndTime": "2000-03-17T00:00:00Z",
+   "Title": "2000 - Meningococcal disease in Ethiopia"
+  },
+  {
+   "UrlName": "2000_03_16-en",
+   "PublicationDateAndTime": "2000-03-16T00:00:00Z",
+   "Title": "2000 - Cholera in Madagascar - Update 2"
+  },
+  {
+   "UrlName": "2000_03_14-en",
+   "PublicationDateAndTime": "2000-03-14T00:00:00Z",
+   "Title": "2000 - Suspected Lassa fever, UK - Confirmation"
+  },
+  {
+   "UrlName": "2000_03_13-en",
+   "PublicationDateAndTime": "2000-03-13T00:00:00Z",
+   "Title": "2000 - Suspected Lassa fever, UK"
+  },
+  {
+   "UrlName": "2000_03_08-en",
+   "PublicationDateAndTime": "2000-03-08T00:00:00Z",
+   "Title": "2000 - Cholera in Madagascar - Update"
+  },
+  {
+   "UrlName": "2000_03_02a-en",
+   "PublicationDateAndTime": "2000-03-02T00:00:00Z",
+   "Title": "2000 - Hantavirus Pulmonary Syndrome in Panama"
+  },
+  {
+   "UrlName": "2000_03_02-en",
+   "PublicationDateAndTime": "2000-03-02T00:00:00Z",
+   "Title": "2000 - Viral haemorrhagic fever/Marburg in Democratic Republic of Congo - Update 10"
+  },
+  {
+   "UrlName": "2000_02_29-en",
+   "PublicationDateAndTime": "2000-02-29T00:00:00Z",
+   "Title": "2000 - Listeria in France"
+  },
+  {
+   "UrlName": "2000_02_25-en",
+   "PublicationDateAndTime": "2000-02-25T00:00:00Z",
+   "Title": "2000 - Imported case of yellow fever in the Netherlands"
+  },
+  {
+   "UrlName": "2000_02_16-en",
+   "PublicationDateAndTime": "2000-02-16T00:00:00Z",
+   "Title": "2000 - Meningococcal meningitis in Central African Republic"
+  },
+  {
+   "UrlName": "2000_02_11-en",
+   "PublicationDateAndTime": "2000-02-11T00:00:00Z",
+   "Title": "2000 - Viral haemorrhagic fever/Marburg in the Democratic Republic of Congo - Update 9"
+  },
+  {
+   "UrlName": "2000_02_04-en",
+   "PublicationDateAndTime": "2000-02-04T00:00:00Z",
+   "Title": "2000 - Dysentery in Sierra Leone"
+  },
+  {
+   "UrlName": "2000_01_28a-en",
+   "PublicationDateAndTime": "2000-01-28T00:00:00Z",
+   "Title": "2000 - Dysentery in Lesotho"
+  },
+  {
+   "UrlName": "2000DON214",
+   "PublicationDateAndTime": "2000-01-27T23:00:00Z",
+   "Title": "Cholera - Madagascar"
+  },
+  {
+   "UrlName": "2000DON213",
+   "PublicationDateAndTime": "2000-01-24T11:00:00Z",
+   "Title": "Yellow fever - Brazil"
+  },
+  {
+   "UrlName": "2000_01_24a-en",
+   "PublicationDateAndTime": "2000-01-24T00:00:00Z",
+   "Title": "2000 - Dysentery in Sierra Leone"
+  },
+  {
+   "UrlName": "2000_01_20-en",
+   "PublicationDateAndTime": "2000-01-20T00:00:00Z",
+   "Title": "2000 - Yellow fever in Brazil - Update"
+  },
+  {
+   "UrlName": "2000DON212",
+   "PublicationDateAndTime": "2000-01-18T11:00:00Z",
+   "Title": "Wild poliovirus type 1 - China"
+  },
+  {
+   "UrlName": "2000_01_18a-en",
+   "PublicationDateAndTime": "2000-01-18T00:00:00Z",
+   "Title": "2000 - Imported case of Lassa fever in Germany - Update"
+  },
+  {
+   "UrlName": "2000_01_14-en",
+   "PublicationDateAndTime": "2000-01-14T00:00:00Z",
+   "Title": "2000 - Yellow fever in Brazil"
+  },
+  {
+   "UrlName": "2000_01_13-en",
+   "PublicationDateAndTime": "2000-01-13T00:00:00Z",
+   "Title": "2000 - Lassa fever in Germany"
+  },
+  {
+   "UrlName": "1999_12_22-en",
+   "PublicationDateAndTime": "1999-12-22T00:00:00Z",
+   "Title": "1999 - Cholera, Comoros"
+  },
+  {
+   "UrlName": "1999_12_17-en",
+   "PublicationDateAndTime": "1999-12-17T00:00:00Z",
+   "Title": "1999 - New variant Creuzfeldt-Jakob disease, France"
+  },
+  {
+   "UrlName": "1999_12_10-en",
+   "PublicationDateAndTime": "1999-12-10T00:00:00Z",
+   "Title": "1999 - Cholera, Democratic Republic of the Congo"
+  }
+ ]
+}

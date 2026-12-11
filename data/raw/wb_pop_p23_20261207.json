@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 23,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "2003",
+   "value": 4714626871,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "2002",
+   "value": 4651354120,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "2001",
+   "value": 4587166020,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "2000",
+   "value": 4520892472,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1999",
+   "value": 4454002200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1998",
+   "value": 4386612062,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1997",
+   "value": 4317953411,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1996",
+   "value": 4248932284,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1995",
+   "value": 4179853300,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1994",
+   "value": 4110771898,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1993",
+   "value": 4041747514,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1992",
+   "value": 3972120504,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1991",
+   "value": 3901045292,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1990",
+   "value": 3827822600,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1989",
+   "value": 3751094976,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1988",
+   "value": 3676333454,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1987",
+   "value": 3601281359,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1986",
+   "value": 3526715389,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1985",
+   "value": 3454036455,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1984",
+   "value": 3383464936,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1983",
+   "value": 3314307993,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1982",
+   "value": 3244899975,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1981",
+   "value": 3175831244,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1980",
+   "value": 3109535455,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1979",
+   "value": 3045593560,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1978",
+   "value": 2983849448,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1977",
+   "value": 2923690217,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1976",
+   "value": 2864224948,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1975",
+   "value": 2804374454,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1974",
+   "value": 2743695461,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1973",
+   "value": 2681790131,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1972",
+   "value": 2619476607,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1971",
+   "value": 2558034884,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1970",
+   "value": 2495690617,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1969",
+   "value": 2433833107,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1968",
+   "value": 2373563118,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1967",
+   "value": 2315499879,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1966",
+   "value": 2259084057,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1965",
+   "value": 2202674535,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1964",
+   "value": 2149704677,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1963",
+   "value": 2097481075,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1962",
+   "value": 2045559603,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1961",
+   "value": 2005666166,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XP",
+    "value": "Middle income"
+   },
+   "countryiso3code": "MIC",
+   "date": "1960",
+   "value": 1978802677,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2025",
+   "value": 383501065,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2024",
+   "value": 381330762,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2023",
+   "value": 376868838,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2022",
+   "value": 373011185,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2021",
+   "value": 370404678,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2020",
+   "value": 369671124,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2019",
+   "value": 367908829,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2018",
+   "value": 365666028,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2017",
+   "value": 363217262,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2016",
+   "value": 360527592,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2015",
+   "value": 357583083,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2014",
+   "value": 354755155,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2013",
+   "value": 351870848,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2012",
+   "value": 349116140,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2011",
+   "value": 346242415,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2010",
+   "value": 343447854,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2009",
+   "value": 340465163,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2008",
+   "value": 337404564,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2007",
+   "value": 334183103,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2006",
+   "value": 331013939,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2005",
+   "value": 327822042,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2004",
+   "value": 324806660,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2003",
+   "value": 321812780,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2002",
+   "value": 319046534,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2001",
+   "value": 316051677,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "2000",
+   "value": 312909691,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1999",
+   "value": 309502410,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1998",
+   "value": 306069812,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1997",
+   "value": 302623125,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1996",
+   "value": 299064031,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1995",
+   "value": 295639837,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1994",
+   "value": 292185857,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1993",
+   "value": 288662580,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1992",
+   "value": 284943671,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1991",
+   "value": 281076404,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1990",
+   "value": 277371697,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1989",
+   "value": 274152910,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1988",
+   "value": 271347446,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1987",
+   "value": 268791866,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1986",
+   "value": 266289167,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1985",
+   "value": 263821663,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1984",
+   "value": 261487222,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1983",
+   "value": 259213228,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1982",
+   "value": 256835329,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1981",
+   "value": 254339912,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1980",
+   "value": 251794340,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1979",
+   "value": 249310061,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1978",
+   "value": 246601634,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1977",
+   "value": 244018165,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1976",
+   "value": 241538018,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1975",
+   "value": 239169404,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1974",
+   "value": 236715025,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1973",
+   "value": 234453723,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1972",
+   "value": 232167266,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1971",
+   "value": 229675639,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XU",
+    "value": "North America"
+   },
+   "countryiso3code": "NAC",
+   "date": "1970",
+   "value": 226428124,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

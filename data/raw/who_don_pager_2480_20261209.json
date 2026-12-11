@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2003_02_28-en",
+   "PublicationDateAndTime": "2003-02-28T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in the Republic of the Congo - Update 6"
+  },
+  {
+   "UrlName": "2003DON153",
+   "PublicationDateAndTime": "2003-02-27T11:00:00Z",
+   "Title": "Meningococcal Meningitis - Burkina Faso"
+  },
+  {
+   "UrlName": "2003_02_27a-en",
+   "PublicationDateAndTime": "2003-02-27T00:00:00Z",
+   "Title": "Influenza A(H5N1) in Hong Kong Special Administrative Region of China – Update 2"
+  },
+  {
+   "UrlName": "2003_02_26-en",
+   "PublicationDateAndTime": "2003-02-26T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in the Republic of the Congo - Update 5"
+  },
+  {
+   "UrlName": "2003_02_20-en",
+   "PublicationDateAndTime": "2003-02-20T00:00:00Z",
+   "Title": "Influenza A(H5N1) in Hong Kong Special Administrative Region of China - Update"
+  },
+  {
+   "UrlName": "2003_2_20-en",
+   "PublicationDateAndTime": "2003-02-20T00:00:00Z",
+   "Title": "Acute respiratory syndrome in China - Update 3"
+  },
+  {
+   "UrlName": "2003_2_19-en",
+   "PublicationDateAndTime": "2003-02-19T00:00:00Z",
+   "Title": "Influenza A(H5N1) in Hong Kong Special Administrative Region of China"
+  },
+  {
+   "UrlName": "2003_02_18-en",
+   "PublicationDateAndTime": "2003-02-18T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in the Republic of the Congo - Update 4"
+  },
+  {
+   "UrlName": "2003DON152",
+   "PublicationDateAndTime": "2003-02-14T11:00:00Z",
+   "Title": "Acute respiratory syndrome - China"
+  },
+  {
+   "UrlName": "2003_02_14a-en",
+   "PublicationDateAndTime": "2003-02-14T00:00:00Z",
+   "Title": "Suspected acute haemorrhagic fever syndrome in the Republic of the Congo - Update 3"
+  },
+  {
+   "UrlName": "2003DON151",
+   "PublicationDateAndTime": "2003-02-12T11:00:00Z",
+   "Title": "Influenza A (H3N2) virus - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2003_02_12b-en",
+   "PublicationDateAndTime": "2003-02-12T00:00:00Z",
+   "Title": "Suspected acute haemorrhagic fever syndrome in the Republic of the Congo - Update 2"
+  },
+  {
+   "UrlName": "2003_02_12a-en",
+   "PublicationDateAndTime": "2003-02-12T00:00:00Z",
+   "Title": "Acute respiratory syndrome in China - Update"
+  },
+  {
+   "UrlName": "2003_02_11-en",
+   "PublicationDateAndTime": "2003-02-11T00:00:00Z",
+   "Title": "Acute respiratory syndrome in China"
+  },
+  {
+   "UrlName": "2003DON150",
+   "PublicationDateAndTime": "2003-02-10T11:00:00Z",
+   "Title": "Suspected acute haemorrhagic fever syndrome - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2003_02_10a-en",
+   "PublicationDateAndTime": "2003-02-10T00:00:00Z",
+   "Title": "Imported case of Lassa fever in United Kingdom"
+  },
+  {
+   "UrlName": "2003DON149",
+   "PublicationDateAndTime": "2003-02-07T11:00:00Z",
+   "Title": "Meningococcal Meningitis - Burkina Faso"
+  },
+  {
+   "UrlName": "2003_02_07a-en",
+   "PublicationDateAndTime": "2003-02-07T00:00:00Z",
+   "Title": "Suspected acute haemorrhagic fever syndrome in the Republic of the Congo"
+  },
+  {
+   "UrlName": "2003_02_04-en",
+   "PublicationDateAndTime": "2003-02-04T00:00:00Z",
+   "Title": "Meningococcal disease in Burkina Faso"
+  },
+  {
+   "UrlName": "2003_02_03-en",
+   "PublicationDateAndTime": "2003-02-03T00:00:00Z",
+   "Title": "Yellow fever in Guinea"
+  },
+  {
+   "UrlName": "2003_01_21-en",
+   "PublicationDateAndTime": "2003-01-21T00:00:00Z",
+   "Title": "Pertussis in Afghanistan - Update"
+  },
+  {
+   "UrlName": "2003_01_17-en",
+   "PublicationDateAndTime": "2003-01-17T00:00:00Z",
+   "Title": "Yellow fever in Brazil"
+  },
+  {
+   "UrlName": "2003_01_08a-en",
+   "PublicationDateAndTime": "2003-01-08T00:00:00Z",
+   "Title": "Pertussis in Afghanistan"
+  },
+  {
+   "UrlName": "2001_12_31-en",
+   "PublicationDateAndTime": "2002-12-31T00:00:00Z",
+   "Title": "2001 - Ebola haemorrhagic fever in Gabon/The Republic of the Congo - Update 10"
+  },
+  {
+   "UrlName": "2002_12_20-en",
+   "PublicationDateAndTime": "2002-12-20T00:00:00Z",
+   "Title": "2002 - Acute respiratory syndrome in Democratic Republic of the Congo - Update 2"
+  },
+  {
+   "UrlName": "2002_12_12-en",
+   "PublicationDateAndTime": "2002-12-12T00:00:00Z",
+   "Title": "2002 - Acute respiratory syndrome in Democratic Republic of the Congo - Update"
+  },
+  {
+   "UrlName": "2002DON197",
+   "PublicationDateAndTime": "2002-11-29T11:00:00Z",
+   "Title": "Yellow fever - Senegal"
+  },
+  {
+   "UrlName": "2002_11_29a-en",
+   "PublicationDateAndTime": "2002-11-29T00:00:00Z",
+   "Title": "2002 - Acute respiratory syndrome in Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2002_11_20-en",
+   "PublicationDateAndTime": "2002-11-20T00:00:00Z",
+   "Title": "2002 - Yellow fever in Senegal - Update 5"
+  },
+  {
+   "UrlName": "2002_11_15-en",
+   "PublicationDateAndTime": "2002-11-15T00:00:00Z",
+   "Title": "2002 - Cholera in Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2002_11_14-en",
+   "PublicationDateAndTime": "2002-11-14T00:00:00Z",
+   "Title": "2002 - West Nile virus in the United States - Update 9"
+  },
+  {
+   "UrlName": "2002_11_13-en",
+   "PublicationDateAndTime": "2002-11-13T00:00:00Z",
+   "Title": "2002 - West Nile virus in Canada - Update 9"
+  },
+  {
+   "UrlName": "2002_11_06-en",
+   "PublicationDateAndTime": "2002-11-06T00:00:00Z",
+   "Title": "2002 - West Nile virus in Canada - Update 8"
+  },
+  {
+   "UrlName": "2002_11_01-en",
+   "PublicationDateAndTime": "2002-11-01T00:00:00Z",
+   "Title": "2002 - Yellow fever in Senegal - Update 4"
+  },
+  {
+   "UrlName": "2002DON196",
+   "PublicationDateAndTime": "2002-10-30T11:00:00Z",
+   "Title": "West Nile virus - United States of America"
+  },
+  {
+   "UrlName": "2002_10_30a-en",
+   "PublicationDateAndTime": "2002-10-30T00:00:00Z",
+   "Title": "2002 - West Nile virus in Canada - Update 7"
+  },
+  {
+   "UrlName": "2002_10_25-en",
+   "PublicationDateAndTime": "2002-10-25T00:00:00Z",
+   "Title": "2002 - Yellow fever in Senegal - Update 3"
+  },
+  {
+   "UrlName": "2002_10_24a-en",
+   "PublicationDateAndTime": "2002-10-24T00:00:00Z",
+   "Title": "2002 - West Nile virus in Canada - Update 6"
+  },
+  {
+   "UrlName": "2002DON195",
+   "PublicationDateAndTime": "2002-10-22T10:00:00Z",
+   "Title": "West Nile virus - United States of America"
+  },
+  {
+   "UrlName": "2002_10_22a-en",
+   "PublicationDateAndTime": "2002-10-22T00:00:00Z",
+   "Title": "2002 - West Nile virus in Canada - Update 5"
+  }
+ ]
+}

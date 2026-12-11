@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 175,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1983",
+   "value": 10621499,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1982",
+   "value": 10241006,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1981",
+   "value": 9882362,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1980",
+   "value": 9543358,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1979",
+   "value": 9224194,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1978",
+   "value": 8926586,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1977",
+   "value": 8648222,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1976",
+   "value": 8384113,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1975",
+   "value": 8133598,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1974",
+   "value": 7896783,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1973",
+   "value": 7672796,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1972",
+   "value": 7460068,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1971",
+   "value": 7257462,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1970",
+   "value": 7065279,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1969",
+   "value": 6875859,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1968",
+   "value": 6690524,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1967",
+   "value": 6516444,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1966",
+   "value": 6351494,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1965",
+   "value": 6195593,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1964",
+   "value": 6048006,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1963",
+   "value": 5911135,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1962",
+   "value": 5782221,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1961",
+   "value": 5655232,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1960",
+   "value": 5532301,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2025",
+   "value": 21913874,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2024",
+   "value": 21314956,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2023",
+   "value": 20723965,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2022",
+   "value": 20152938,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2021",
+   "value": 19603607,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2020",
+   "value": 19059395,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2019",
+   "value": 18513839,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2018",
+   "value": 17973569,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2017",
+   "value": 17441320,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2016",
+   "value": 16914423,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2015",
+   "value": 16399089,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2014",
+   "value": 15895315,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2013",
+   "value": 15398997,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2012",
+   "value": 14913629,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2011",
+   "value": 14437796,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2010",
+   "value": 13965594,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2009",
+   "value": 13490389,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2008",
+   "value": 13021324,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2007",
+   "value": 12565085,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2006",
+   "value": 12129553,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2005",
+   "value": 11718819,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2004",
+   "value": 11338198,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2003",
+   "value": 10983595,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2002",
+   "value": 10647949,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2001",
+   "value": 10325185,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "2000",
+   "value": 10017631,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1999",
+   "value": 9740005,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1998",
+   "value": 9482408,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1997",
+   "value": 9237063,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1996",
+   "value": 9004053,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1995",
+   "value": 8785763,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1994",
+   "value": 8576269,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1993",
+   "value": 8373921,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1992",
+   "value": 8176680,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1991",
+   "value": 7981650,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1990",
+   "value": 7786169,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1989",
+   "value": 7589216,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1988",
+   "value": 7391440,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1987",
+   "value": 7191282,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1986",
+   "value": 6986471,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1985",
+   "value": 6780953,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1984",
+   "value": 6580490,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1983",
+   "value": 6381038,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1982",
+   "value": 6178637,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1981",
+   "value": 5983289,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1980",
+   "value": 5802833,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1979",
+   "value": 5631728,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1978",
+   "value": 5465374,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1977",
+   "value": 5302480,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1976",
+   "value": 5143842,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1975",
+   "value": 4990086,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1974",
+   "value": 4842746,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1973",
+   "value": 4702693,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1972",
+   "value": 4569309,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1971",
+   "value": 4442525,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1970",
+   "value": 4321718,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1969",
+   "value": 4197116,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1968",
+   "value": 4065593,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1967",
+   "value": 3936343,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1966",
+   "value": 3812003,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1965",
+   "value": 3692086,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1964",
+   "value": 3577017,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1963",
+   "value": 3465907,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1962",
+   "value": 3358099,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1961",
+   "value": 3254086,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZM",
+    "value": "Zambia"
+   },
+   "countryiso3code": "ZMB",
+   "date": "1960",
+   "value": 3153729,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZW",
+    "value": "Zimbabwe"
+   },
+   "countryiso3code": "ZWE",
+   "date": "2025",
+   "value": 16950795,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZW",
+    "value": "Zimbabwe"
+   },
+   "countryiso3code": "ZWE",
+   "date": "2024",
+   "value": 16634373,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZW",
+    "value": "Zimbabwe"
+   },
+   "countryiso3code": "ZWE",
+   "date": "2023",
+   "value": 16340822,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZW",
+    "value": "Zimbabwe"
+   },
+   "countryiso3code": "ZWE",
+   "date": "2022",
+   "value": 16069056,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZW",
+    "value": "Zimbabwe"
+   },
+   "countryiso3code": "ZWE",
+   "date": "2021",
+   "value": 15797210,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZW",
+    "value": "Zimbabwe"
+   },
+   "countryiso3code": "ZWE",
+   "date": "2020",
+   "value": 15526888,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZW",
+    "value": "Zimbabwe"
+   },
+   "countryiso3code": "ZWE",
+   "date": "2019",
+   "value": 15271368,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZW",
+    "value": "Zimbabwe"
+   },
+   "countryiso3code": "ZWE",
+   "date": "2018",
+   "value": 15034452,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZW",
+    "value": "Zimbabwe"
+   },
+   "countryiso3code": "ZWE",
+   "date": "2017",
+   "value": 14812482,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZW",
+    "value": "Zimbabwe"
+   },
+   "countryiso3code": "ZWE",
+   "date": "2016",
+   "value": 14600294,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 53,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1973",
+   "value": 8620967,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1972",
+   "value": 8576200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1971",
+   "value": 8536395,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1970",
+   "value": 8489574,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1969",
+   "value": 8434172,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1968",
+   "value": 8369603,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1967",
+   "value": 8310226,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1966",
+   "value": 8258057,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1965",
+   "value": 8204168,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1964",
+   "value": 8144340,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1963",
+   "value": 8078145,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1962",
+   "value": 8012946,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1961",
+   "value": 7943118,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1960",
+   "value": 7867374,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2025",
+   "value": 24074580,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2024",
+   "value": 23548781,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2023",
+   "value": 23025776,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2022",
+   "value": 22509038,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2021",
+   "value": 21995243,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2020",
+   "value": 21478690,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2019",
+   "value": 20961952,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2018",
+   "value": 20438288,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2017",
+   "value": 19894407,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2016",
+   "value": 19334856,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2015",
+   "value": 18777487,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2014",
+   "value": 18229461,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2013",
+   "value": 17695409,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2012",
+   "value": 17172287,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2011",
+   "value": 16661908,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2010",
+   "value": 16176498,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2009",
+   "value": 15710066,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2008",
+   "value": 15258093,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2007",
+   "value": 14816307,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2006",
+   "value": 14373707,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2005",
+   "value": 13932123,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2004",
+   "value": 13500533,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2003",
+   "value": 13082532,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2002",
+   "value": 12680897,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2001",
+   "value": 12295001,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "2000",
+   "value": 11925546,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1999",
+   "value": 11574928,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1998",
+   "value": 11240664,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1997",
+   "value": 10934223,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1996",
+   "value": 10655942,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1995",
+   "value": 10386722,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1994",
+   "value": 10123798,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1993",
+   "value": 9871713,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1992",
+   "value": 9629275,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1991",
+   "value": 9394632,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1990",
+   "value": 9159356,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1989",
+   "value": 8921175,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1988",
+   "value": 8687435,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1987",
+   "value": 8457109,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1986",
+   "value": 8228847,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1985",
+   "value": 7999935,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1984",
+   "value": 7772256,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1983",
+   "value": 7551129,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1982",
+   "value": 7340197,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1981",
+   "value": 7140271,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1980",
+   "value": 6947900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1979",
+   "value": 6763903,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1978",
+   "value": 6590984,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1977",
+   "value": 6428734,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1976",
+   "value": 6280635,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1975",
+   "value": 6147569,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1974",
+   "value": 6024904,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1973",
+   "value": 5911927,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1972",
+   "value": 5807234,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1971",
+   "value": 5707999,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1970",
+   "value": 5610304,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1969",
+   "value": 5513177,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1968",
+   "value": 5418644,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1967",
+   "value": 5326348,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1966",
+   "value": 5237933,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1965",
+   "value": 5152833,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1964",
+   "value": 5071034,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1963",
+   "value": 4993623,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1962",
+   "value": 4919672,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1961",
+   "value": 4848224,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BF",
+    "value": "Burkina Faso"
+   },
+   "countryiso3code": "BFA",
+   "date": "1960",
+   "value": 4778621,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2025",
+   "value": 14390003,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2024",
+   "value": 14047786,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2023",
+   "value": 13689450,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2022",
+   "value": 13321097,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2021",
+   "value": 12965481,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2020",
+   "value": 12617036,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2019",
+   "value": 12255336,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2018",
+   "value": 11859446,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2017",
+   "value": 11506762,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2016",
+   "value": 11239451,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2015",
+   "value": 11047580,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2014",
+   "value": 10799785,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2013",
+   "value": 10439341,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2012",
+   "value": 10071028,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2011",
+   "value": 9717978,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2010",
+   "value": 9376444,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2009",
+   "value": 8947646,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2008",
+   "value": 8505637,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2007",
+   "value": 8161874,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2006",
+   "value": 7865547,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

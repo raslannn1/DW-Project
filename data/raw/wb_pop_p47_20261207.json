@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 47,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1979",
+   "value": 3818528,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1978",
+   "value": 3718305,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1977",
+   "value": 3623202,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1976",
+   "value": 3532196,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1975",
+   "value": 3445407,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1974",
+   "value": 3362633,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1973",
+   "value": 3283496,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1972",
+   "value": 3207543,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1971",
+   "value": 3134767,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1970",
+   "value": 3065057,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1969",
+   "value": 2998222,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1968",
+   "value": 2934257,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1967",
+   "value": 2872997,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1966",
+   "value": 2814317,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1965",
+   "value": 2757936,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1964",
+   "value": 2704003,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1963",
+   "value": 2652908,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1962",
+   "value": 2604659,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1961",
+   "value": 2559223,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1960",
+   "value": 2517286,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2025",
+   "value": 64555,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2024",
+   "value": 64636,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2023",
+   "value": 64698,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2022",
+   "value": 64749,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2021",
+   "value": 64648,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2020",
+   "value": 64382,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2019",
+   "value": 64107,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2018",
+   "value": 63831,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2017",
+   "value": 63578,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2016",
+   "value": 63449,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2015",
+   "value": 63464,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2014",
+   "value": 63529,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2013",
+   "value": 63574,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2012",
+   "value": 63646,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2011",
+   "value": 63733,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2010",
+   "value": 63725,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2009",
+   "value": 63565,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2008",
+   "value": 63300,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2007",
+   "value": 63010,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2006",
+   "value": 62834,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2005",
+   "value": 62711,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2004",
+   "value": 62555,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2003",
+   "value": 62386,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2002",
+   "value": 62142,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2001",
+   "value": 61867,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "2000",
+   "value": 61550,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1999",
+   "value": 61124,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1998",
+   "value": 60639,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1997",
+   "value": 60177,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1996",
+   "value": 59813,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1995",
+   "value": 59526,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1994",
+   "value": 59194,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1993",
+   "value": 58816,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1992",
+   "value": 58407,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1991",
+   "value": 57984,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1990",
+   "value": 57559,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1989",
+   "value": 57129,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1988",
+   "value": 56699,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1987",
+   "value": 56265,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1986",
+   "value": 55889,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1985",
+   "value": 55547,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1984",
+   "value": 55169,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1983",
+   "value": 54777,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1982",
+   "value": 54387,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1981",
+   "value": 53997,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1980",
+   "value": 53673,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1979",
+   "value": 53517,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1978",
+   "value": 53431,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1977",
+   "value": 53322,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1976",
+   "value": 53210,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1975",
+   "value": 53129,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1974",
+   "value": 53056,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1973",
+   "value": 52946,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1972",
+   "value": 52803,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1971",
+   "value": 52607,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1970",
+   "value": 52124,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1969",
+   "value": 51306,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1968",
+   "value": 50404,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1967",
+   "value": 49514,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1966",
+   "value": 48534,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1965",
+   "value": 47461,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1964",
+   "value": 46410,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1963",
+   "value": 45340,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1962",
+   "value": 44239,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1961",
+   "value": 43123,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BM",
+    "value": "Bermuda"
+   },
+   "countryiso3code": "BMU",
+   "date": "1960",
+   "value": 42208,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BT",
+    "value": "Bhutan"
+   },
+   "countryiso3code": "BTN",
+   "date": "2025",
+   "value": 796682,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BT",
+    "value": "Bhutan"
+   },
+   "countryiso3code": "BTN",
+   "date": "2024",
+   "value": 791524,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BT",
+    "value": "Bhutan"
+   },
+   "countryiso3code": "BTN",
+   "date": "2023",
+   "value": 786385,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BT",
+    "value": "Bhutan"
+   },
+   "countryiso3code": "BTN",
+   "date": "2022",
+   "value": 780914,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BT",
+    "value": "Bhutan"
+   },
+   "countryiso3code": "BTN",
+   "date": "2021",
+   "value": 775442,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BT",
+    "value": "Bhutan"
+   },
+   "countryiso3code": "BTN",
+   "date": "2020",
+   "value": 770006,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BT",
+    "value": "Bhutan"
+   },
+   "countryiso3code": "BTN",
+   "date": "2019",
+   "value": 764824,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BT",
+    "value": "Bhutan"
+   },
+   "countryiso3code": "BTN",
+   "date": "2018",
+   "value": 759759,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BT",
+    "value": "Bhutan"
+   },
+   "countryiso3code": "BTN",
+   "date": "2017",
+   "value": 754335,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BT",
+    "value": "Bhutan"
+   },
+   "countryiso3code": "BTN",
+   "date": "2016",
+   "value": 747866,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BT",
+    "value": "Bhutan"
+   },
+   "countryiso3code": "BTN",
+   "date": "2015",
+   "value": 740618,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BT",
+    "value": "Bhutan"
+   },
+   "countryiso3code": "BTN",
+   "date": "2014",
+   "value": 733139,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BT",
+    "value": "Bhutan"
+   },
+   "countryiso3code": "BTN",
+   "date": "2013",
+   "value": 725273,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BT",
+    "value": "Bhutan"
+   },
+   "countryiso3code": "BTN",
+   "date": "2012",
+   "value": 717279,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

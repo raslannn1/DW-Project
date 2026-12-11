@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 25,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "2001",
+   "value": 1211109104,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "2000",
+   "value": 1202226474,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1999",
+   "value": 1193682861,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1998",
+   "value": 1184928348,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1997",
+   "value": 1176191803,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1996",
+   "value": 1167149370,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1995",
+   "value": 1158068699,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1994",
+   "value": 1148779736,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1993",
+   "value": 1139203498,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1992",
+   "value": 1129039882,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1991",
+   "value": 1118410105,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1990",
+   "value": 1107695519,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1989",
+   "value": 1097876374,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1988",
+   "value": 1088587717,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1987",
+   "value": 1079813087,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1986",
+   "value": 1071222636,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1985",
+   "value": 1062728299,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1984",
+   "value": 1054395892,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1983",
+   "value": 1046094679,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1982",
+   "value": 1037419356,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1981",
+   "value": 1028615740,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1980",
+   "value": 1019332414,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1979",
+   "value": 1009880602,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1978",
+   "value": 1000355869,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1977",
+   "value": 990951247,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1976",
+   "value": 981612322,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1975",
+   "value": 972242932,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1974",
+   "value": 962281658,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1973",
+   "value": 952000973,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1972",
+   "value": 941467841,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1971",
+   "value": 930596384,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1970",
+   "value": 918489195,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1969",
+   "value": 908238681,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1968",
+   "value": 897869478,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1967",
+   "value": 887553832,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1966",
+   "value": 877030636,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1965",
+   "value": 866300939,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1964",
+   "value": 855135046,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1963",
+   "value": 843650775,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1962",
+   "value": 832227425,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1961",
+   "value": 820795966,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "OE",
+    "value": "OECD members"
+   },
+   "countryiso3code": "OED",
+   "date": "1960",
+   "value": 809580211,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2025",
+   "value": 13034928,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2024",
+   "value": 12931878,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2023",
+   "value": 12822134,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2022",
+   "value": 12699005,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2021",
+   "value": 12541889,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2020",
+   "value": 12417333,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2019",
+   "value": 12281907,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2018",
+   "value": 12135267,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2017",
+   "value": 11989367,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2016",
+   "value": 11851918,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2015",
+   "value": 11722398,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2014",
+   "value": 11591200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2013",
+   "value": 11466589,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2012",
+   "value": 11346082,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2011",
+   "value": 11226214,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2010",
+   "value": 11112466,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2009",
+   "value": 10989567,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2008",
+   "value": 10862640,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2007",
+   "value": 10730365,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2006",
+   "value": 10601352,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2005",
+   "value": 10479844,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2004",
+   "value": 10371059,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2003",
+   "value": 10269557,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2002",
+   "value": 10136134,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2001",
+   "value": 9961679,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "2000",
+   "value": 9788238,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1999",
+   "value": 9758520,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1998",
+   "value": 9746302,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1997",
+   "value": 9618823,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1996",
+   "value": 9493131,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1995",
+   "value": 9389918,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1994",
+   "value": 9328189,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1993",
+   "value": 9249106,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1992",
+   "value": 9201490,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1991",
+   "value": 9131087,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1990",
+   "value": 8949306,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1989",
+   "value": 8765561,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1988",
+   "value": 8592255,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1987",
+   "value": 8429468,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1986",
+   "value": 8271747,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1985",
+   "value": 8118973,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1984",
+   "value": 7975015,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1983",
+   "value": 7843045,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1982",
+   "value": 7711694,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1981",
+   "value": 7577614,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1980",
+   "value": 7444817,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1979",
+   "value": 7309677,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1978",
+   "value": 7176063,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1977",
+   "value": 7044675,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1976",
+   "value": 6913443,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1975",
+   "value": 6790788,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1974",
+   "value": 6679456,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1973",
+   "value": 6573195,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1972",
+   "value": 6460753,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1971",
+   "value": 6348289,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1970",
+   "value": 6240826,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1969",
+   "value": 6141108,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S4",
+    "value": "Other small states"
+   },
+   "countryiso3code": "OSS",
+   "date": "1968",
+   "value": 6047701,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

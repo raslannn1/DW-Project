@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 158,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CH",
+    "value": "Switzerland"
+   },
+   "countryiso3code": "CHE",
+   "date": "1967",
+   "value": 5991785,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CH",
+    "value": "Switzerland"
+   },
+   "countryiso3code": "CHE",
+   "date": "1966",
+   "value": 5918002,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CH",
+    "value": "Switzerland"
+   },
+   "countryiso3code": "CHE",
+   "date": "1965",
+   "value": 5856472,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CH",
+    "value": "Switzerland"
+   },
+   "countryiso3code": "CHE",
+   "date": "1964",
+   "value": 5789228,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CH",
+    "value": "Switzerland"
+   },
+   "countryiso3code": "CHE",
+   "date": "1963",
+   "value": 5694247,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CH",
+    "value": "Switzerland"
+   },
+   "countryiso3code": "CHE",
+   "date": "1962",
+   "value": 5573815,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CH",
+    "value": "Switzerland"
+   },
+   "countryiso3code": "CHE",
+   "date": "1961",
+   "value": 5434294,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CH",
+    "value": "Switzerland"
+   },
+   "countryiso3code": "CHE",
+   "date": "1960",
+   "value": 5327827,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2025",
+   "value": 25620427,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2024",
+   "value": 24672760,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2023",
+   "value": 23594623,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2022",
+   "value": 22462173,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2021",
+   "value": 21628839,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2020",
+   "value": 21049429,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2019",
+   "value": 20353534,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2018",
+   "value": 19577845,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2017",
+   "value": 19224668,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2016",
+   "value": 19193834,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2015",
+   "value": 19424618,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2014",
+   "value": 20273659,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2013",
+   "value": 21666917,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2012",
+   "value": 22759763,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2011",
+   "value": 22878098,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2010",
+   "value": 22482421,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2009",
+   "value": 21976969,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2008",
+   "value": 21636564,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2007",
+   "value": 20884125,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2006",
+   "value": 19637022,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2005",
+   "value": 18814091,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2004",
+   "value": 18336875,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2003",
+   "value": 17889296,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2002",
+   "value": 17468332,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2001",
+   "value": 17051338,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "2000",
+   "value": 16637888,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1999",
+   "value": 16228061,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1998",
+   "value": 15820413,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1997",
+   "value": 15417542,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1996",
+   "value": 15018104,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1995",
+   "value": 14616801,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1994",
+   "value": 14208583,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1993",
+   "value": 13795686,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1992",
+   "value": 13385571,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1991",
+   "value": 12980821,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1990",
+   "value": 12579208,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1989",
+   "value": 12179060,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1988",
+   "value": 11782264,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1987",
+   "value": 11388923,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1986",
+   "value": 11002844,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1985",
+   "value": 10625672,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1984",
+   "value": 10258398,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1983",
+   "value": 9904809,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1982",
+   "value": 9572511,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1981",
+   "value": 9260189,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1980",
+   "value": 8957663,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1979",
+   "value": 8661909,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1978",
+   "value": 8372759,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1977",
+   "value": 8090501,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1976",
+   "value": 7817320,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1975",
+   "value": 7554364,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1974",
+   "value": 7302160,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1973",
+   "value": 7060321,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1972",
+   "value": 6826024,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1971",
+   "value": 6598094,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1970",
+   "value": 6380609,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1969",
+   "value": 6175166,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1968",
+   "value": 5978742,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1967",
+   "value": 5790198,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1966",
+   "value": 5609047,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1965",
+   "value": 5435267,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1964",
+   "value": 5269087,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1963",
+   "value": 5110467,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1962",
+   "value": 4959340,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1961",
+   "value": 4815466,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SY",
+    "value": "Syrian Arab Republic"
+   },
+   "countryiso3code": "SYR",
+   "date": "1960",
+   "value": 4673500,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2025",
+   "value": 10786734,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2024",
+   "value": 10590927,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2023",
+   "value": 10389799,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2022",
+   "value": 10182222,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2021",
+   "value": 9966908,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2020",
+   "value": 9749310,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2019",
+   "value": 9529966,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2018",
+   "value": 9307333,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2017",
+   "value": 9085946,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2016",
+   "value": 8865631,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2015",
+   "value": 8643840,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2014",
+   "value": 8425552,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2013",
+   "value": 8216724,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2012",
+   "value": 8014084,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2011",
+   "value": 7824785,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2010",
+   "value": 7652141,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2009",
+   "value": 7490230,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2008",
+   "value": 7338403,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2007",
+   "value": 7194477,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2006",
+   "value": 7057566,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2005",
+   "value": 6924720,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2004",
+   "value": 6790547,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2003",
+   "value": 6658575,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2002",
+   "value": 6531669,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2001",
+   "value": 6407377,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TJ",
+    "value": "Tajikistan"
+   },
+   "countryiso3code": "TJK",
+   "date": "2000",
+   "value": 6284735,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

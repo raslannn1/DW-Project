@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 29,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1997",
+   "value": 1168625898,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1996",
+   "value": 1145998648,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1995",
+   "value": 1123515559,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1994",
+   "value": 1101305517,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1993",
+   "value": 1079256381,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1992",
+   "value": 1057074570,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1991",
+   "value": 1035058149,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1990",
+   "value": 1013297018,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1989",
+   "value": 991571016,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1988",
+   "value": 970044151,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1987",
+   "value": 948802143,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1986",
+   "value": 927646189,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1985",
+   "value": 906622025,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1984",
+   "value": 885894499,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1983",
+   "value": 865442337,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1982",
+   "value": 845349352,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1981",
+   "value": 825638560,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1980",
+   "value": 806369775,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1979",
+   "value": 787440583,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1978",
+   "value": 769329109,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1977",
+   "value": 751760482,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1976",
+   "value": 734217635,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1975",
+   "value": 717092514,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1974",
+   "value": 700247383,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1973",
+   "value": 684000704,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1972",
+   "value": 668383197,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1971",
+   "value": 654081362,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1970",
+   "value": 640078209,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1969",
+   "value": 625773349,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1968",
+   "value": 612171905,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1967",
+   "value": 598618725,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1966",
+   "value": 585381018,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1965",
+   "value": 572498343,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1964",
+   "value": 559361410,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1963",
+   "value": 546111213,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1962",
+   "value": 533162544,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1961",
+   "value": 520416897,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "8S",
+    "value": "South Asia"
+   },
+   "countryiso3code": "SAS",
+   "date": "1960",
+   "value": 507919318,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2025",
+   "value": 1692252900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2024",
+   "value": 1677384532,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2023",
+   "value": 1662580579,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2022",
+   "value": 1648009565,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2021",
+   "value": 1634785356,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2020",
+   "value": 1621073417,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2019",
+   "value": 1605412986,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2018",
+   "value": 1589164714,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2017",
+   "value": 1572520427,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2016",
+   "value": 1555111864,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2015",
+   "value": 1537370078,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2014",
+   "value": 1519839246,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2013",
+   "value": 1501661991,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2012",
+   "value": 1483553073,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2011",
+   "value": 1464372623,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2010",
+   "value": 1444967010,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2009",
+   "value": 1425370200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2008",
+   "value": 1406047164,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2007",
+   "value": 1386949456,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2006",
+   "value": 1367187349,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2005",
+   "value": 1346886384,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2004",
+   "value": 1325950587,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2003",
+   "value": 1304347790,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2002",
+   "value": 1282584796,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2001",
+   "value": 1260149056,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "2000",
+   "value": 1237185482,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1999",
+   "value": 1214263809,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1998",
+   "value": 1191405930,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1997",
+   "value": 1168625898,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1996",
+   "value": 1145998648,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1995",
+   "value": 1123515559,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1994",
+   "value": 1101305517,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1993",
+   "value": 1079256381,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1992",
+   "value": 1057074570,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1991",
+   "value": 1035058149,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1990",
+   "value": 1013297018,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1989",
+   "value": 991571016,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1988",
+   "value": 970044151,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1987",
+   "value": 948802143,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1986",
+   "value": 927646189,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1985",
+   "value": 906622025,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1984",
+   "value": 885894499,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1983",
+   "value": 865442337,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1982",
+   "value": 845349352,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1981",
+   "value": 825638560,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1980",
+   "value": 806369775,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1979",
+   "value": 787440583,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1978",
+   "value": 769329109,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1977",
+   "value": 751760482,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1976",
+   "value": 734217635,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1975",
+   "value": 717092514,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1974",
+   "value": 700247383,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1973",
+   "value": 684000704,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1972",
+   "value": 668383197,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1971",
+   "value": 654081362,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1970",
+   "value": 640078209,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1969",
+   "value": 625773349,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1968",
+   "value": 612171905,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1967",
+   "value": 598618725,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1966",
+   "value": 585381018,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1965",
+   "value": 572498343,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1964",
+   "value": 559361410,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

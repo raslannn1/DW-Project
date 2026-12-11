@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 147,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2011",
+   "value": 34267,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2010",
+   "value": 33794,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2009",
+   "value": 33491,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2008",
+   "value": 33145,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2007",
+   "value": 32791,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2006",
+   "value": 32428,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2005",
+   "value": 32057,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2004",
+   "value": 31690,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2003",
+   "value": 31327,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2002",
+   "value": 30960,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2001",
+   "value": 30726,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2000",
+   "value": 30773,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1999",
+   "value": 30977,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1998",
+   "value": 31193,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1997",
+   "value": 31404,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1996",
+   "value": 31598,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1995",
+   "value": 31772,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1994",
+   "value": 31917,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1993",
+   "value": 32026,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1992",
+   "value": 31567,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1991",
+   "value": 30046,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1990",
+   "value": 28061,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1989",
+   "value": 26169,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1988",
+   "value": 24357,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1987",
+   "value": 22617,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1986",
+   "value": 20930,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1985",
+   "value": 19291,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1984",
+   "value": 17694,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1983",
+   "value": 16133,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1982",
+   "value": 14607,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1981",
+   "value": 13302,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1980",
+   "value": 12410,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1979",
+   "value": 11723,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1978",
+   "value": 11039,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1977",
+   "value": 10364,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1976",
+   "value": 9716,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1975",
+   "value": 9094,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1974",
+   "value": 8492,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1973",
+   "value": 7917,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1972",
+   "value": 7380,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1971",
+   "value": 6888,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1970",
+   "value": 6414,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1969",
+   "value": 5948,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1968",
+   "value": 5500,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1967",
+   "value": 5071,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1966",
+   "value": 4664,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1965",
+   "value": 4282,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1964",
+   "value": 3922,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1963",
+   "value": 3584,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1962",
+   "value": 3264,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1961",
+   "value": 2970,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "1960",
+   "value": 2715,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2025",
+   "value": 5413813,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2024",
+   "value": 5422069,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2023",
+   "value": 5426740,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2022",
+   "value": 5431752,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2021",
+   "value": 5447247,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2020",
+   "value": 5458827,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2019",
+   "value": 5454147,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2018",
+   "value": 5446771,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2017",
+   "value": 5439232,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2016",
+   "value": 5430798,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2015",
+   "value": 5423801,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2014",
+   "value": 5418649,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2013",
+   "value": 5413393,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2012",
+   "value": 5407579,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2011",
+   "value": 5398384,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2010",
+   "value": 5391428,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2009",
+   "value": 5386406,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2008",
+   "value": 5379233,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2007",
+   "value": 5374622,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2006",
+   "value": 5373054,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2005",
+   "value": 5372807,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2004",
+   "value": 5372280,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2003",
+   "value": 5373374,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2002",
+   "value": 5376912,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2001",
+   "value": 5378867,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "2000",
+   "value": 5388720,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1999",
+   "value": 5396020,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1998",
+   "value": 5390516,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1997",
+   "value": 5383291,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1996",
+   "value": 5373361,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1995",
+   "value": 5361999,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1994",
+   "value": 5346331,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1993",
+   "value": 5325305,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1992",
+   "value": 5305016,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1991",
+   "value": 5303294,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1990",
+   "value": 5299187,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1989",
+   "value": 5275942,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1988",
+   "value": 5250596,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1987",
+   "value": 5222840,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1986",
+   "value": 5193838,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1985",
+   "value": 5161768,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1984",
+   "value": 5127097,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1983",
+   "value": 5091971,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1982",
+   "value": 5055099,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1981",
+   "value": 5016105,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1980",
+   "value": 4979815,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1979",
+   "value": 4938973,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1978",
+   "value": 4890125,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

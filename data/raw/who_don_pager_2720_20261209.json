@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2000DON226",
+   "PublicationDateAndTime": "2000-12-29T11:00:00Z",
+   "Title": "Yellow fever - Guinea"
+  },
+  {
+   "UrlName": "2000_12_29a-en",
+   "PublicationDateAndTime": "2000-12-29T00:00:00Z",
+   "Title": "2000 - Cholera in South Africa - Update 10"
+  },
+  {
+   "UrlName": "2000_12_29b-en",
+   "PublicationDateAndTime": "2000-12-29T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda - Update 36"
+  },
+  {
+   "UrlName": "2000DON225",
+   "PublicationDateAndTime": "2000-12-19T11:00:00Z",
+   "Title": "Cholera - South Africa"
+  },
+  {
+   "UrlName": "2000_12_19a-en",
+   "PublicationDateAndTime": "2000-12-19T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda - Update 35"
+  },
+  {
+   "UrlName": "2000_12_08-en",
+   "PublicationDateAndTime": "2000-12-08T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda - Update 34"
+  },
+  {
+   "UrlName": "2000_12_06-en",
+   "PublicationDateAndTime": "2000-12-06T00:00:00Z",
+   "Title": "2000 - Cholera in South Africa - Update 8"
+  },
+  {
+   "UrlName": "2000_12_05-en",
+   "PublicationDateAndTime": "2000-12-05T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda - Update 33"
+  },
+  {
+   "UrlName": "2000_11_30-en",
+   "PublicationDateAndTime": "2000-11-30T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda- Update 32"
+  },
+  {
+   "UrlName": "2000_11_27-en",
+   "PublicationDateAndTime": "2000-11-27T00:00:00Z",
+   "Title": "2000 - Cholera in South Africa - Update 7"
+  },
+  {
+   "UrlName": "2000_11_24-en",
+   "PublicationDateAndTime": "2000-11-24T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever - Update 31"
+  },
+  {
+   "UrlName": "2000_11_22-en",
+   "PublicationDateAndTime": "2000-11-22T00:00:00Z",
+   "Title": "2000 - Cholera in Somalia"
+  },
+  {
+   "UrlName": "2000_11_20-en",
+   "PublicationDateAndTime": "2000-11-20T00:00:00Z",
+   "Title": "2000 - Cholera in South Africa - Update 6"
+  },
+  {
+   "UrlName": "2000_11_17-en",
+   "PublicationDateAndTime": "2000-11-17T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda - Update 30"
+  },
+  {
+   "UrlName": "2000_11_15-en",
+   "PublicationDateAndTime": "2000-11-15T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda - Update 29"
+  },
+  {
+   "UrlName": "2000_11_14-en",
+   "PublicationDateAndTime": "2000-11-14T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda - Update 28"
+  },
+  {
+   "UrlName": "2000_11_12-en",
+   "PublicationDateAndTime": "2000-11-12T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda - Update 27"
+  },
+  {
+   "UrlName": "2000_11_11-en",
+   "PublicationDateAndTime": "2000-11-11T00:00:00Z",
+   "Title": "2000-Ebola haemorrhagic fever in Uganda - Update 26"
+  },
+  {
+   "UrlName": "2000DON224",
+   "PublicationDateAndTime": "2000-11-10T11:00:00Z",
+   "Title": "Cholera - South Africa"
+  },
+  {
+   "UrlName": "2000_11_10a-en",
+   "PublicationDateAndTime": "2000-11-10T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda - Update 25"
+  },
+  {
+   "UrlName": "2000_11_09-en",
+   "PublicationDateAndTime": "2000-11-09T00:00:00Z",
+   "Title": "2000 - Ebola hemorrhagic fever in Uganda- Update 24"
+  },
+  {
+   "UrlName": "2000_11_08-en",
+   "PublicationDateAndTime": "2000-11-08T00:00:00Z",
+   "Title": "2000 - Eboal haemorrhagic fever in Uganda - Update 23"
+  },
+  {
+   "UrlName": "2000_11_07-en",
+   "PublicationDateAndTime": "2000-11-07T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda - Update 22"
+  },
+  {
+   "UrlName": "2000_11_06-en",
+   "PublicationDateAndTime": "2000-11-06T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda - Update 21"
+  },
+  {
+   "UrlName": "2000_11_05-en",
+   "PublicationDateAndTime": "2000-11-05T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda- Update 20"
+  },
+  {
+   "UrlName": "2000DON223",
+   "PublicationDateAndTime": "2000-11-03T11:00:00Z",
+   "Title": "Ebola virus disease - Uganda"
+  },
+  {
+   "UrlName": "2000_11_03b-en",
+   "PublicationDateAndTime": "2000-11-03T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda - Update 19 - WHO Advisory Note"
+  },
+  {
+   "UrlName": "2000_11_03a-en",
+   "PublicationDateAndTime": "2000-11-03T00:00:00Z",
+   "Title": "2000 - Cholera in South Africa- Update 4"
+  },
+  {
+   "UrlName": "2000_11_02-en",
+   "PublicationDateAndTime": "2000-11-02T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever - Update 17"
+  },
+  {
+   "UrlName": "2000_11_01-en",
+   "PublicationDateAndTime": "2000-11-01T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda - Update 16"
+  },
+  {
+   "UrlName": "2000_10_31-en",
+   "PublicationDateAndTime": "2000-10-31T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda - Update 15"
+  },
+  {
+   "UrlName": "2000_10_30-en",
+   "PublicationDateAndTime": "2000-10-30T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda - Update 14"
+  },
+  {
+   "UrlName": "2000_10_29-en",
+   "PublicationDateAndTime": "2000-10-29T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda - Update 13"
+  },
+  {
+   "UrlName": "2000_10_28-en",
+   "PublicationDateAndTime": "2000-10-28T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda - Update 12"
+  },
+  {
+   "UrlName": "2000DON222",
+   "PublicationDateAndTime": "2000-10-27T10:00:00Z",
+   "Title": "Ebola virus disease - Uganda"
+  },
+  {
+   "UrlName": "2000_10_27a-en",
+   "PublicationDateAndTime": "2000-10-27T00:00:00Z",
+   "Title": "2000 - Cholera in South Africa - Update 3"
+  },
+  {
+   "UrlName": "2000_10_26a-en",
+   "PublicationDateAndTime": "2000-10-26T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda - Update 10"
+  },
+  {
+   "UrlName": "2000DON220",
+   "PublicationDateAndTime": "2000-10-25T10:00:00Z",
+   "Title": "Rift Valley fever - Saudi Arabia"
+  },
+  {
+   "UrlName": "2000DON221",
+   "PublicationDateAndTime": "2000-10-25T10:00:00Z",
+   "Title": "Rift Valley fever - Yemen"
+  },
+  {
+   "UrlName": "2000_10_25a-en",
+   "PublicationDateAndTime": "2000-10-25T00:00:00Z",
+   "Title": "2000 - Ebola haemorrhagic fever in Uganda - Update 9"
+  }
+ ]
+}

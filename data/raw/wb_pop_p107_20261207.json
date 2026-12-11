@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 107,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1985",
+   "value": 1624379,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1984",
+   "value": 1578986,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1983",
+   "value": 1534413,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1982",
+   "value": 1490732,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1981",
+   "value": 1448069,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1980",
+   "value": 1406521,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1979",
+   "value": 1366169,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1978",
+   "value": 1327240,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1977",
+   "value": 1289967,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1976",
+   "value": 1253214,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1975",
+   "value": 1213643,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1974",
+   "value": 1172420,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1973",
+   "value": 1132697,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1972",
+   "value": 1094063,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1971",
+   "value": 1056246,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1970",
+   "value": 1019273,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1969",
+   "value": 983202,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1968",
+   "value": 948105,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1967",
+   "value": 913982,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1966",
+   "value": 881870,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1965",
+   "value": 854090,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1964",
+   "value": 829437,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1963",
+   "value": 805373,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1962",
+   "value": 781814,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1961",
+   "value": 758824,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LS",
+    "value": "Lesotho"
+   },
+   "countryiso3code": "LSO",
+   "date": "1960",
+   "value": 736500,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2025",
+   "value": 5731206,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2024",
+   "value": 5612817,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2023",
+   "value": 5493031,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2022",
+   "value": 5373294,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2021",
+   "value": 5259323,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2020",
+   "value": 5149463,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2019",
+   "value": 5043721,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2018",
+   "value": 4944726,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2017",
+   "value": 4848925,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2016",
+   "value": 4755608,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2015",
+   "value": 4659431,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2014",
+   "value": 4564293,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2013",
+   "value": 4470239,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2012",
+   "value": 4373043,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2011",
+   "value": 4221178,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2010",
+   "value": 4058890,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2009",
+   "value": 3943028,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2008",
+   "value": 3821003,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2007",
+   "value": 3669050,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2006",
+   "value": 3490787,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2005",
+   "value": 3301015,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2004",
+   "value": 3156892,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2003",
+   "value": 3119532,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2002",
+   "value": 3094782,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2001",
+   "value": 3015338,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "2000",
+   "value": 2928117,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1999",
+   "value": 2821684,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1998",
+   "value": 2670124,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1997",
+   "value": 2412989,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1996",
+   "value": 2232289,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1995",
+   "value": 2169162,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1994",
+   "value": 2149928,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1993",
+   "value": 2155126,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1992",
+   "value": 2072461,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1991",
+   "value": 1956518,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1990",
+   "value": 2223667,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1989",
+   "value": 2517858,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1988",
+   "value": 2446941,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1987",
+   "value": 2377229,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1986",
+   "value": 2308511,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1985",
+   "value": 2240539,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1984",
+   "value": 2173312,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1983",
+   "value": 2107113,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1982",
+   "value": 2045073,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1981",
+   "value": 1986867,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1980",
+   "value": 1929253,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1979",
+   "value": 1872713,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1978",
+   "value": 1818247,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1977",
+   "value": 1766019,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1976",
+   "value": 1717060,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1975",
+   "value": 1670913,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1974",
+   "value": 1626362,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1973",
+   "value": 1583588,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1972",
+   "value": 1542670,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1971",
+   "value": 1504077,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1970",
+   "value": 1466676,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1969",
+   "value": 1429605,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1968",
+   "value": 1393530,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1967",
+   "value": 1358435,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1966",
+   "value": 1324383,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1965",
+   "value": 1291156,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1964",
+   "value": 1258745,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1963",
+   "value": 1227414,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1962",
+   "value": 1197039,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1961",
+   "value": 1167717,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LR",
+    "value": "Liberia"
+   },
+   "countryiso3code": "LBR",
+   "date": "1960",
+   "value": 1139522,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2025",
+   "value": 7458555,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2024",
+   "value": 7381023,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2023",
+   "value": 7305659,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2022",
+   "value": 7223805,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2021",
+   "value": 7135175,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2020",
+   "value": 7045399,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2019",
+   "value": 6951033,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LY",
+    "value": "Libya"
+   },
+   "countryiso3code": "LBY",
+   "date": "2018",
+   "value": 6849055,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

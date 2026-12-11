@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 42,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "2017",
+   "value": 390485,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "2016",
+   "value": 388055,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "2015",
+   "value": 385346,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "2014",
+   "value": 382298,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "2013",
+   "value": 378953,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "2012",
+   "value": 375469,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "2011",
+   "value": 371729,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "2010",
+   "value": 367478,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "2009",
+   "value": 362810,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "2008",
+   "value": 358120,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "2007",
+   "value": 353334,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "2006",
+   "value": 348375,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "2005",
+   "value": 343894,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "2004",
+   "value": 339782,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "2003",
+   "value": 335618,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "2002",
+   "value": 331614,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "2001",
+   "value": 327836,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "2000",
+   "value": 323835,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1999",
+   "value": 319614,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1998",
+   "value": 315368,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1997",
+   "value": 310904,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1996",
+   "value": 306268,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1995",
+   "value": 301461,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1994",
+   "value": 296509,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1993",
+   "value": 291339,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1992",
+   "value": 285927,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1991",
+   "value": 280731,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1990",
+   "value": 275945,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1989",
+   "value": 271178,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1988",
+   "value": 266448,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1987",
+   "value": 261935,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1986",
+   "value": 257536,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1985",
+   "value": 253154,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1984",
+   "value": 248863,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1983",
+   "value": 244698,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1982",
+   "value": 240614,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1981",
+   "value": 236614,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1980",
+   "value": 232526,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1979",
+   "value": 228230,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1978",
+   "value": 223761,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1977",
+   "value": 219157,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1976",
+   "value": 214501,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1975",
+   "value": 209886,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1974",
+   "value": 205342,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1973",
+   "value": 200791,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1972",
+   "value": 196055,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1971",
+   "value": 190857,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1970",
+   "value": 184982,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1969",
+   "value": 177981,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1968",
+   "value": 170089,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1967",
+   "value": 162267,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1966",
+   "value": 154874,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1965",
+   "value": 147952,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1964",
+   "value": 141528,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1963",
+   "value": 135087,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1962",
+   "value": 128493,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1961",
+   "value": 122197,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BS",
+    "value": "Bahamas, The"
+   },
+   "countryiso3code": "BHS",
+   "date": "1960",
+   "value": 116317,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2025",
+   "value": 1600366,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2024",
+   "value": 1588670,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2023",
+   "value": 1577059,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2022",
+   "value": 1524693,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2021",
+   "value": 1504365,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2020",
+   "value": 1472204,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2019",
+   "value": 1483756,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2018",
+   "value": 1503091,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2017",
+   "value": 1501116,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2016",
+   "value": 1423726,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2015",
+   "value": 1370322,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2014",
+   "value": 1314562,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2013",
+   "value": 1253191,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2012",
+   "value": 1208964,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2011",
+   "value": 1195020,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2010",
+   "value": 1228543,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2009",
+   "value": 1178415,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2008",
+   "value": 1103496,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2007",
+   "value": 1039295,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2006",
+   "value": 960424,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2005",
+   "value": 888822,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2004",
+   "value": 823741,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2003",
+   "value": 764517,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2002",
+   "value": 710553,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2001",
+   "value": 661316,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "2000",
+   "value": 637582,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "1999",
+   "value": 620989,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "1998",
+   "value": 604842,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "1997",
+   "value": 589115,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "1996",
+   "value": 573792,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "1995",
+   "value": 558879,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "1994",
+   "value": 544366,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "1993",
+   "value": 530225,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "1992",
+   "value": 516458,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "1991",
+   "value": 503052,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "1990",
+   "value": 514797,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "1989",
+   "value": 497327,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "1988",
+   "value": 479929,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "1987",
+   "value": 462854,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "1986",
+   "value": 446286,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "1985",
+   "value": 430358,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BH",
+    "value": "Bahrain"
+   },
+   "countryiso3code": "BHR",
+   "date": "1984",
+   "value": 415154,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

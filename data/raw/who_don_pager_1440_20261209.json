@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2011_03_15-en",
+   "PublicationDateAndTime": "2011-03-15T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 47"
+  },
+  {
+   "UrlName": "2011_03_14-en",
+   "PublicationDateAndTime": "2011-03-14T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia - update"
+  },
+  {
+   "UrlName": "2011_03_11-en",
+   "PublicationDateAndTime": "2011-03-11T00:00:00Z",
+   "Title": "Yellow fever in Sierra Leone"
+  },
+  {
+   "UrlName": "2011_03_10-en",
+   "PublicationDateAndTime": "2011-03-10T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 46"
+  },
+  {
+   "UrlName": "2011_03_08-en",
+   "PublicationDateAndTime": "2011-03-08T00:00:00Z",
+   "Title": "Meningococcal disease in Chad"
+  },
+  {
+   "UrlName": "2011_03_07-en",
+   "PublicationDateAndTime": "2011-03-07T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 45"
+  },
+  {
+   "UrlName": "2011_03_02-en",
+   "PublicationDateAndTime": "2011-03-02T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia"
+  },
+  {
+   "UrlName": "2011_02_28-en",
+   "PublicationDateAndTime": "2011-02-28T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 44"
+  },
+  {
+   "UrlName": "2011_02_25-en",
+   "PublicationDateAndTime": "2011-02-25T00:00:00Z",
+   "Title": "Avian influenza – situation in Cambodia - update"
+  },
+  {
+   "UrlName": "2011_02_09-en",
+   "PublicationDateAndTime": "2011-02-09T00:00:00Z",
+   "Title": "Avian influenza – situation in Cambodia"
+  },
+  {
+   "UrlName": "2011_02_02-en",
+   "PublicationDateAndTime": "2011-02-02T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 43"
+  },
+  {
+   "UrlName": "2011_02_01-en",
+   "PublicationDateAndTime": "2011-02-01T00:00:00Z",
+   "Title": "Yellow fever in Côte d'Ivoire - update"
+  },
+  {
+   "UrlName": "2011_01_25-en",
+   "PublicationDateAndTime": "2011-01-25T00:00:00Z",
+   "Title": "Yellow fever in Côte d'Ivoire"
+  },
+  {
+   "UrlName": "2011_01_20-en",
+   "PublicationDateAndTime": "2011-01-20T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 42"
+  },
+  {
+   "UrlName": "2011_01_19-en",
+   "PublicationDateAndTime": "2011-01-19T00:00:00Z",
+   "Title": "Yellow fever in Uganda"
+  },
+  {
+   "UrlName": "2011_01_12-en",
+   "PublicationDateAndTime": "2011-01-13T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 41"
+  },
+  {
+   "UrlName": "2011_01_05-en",
+   "PublicationDateAndTime": "2011-01-05T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 40"
+  },
+  {
+   "UrlName": "2010_12_29-en",
+   "PublicationDateAndTime": "2010-12-29T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 39"
+  },
+  {
+   "UrlName": "2010_12_09-en",
+   "PublicationDateAndTime": "2010-12-09T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia - update 5"
+  },
+  {
+   "UrlName": "2010_12_08-en",
+   "PublicationDateAndTime": "2010-12-08T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 38"
+  },
+  {
+   "UrlName": "2010_11_24-en",
+   "PublicationDateAndTime": "2010-11-24T00:00:00Z",
+   "Title": "Cholera in Haiti - update 4"
+  },
+  {
+   "UrlName": "2010_11_19-en",
+   "PublicationDateAndTime": "2010-11-19T00:00:00Z",
+   "Title": "Avian influenza – situation in China, Hong Kong Special Administrative Region (Hong Kong, SAR)"
+  },
+  {
+   "UrlName": "2010_11_17-en",
+   "PublicationDateAndTime": "2010-11-17T00:00:00Z",
+   "Title": "Cholera in Haiti - update 3"
+  },
+  {
+   "UrlName": "2010_11_13-en",
+   "PublicationDateAndTime": "2010-11-13T00:00:00Z",
+   "Title": "Polio in Central Asia and the North Caucasus Federal Region of the Russian Federation"
+  },
+  {
+   "UrlName": "2010_11_09-en",
+   "PublicationDateAndTime": "2010-11-09T00:00:00Z",
+   "Title": "Polio in Congo - update"
+  },
+  {
+   "UrlName": "2010DON044",
+   "PublicationDateAndTime": "2010-11-04T11:00:00Z",
+   "Title": "Cholera - Haiti"
+  },
+  {
+   "UrlName": "2010_11_04a-en",
+   "PublicationDateAndTime": "2010-11-04T00:00:00Z",
+   "Title": "Polio in Congo"
+  },
+  {
+   "UrlName": "2010_10_28-en",
+   "PublicationDateAndTime": "2010-10-28T00:00:00Z",
+   "Title": "Cholera in Haiti - update"
+  },
+  {
+   "UrlName": "2010_10_26-en",
+   "PublicationDateAndTime": "2010-10-26T00:00:00Z",
+   "Title": "Cholera in Haiti"
+  },
+  {
+   "UrlName": "2010_10_25a-en",
+   "PublicationDateAndTime": "2010-10-25T00:00:00Z",
+   "Title": "Crimean-Congo haemorrhagic fever (CCHF) and Dengue in Pakistan"
+  },
+  {
+   "UrlName": "2010_10_25-en",
+   "PublicationDateAndTime": "2010-10-25T00:00:00Z",
+   "Title": "Cholera in Pakistan"
+  },
+  {
+   "UrlName": "2010_10_18-en",
+   "PublicationDateAndTime": "2010-10-18T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia - update 4"
+  },
+  {
+   "UrlName": "2010_10_08-en",
+   "PublicationDateAndTime": "2010-10-08T00:00:00Z",
+   "Title": "Cholera in Central Africa"
+  },
+  {
+   "UrlName": "2010_10_05-en",
+   "PublicationDateAndTime": "2010-10-05T00:00:00Z",
+   "Title": "Yellow fever in Senegal"
+  },
+  {
+   "UrlName": "2010_09_10-en",
+   "PublicationDateAndTime": "2010-09-10T00:00:00Z",
+   "Title": "Influenza updates"
+  },
+  {
+   "UrlName": "2010_09_08-en",
+   "PublicationDateAndTime": "2010-09-08T00:00:00Z",
+   "Title": "Polio in Angola  and the Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2010_08_31-en",
+   "PublicationDateAndTime": "2010-08-31T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 37"
+  },
+  {
+   "UrlName": "2010_08_27-en",
+   "PublicationDateAndTime": "2010-08-27T00:00:00Z",
+   "Title": "Influenza - update 115"
+  },
+  {
+   "UrlName": "2010_08_20-en",
+   "PublicationDateAndTime": "2010-08-20T00:00:00Z",
+   "Title": "Influenza - update 114"
+  },
+  {
+   "UrlName": "2010_08_13-en",
+   "PublicationDateAndTime": "2010-08-13T00:00:00Z",
+   "Title": "Influenza - update 113"
+  }
+ ]
+}

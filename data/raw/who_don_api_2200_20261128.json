@@ -1,0 +1,505 @@
+{
+ "@odata.context": "http://www.who.int/api/news/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "value": [
+  {
+   "UrlName": "2004_09_15-en",
+   "PublicationDateAndTime": "2004-09-15T00:00:00Z",
+   "Title": "Hepatitis E in Chad - update 3"
+  },
+  {
+   "UrlName": "2004_09_14-en",
+   "PublicationDateAndTime": "2004-09-14T00:00:00Z",
+   "Title": "Yellow fever in Venezuela"
+  },
+  {
+   "UrlName": "2004_09_09-en",
+   "PublicationDateAndTime": "2004-09-09T00:00:00Z",
+   "Title": "Avian influenza – situation in Thailand"
+  },
+  {
+   "UrlName": "2004_09_08-en",
+   "PublicationDateAndTime": "2004-09-08T00:00:00Z",
+   "Title": "Hepatitis E in Sudan - update 2"
+  },
+  {
+   "UrlName": "2004_09_07-en",
+   "PublicationDateAndTime": "2004-09-07T00:00:00Z",
+   "Title": "Avian influenza – update: situation in Viet Nam"
+  },
+  {
+   "UrlName": "2004_09_06-en",
+   "PublicationDateAndTime": "2004-09-06T00:00:00Z",
+   "Title": "Hepatitis E in Chad - update 2"
+  },
+  {
+   "UrlName": "2004DON144",
+   "PublicationDateAndTime": "2004-09-01T10:00:00Z",
+   "Title": "Cholera - Chad"
+  },
+  {
+   "UrlName": "2004_09_01a-en",
+   "PublicationDateAndTime": "2004-09-01T00:00:00Z",
+   "Title": "Rabies in France"
+  },
+  {
+   "UrlName": "2004_08_31-en",
+   "PublicationDateAndTime": "2004-08-31T00:00:00Z",
+   "Title": "Hepatitis E in Chad - update"
+  },
+  {
+   "UrlName": "2004_08_30-en",
+   "PublicationDateAndTime": "2004-08-30T00:00:00Z",
+   "Title": "Hepatitis E in Sudan - update"
+  },
+  {
+   "UrlName": "2004_08_25-en",
+   "PublicationDateAndTime": "2004-08-25T00:00:00Z",
+   "Title": "Avian influenza - update: Implications of H5N1 infections in pigs in China"
+  },
+  {
+   "UrlName": "2004_08_20-en",
+   "PublicationDateAndTime": "2004-08-20T00:00:00Z",
+   "Title": "Avian influenza: H5N1 detected in pigs in China"
+  },
+  {
+   "UrlName": "2004_08_19-en",
+   "PublicationDateAndTime": "2004-08-19T00:00:00Z",
+   "Title": "Hepatitis E in Chad"
+  },
+  {
+   "UrlName": "2004_08_18-en",
+   "PublicationDateAndTime": "2004-08-18T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam"
+  },
+  {
+   "UrlName": "2004_08_13-en",
+   "PublicationDateAndTime": "2004-08-13T00:00:00Z",
+   "Title": "Human cases of avian influenza: situation in Viet Nam"
+  },
+  {
+   "UrlName": "2004_08_12-en",
+   "PublicationDateAndTime": "2004-08-12T00:00:00Z",
+   "Title": "Three fatal human cases of avian influenza confirmed in Viet Nam"
+  },
+  {
+   "UrlName": "2004_08_10-en",
+   "PublicationDateAndTime": "2004-08-10T00:00:00Z",
+   "Title": "Hepatitis E in Sudan"
+  },
+  {
+   "UrlName": "2004_08_07-en",
+   "PublicationDateAndTime": "2004-08-07T00:00:00Z",
+   "Title": "WHO announces end of Ebola outbreak in southern Sudan"
+  },
+  {
+   "UrlName": "2004_07_30-en",
+   "PublicationDateAndTime": "2004-07-30T00:00:00Z",
+   "Title": "Avian Influenza - Assessment of the current situation"
+  },
+  {
+   "UrlName": "2004_07_16-en",
+   "PublicationDateAndTime": "2004-07-16T00:00:00Z",
+   "Title": "Avian Influenza - Necessary precautions to prevent human infection of H5N1, need for virus sharing"
+  },
+  {
+   "UrlName": "2004_07_14-en",
+   "PublicationDateAndTime": "2004-07-14T00:00:00Z",
+   "Title": "Shigellosis in Sudan"
+  },
+  {
+   "UrlName": "2004_07_08-en",
+   "PublicationDateAndTime": "2004-07-08T00:00:00Z",
+   "Title": "Avian influenza - Current evaluation of risks to humans from H5N1 following recent reports"
+  },
+  {
+   "UrlName": "2004_07_06-en",
+   "PublicationDateAndTime": "2004-07-06T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in south Sudan - update 8"
+  },
+  {
+   "UrlName": "2004_06_22-en",
+   "PublicationDateAndTime": "2004-06-22T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in south Sudan - update 7"
+  },
+  {
+   "UrlName": "2004DON143",
+   "PublicationDateAndTime": "2004-06-17T10:00:00Z",
+   "Title": "Ebola virus disease - South Sudan"
+  },
+  {
+   "UrlName": "2004_06_17a-en",
+   "PublicationDateAndTime": "2004-06-17T00:00:00Z",
+   "Title": "Leptospirosis in Kenya"
+  },
+  {
+   "UrlName": "2004_06_15-en",
+   "PublicationDateAndTime": "2004-06-15T00:00:00Z",
+   "Title": "Cholera in Cameroon"
+  },
+  {
+   "UrlName": "2004_06_11-en",
+   "PublicationDateAndTime": "2004-06-11T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in south Sudan - update 5"
+  },
+  {
+   "UrlName": "2004_06_07-en",
+   "PublicationDateAndTime": "2004-06-07T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in south Sudan - update 4"
+  },
+  {
+   "UrlName": "2004DON142",
+   "PublicationDateAndTime": "2004-06-02T10:00:00Z",
+   "Title": "Cholera - Niger"
+  },
+  {
+   "UrlName": "2004_06_02a-en",
+   "PublicationDateAndTime": "2004-06-02T00:00:00Z",
+   "Title": "Salmonella Enteritidis in the United States of America"
+  },
+  {
+   "UrlName": "2004DON141",
+   "PublicationDateAndTime": "2004-06-01T10:00:00Z",
+   "Title": "Yellow fever - Burkina Faso"
+  },
+  {
+   "UrlName": "2004_06_01a-en",
+   "PublicationDateAndTime": "2004-06-01T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in south Sudan - update 3"
+  },
+  {
+   "UrlName": "2004_05_26-en",
+   "PublicationDateAndTime": "2004-05-26T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in south Sudan - update 2"
+  },
+  {
+   "UrlName": "2004_05_24-en",
+   "PublicationDateAndTime": "2004-05-24T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in south Sudan - update"
+  },
+  {
+   "UrlName": "2004DON140",
+   "PublicationDateAndTime": "2004-05-18T10:00:00Z",
+   "Title": "Suspected acute haemorrhagic fever syndrome - South Sudan"
+  },
+  {
+   "UrlName": "2004_05_18a-en",
+   "PublicationDateAndTime": "2004-05-18T00:00:00Z",
+   "Title": "China’s latest SARS outbreak has been contained, but biosafety concerns remain – Update 7"
+  },
+  {
+   "UrlName": "2004DON139",
+   "PublicationDateAndTime": "2004-05-11T10:00:00Z",
+   "Title": "Yellow fever - Burkina Faso"
+  },
+  {
+   "UrlName": "2004_05_11a-en",
+   "PublicationDateAndTime": "2004-05-11T00:00:00Z",
+   "Title": "Dengue fever in Indonesia - update 4"
+  },
+  {
+   "UrlName": "2004_05_05-en",
+   "PublicationDateAndTime": "2004-05-05T00:00:00Z",
+   "Title": "SARS in China: investigation continues – Update 6"
+  },
+  {
+   "UrlName": "2004_04_30-en",
+   "PublicationDateAndTime": "2004-04-30T00:00:00Z",
+   "Title": "China confirms SARS infection in another previously reported case; summary of cases to date – Update 5"
+  },
+  {
+   "UrlName": "2004_04_29-en",
+   "PublicationDateAndTime": "2004-04-29T00:00:00Z",
+   "Title": "China confirms SARS infection in two previously reported cases – update 4"
+  },
+  {
+   "UrlName": "2004_04_28-en",
+   "PublicationDateAndTime": "2004-04-28T00:00:00Z",
+   "Title": "China reports additional SARS case - update 3"
+  },
+  {
+   "UrlName": "2004_04_26-en",
+   "PublicationDateAndTime": "2004-04-26T00:00:00Z",
+   "Title": "Additional patients in China under investigation for SARS; WHO team travels to Beijing - update 2"
+  },
+  {
+   "UrlName": "2004_04_23-en",
+   "PublicationDateAndTime": "2004-04-23T00:00:00Z",
+   "Title": "China reports additional SARS cases - update"
+  },
+  {
+   "UrlName": "2004_04_22-en",
+   "PublicationDateAndTime": "2004-04-22T00:00:00Z",
+   "Title": "SARS: one suspected case reported in China"
+  },
+  {
+   "UrlName": "2004DON138",
+   "PublicationDateAndTime": "2004-04-20T10:00:00Z",
+   "Title": "Nipah virus - Bangladesh"
+  },
+  {
+   "UrlName": "2004_04_20a-en",
+   "PublicationDateAndTime": "2004-04-20T00:00:00Z",
+   "Title": "Lassa fever in Sierra Leone"
+  },
+  {
+   "UrlName": "2004DON137",
+   "PublicationDateAndTime": "2004-04-08T10:00:00Z",
+   "Title": "Dengue - Indonesia"
+  },
+  {
+   "UrlName": "2004_04_08a-en",
+   "PublicationDateAndTime": "2004-04-08T00:00:00Z",
+   "Title": "Meningococcal disease in Central African Republic"
+  },
+  {
+   "UrlName": "2004_04_08b-en",
+   "PublicationDateAndTime": "2004-04-08T00:00:00Z",
+   "Title": "Meningococcal disease in Chad"
+  },
+  {
+   "UrlName": "2004_04_05-en",
+   "PublicationDateAndTime": "2004-04-05T00:00:00Z",
+   "Title": "Avian influenza A(H7) human infections in Canada"
+  },
+  {
+   "UrlName": "2004_03_29-en",
+   "PublicationDateAndTime": "2004-03-29T00:00:00Z",
+   "Title": "Dengue fever in Indonesia - update 2"
+  },
+  {
+   "UrlName": "2004_03_26a-en",
+   "PublicationDateAndTime": "2004-03-26T00:00:00Z",
+   "Title": "Meningococcal disease in Nigeria"
+  },
+  {
+   "UrlName": "2004_03_26-en",
+   "PublicationDateAndTime": "2004-03-26T00:00:00Z",
+   "Title": "Meningococcal disease in Burkina Faso"
+  },
+  {
+   "UrlName": "2004_03_23-en",
+   "PublicationDateAndTime": "2004-03-23T00:00:00Z",
+   "Title": "Cholera in Mozambique"
+  },
+  {
+   "UrlName": "2004DON136",
+   "PublicationDateAndTime": "2004-03-22T11:00:00Z",
+   "Title": "Influenza - Global"
+  },
+  {
+   "UrlName": "2004_03_22a-en",
+   "PublicationDateAndTime": "2004-03-22T00:00:00Z",
+   "Title": "Avian influenza A(H5N1)- update 34: Situation (human) in Viet Nam"
+  },
+  {
+   "UrlName": "2004_03_17-en",
+   "PublicationDateAndTime": "2004-03-17T00:00:00Z",
+   "Title": "Avian influenza A(H5N1)- update 33: Situation (human) in Thailand"
+  },
+  {
+   "UrlName": "2004_03_11-en",
+   "PublicationDateAndTime": "2004-03-11T00:00:00Z",
+   "Title": "Yellow fever in Liberia - update 2"
+  },
+  {
+   "UrlName": "2004_03_09-en",
+   "PublicationDateAndTime": "2004-03-09T00:00:00Z",
+   "Title": "Avian influenza A(H5N1)- update 32: Situation (human) in Thailand"
+  },
+  {
+   "UrlName": "2004_03_05-en",
+   "PublicationDateAndTime": "2004-03-05T00:00:00Z",
+   "Title": "Dengue fever in Indonesia - update"
+  },
+  {
+   "UrlName": "2004_03_04-en",
+   "PublicationDateAndTime": "2004-03-04T00:00:00Z",
+   "Title": "Yellow fever in Liberia - update"
+  },
+  {
+   "UrlName": "2004_03_02-en",
+   "PublicationDateAndTime": "2004-03-02T00:00:00Z",
+   "Title": "Avian influenza A(H5N1)- update 31: Situation (poultry) in Asia: need for a long-term response, comparison with previous outbreaks"
+  },
+  {
+   "UrlName": "2004_02_27-en",
+   "PublicationDateAndTime": "2004-02-27T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 30: Situation (human) in Thailand"
+  },
+  {
+   "UrlName": "2004DON135",
+   "PublicationDateAndTime": "2004-02-26T11:00:00Z",
+   "Title": "Nipah-like virus - Bangladesh"
+  },
+  {
+   "UrlName": "2004_02_26a-en",
+   "PublicationDateAndTime": "2004-02-26T00:00:00Z",
+   "Title": "Dengue fever in Indonesia"
+  },
+  {
+   "UrlName": "2004_02_25a-en",
+   "PublicationDateAndTime": "2004-02-25T00:00:00Z",
+   "Title": "Yellow fever in Liberia"
+  },
+  {
+   "UrlName": "2004_02_23-en",
+   "PublicationDateAndTime": "2004-02-23T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 29: Situation (human) in Viet Nam"
+  },
+  {
+   "UrlName": "2004_02_20-en",
+   "PublicationDateAndTime": "2004-02-20T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 28: Reports of infection in domestic cats (Thailand), Situation (human) in Thailand, Situation (poultry) in Japan and China"
+  },
+  {
+   "UrlName": "2004_02_19-en",
+   "PublicationDateAndTime": "2004-02-19T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 27: Situation (human) in Viet Nam"
+  },
+  {
+   "UrlName": "2004DON133",
+   "PublicationDateAndTime": "2004-02-18T11:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Thailand, Viet Nam and Asian regions"
+  },
+  {
+   "UrlName": "2004_02_18a-en",
+   "PublicationDateAndTime": "2004-02-18T00:00:00Z",
+   "Title": "Recent outbreaks of cholera in Africa"
+  },
+  {
+   "UrlName": "2004_02_17-en",
+   "PublicationDateAndTime": "2004-02-17T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 25: Situation (human) in Viet Nam"
+  },
+  {
+   "UrlName": "2004_02_16-en",
+   "PublicationDateAndTime": "2004-02-16T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 24: Situation (human) in Viet Nam"
+  },
+  {
+   "UrlName": "2004_02_13-en",
+   "PublicationDateAndTime": "2004-02-13T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 23: Situation (human) in Thailand"
+  },
+  {
+   "UrlName": "2004_02_12a-en",
+   "PublicationDateAndTime": "2004-02-12T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 22: First data on patients from Viet Nam, Clinical data from Hong Kong 1997, Susceptibility of H5N1 viruses to antiviral drugs"
+  },
+  {
+   "UrlName": "2004_02_12-en",
+   "PublicationDateAndTime": "2004-02-12T00:00:00Z",
+   "Title": "Nipah-like virus in Bangladesh"
+  },
+  {
+   "UrlName": "2004_02_11-en",
+   "PublicationDateAndTime": "2004-02-11T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 21:Global surveillance guidelines, Investigation of possible human-to-human transmission: data on second sister in family cluster in Viet Nam"
+  },
+  {
+   "UrlName": "2004_02_09-en",
+   "PublicationDateAndTime": "2004-02-09T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 20: Overview of the global situation: public health concerns, Situation (human) in Viet Nam"
+  },
+  {
+   "UrlName": "2004_02_06-en",
+   "PublicationDateAndTime": "2004-02-06T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 19: Investigation of possible human-to-human transmission in Viet Nam: new data are reassuring"
+  },
+  {
+   "UrlName": "2004_02_05-en",
+   "PublicationDateAndTime": "2004-02-05T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 18: FAO/OIE/WHO Technical Consultation on the Control of Avian Influenza,  Situation (human) in Thailand and Viet Nam"
+  },
+  {
+   "UrlName": "2004_02_04-en",
+   "PublicationDateAndTime": "2004-02-04T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 17: Situation (human) in Thailand and (poultry) in China, Indonesia and Worldwide"
+  },
+  {
+   "UrlName": "2004_02_03-en",
+   "PublicationDateAndTime": "2004-02-03T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 16: Situation in Viet Nam"
+  },
+  {
+   "UrlName": "2004_02_02-en",
+   "PublicationDateAndTime": "2004-02-02T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 15: Additional confirmed human case in Thailand; China announces suspected spread of infection in poultry; investigation of possible human-to-human transmission"
+  },
+  {
+   "UrlName": "2004_02_01-en",
+   "PublicationDateAndTime": "2004-02-01T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 14: Two additional human cases of H5N1 infection laboratory confirmed in Viet Nam,Investigation of a family cluster"
+  },
+  {
+   "UrlName": "2004_01_31-en",
+   "PublicationDateAndTime": "2004-01-31T00:00:00Z",
+   "Title": "New case of laboratory-confirmed SARS in Guangdong, China - update 5"
+  },
+  {
+   "UrlName": "2004_01_30-en",
+   "PublicationDateAndTime": "2004-01-30T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 13: China confirms spread of infection in poultry, Development of an H5N1 vaccine for humans: need for samples and viruses, Protection of workers involved in culling operations"
+  },
+  {
+   "UrlName": "2004_01_29-en",
+   "PublicationDateAndTime": "2004-01-29T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) in humans  - update 12: Prevention of further cases of H5N1 disease in humans,Investigation of the origins of the current outbreaks in poultry"
+  },
+  {
+   "UrlName": "2004_01_28-en",
+   "PublicationDateAndTime": "2004-01-28T00:00:00Z",
+   "Title": "Cholera in Chad, Mozambique and Zambia"
+  },
+  {
+   "UrlName": "2004_01_28a-en",
+   "PublicationDateAndTime": "2004-01-28T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) in humans  - update 11: Note to national authorities, Situation in Viet Nam, Rapid - and safe - culling of infected poultry: the first line of defence for protecting international public health"
+  },
+  {
+   "UrlName": "severe-acute-respiratory-syndrome-coronavirus---china",
+   "PublicationDateAndTime": "2004-01-27T11:00:00Z",
+   "Title": "Severe acute respiratory syndrome coronavirus - China"
+  },
+  {
+   "UrlName": "2004_01_27b-en",
+   "PublicationDateAndTime": "2004-01-27T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) in China - update 10"
+  },
+  {
+   "UrlName": "2004_01_27a-en",
+   "PublicationDateAndTime": "2004-01-27T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) in humans - update 9: Situation in Thailand, Overview of the current situation"
+  },
+  {
+   "UrlName": "2004_01_26-en",
+   "PublicationDateAndTime": "2004-01-26T00:00:00Z",
+   "Title": "Avian influenza A(H5N1)- update 8: Situation in Thailand, Advice to international travellers"
+  },
+  {
+   "UrlName": "2004_01_24-en",
+   "PublicationDateAndTime": "2004-01-24T00:00:00Z",
+   "Title": "Avian influenza A(H5N1)- update 7: Two further cases confirmed in Viet Nam, Overview of the current situation, Implications for food safety"
+  },
+  {
+   "UrlName": "2004_01_23-en",
+   "PublicationDateAndTime": "2004-01-23T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) in humans in Thailand - update 6"
+  },
+  {
+   "UrlName": "2004_01_22-en",
+   "PublicationDateAndTime": "2004-01-22T00:00:00Z",
+   "Title": "Avian influenza H5N1 infection in humans: urgent need to eliminate the animal reservoir - update 5"
+  },
+  {
+   "UrlName": "2004_01_21-en",
+   "PublicationDateAndTime": "2004-01-21T00:00:00Z",
+   "Title": "Human influenza A/H3N2 activity increases in many countries in central and eastern Europe - update 8"
+  },
+  {
+   "UrlName": "2004_01_20-en",
+   "PublicationDateAndTime": "2004-01-20T00:00:00Z",
+   "Title": "Development of a vaccine effective against avian influenza H5N1 infection in humans - update 4"
+  }
+ ]
+}

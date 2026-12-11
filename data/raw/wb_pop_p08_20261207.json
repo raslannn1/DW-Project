@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 8,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1985",
+   "value": 819874111,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1984",
+   "value": 814856984,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1983",
+   "value": 809947364,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1982",
+   "value": 805247476,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1981",
+   "value": 800542417,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1980",
+   "value": 795362835,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1979",
+   "value": 789862141,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1978",
+   "value": 784556247,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1977",
+   "value": 779117798,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1976",
+   "value": 773619713,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1975",
+   "value": 768080678,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1974",
+   "value": 762546552,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1973",
+   "value": 756775460,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1972",
+   "value": 750728655,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1971",
+   "value": 744432963,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1970",
+   "value": 738724073,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1969",
+   "value": 733044421,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1968",
+   "value": 726634174,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1967",
+   "value": 720146318,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1966",
+   "value": 713443573,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1965",
+   "value": 706683416,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1964",
+   "value": 699058435,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1963",
+   "value": 691189404,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1962",
+   "value": 683341199,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1961",
+   "value": 675548634,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z7",
+    "value": "Europe & Central Asia"
+   },
+   "countryiso3code": "ECS",
+   "date": "1960",
+   "value": 667887356,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2025",
+   "value": 253280471,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2024",
+   "value": 250394482,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2023",
+   "value": 248718948,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2022",
+   "value": 250514347,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2021",
+   "value": 251867727,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2020",
+   "value": 250351240,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2019",
+   "value": 248576676,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2018",
+   "value": 246400484,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2017",
+   "value": 244308649,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2016",
+   "value": 242224182,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2015",
+   "value": 240083379,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2014",
+   "value": 237999321,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2013",
+   "value": 235905150,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2012",
+   "value": 233875199,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2011",
+   "value": 231988438,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2010",
+   "value": 230106440,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2009",
+   "value": 228250911,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2008",
+   "value": 226524480,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2007",
+   "value": 225016072,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2006",
+   "value": 224417513,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2005",
+   "value": 223360135,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2004",
+   "value": 222413290,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2003",
+   "value": 221399692,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2002",
+   "value": 220400259,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2001",
+   "value": 219435056,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "2000",
+   "value": 218486598,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1999",
+   "value": 217579952,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1998",
+   "value": 217104725,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1997",
+   "value": 216672059,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1996",
+   "value": 216002100,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1995",
+   "value": 215114964,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1994",
+   "value": 214329901,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1993",
+   "value": 213395945,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1992",
+   "value": 212032319,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1991",
+   "value": 210169114,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1990",
+   "value": 208212866,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1989",
+   "value": 205733205,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1988",
+   "value": 202990335,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1987",
+   "value": 200194022,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1986",
+   "value": 197344981,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1985",
+   "value": 194525195,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1984",
+   "value": 191755370,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1983",
+   "value": 188979984,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1982",
+   "value": 186272610,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1981",
+   "value": 183746315,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1980",
+   "value": 181309432,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1979",
+   "value": 178774505,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1978",
+   "value": 176315643,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1977",
+   "value": 173726978,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1976",
+   "value": 171119860,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1975",
+   "value": 168594458,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1974",
+   "value": 166121814,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1973",
+   "value": 163601189,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1972",
+   "value": 161049046,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1971",
+   "value": 158428591,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1970",
+   "value": 155918823,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1969",
+   "value": 153462746,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1968",
+   "value": 150777578,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1967",
+   "value": 148087983,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1966",
+   "value": 145371529,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1965",
+   "value": 142668572,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1964",
+   "value": 139973968,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1963",
+   "value": 137187829,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1962",
+   "value": 134400419,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1961",
+   "value": 131617926,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "7E",
+    "value": "Europe & Central Asia (excluding high income)"
+   },
+   "countryiso3code": "ECA",
+   "date": "1960",
+   "value": 128810451,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T7",
+    "value": "Europe & Central Asia (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TEC",
+   "date": "2025",
+   "value": 462559433,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T7",
+    "value": "Europe & Central Asia (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TEC",
+   "date": "2024",
+   "value": 459982788,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T7",
+    "value": "Europe & Central Asia (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TEC",
+   "date": "2023",
+   "value": 458599775,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T7",
+    "value": "Europe & Central Asia (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TEC",
+   "date": "2022",
+   "value": 460942269,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T7",
+    "value": "Europe & Central Asia (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TEC",
+   "date": "2021",
+   "value": 463104389,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T7",
+    "value": "Europe & Central Asia (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TEC",
+   "date": "2020",
+   "value": 462842288,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T7",
+    "value": "Europe & Central Asia (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TEC",
+   "date": "2019",
+   "value": 461933206,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T7",
+    "value": "Europe & Central Asia (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TEC",
+   "date": "2018",
+   "value": 459946883,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

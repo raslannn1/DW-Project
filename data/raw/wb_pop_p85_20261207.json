@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 85,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2007",
+   "value": 110522,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2006",
+   "value": 110135,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2005",
+   "value": 109734,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2004",
+   "value": 109323,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2003",
+   "value": 108884,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2002",
+   "value": 108404,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2001",
+   "value": 107987,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2000",
+   "value": 107451,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1999",
+   "value": 106727,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1998",
+   "value": 106009,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1997",
+   "value": 105293,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1996",
+   "value": 104584,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1995",
+   "value": 103869,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1994",
+   "value": 103138,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1993",
+   "value": 102382,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1992",
+   "value": 101602,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1991",
+   "value": 100793,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1990",
+   "value": 99957,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1989",
+   "value": 99121,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1988",
+   "value": 98308,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1987",
+   "value": 97526,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1986",
+   "value": 96790,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1985",
+   "value": 96111,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1984",
+   "value": 95498,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1983",
+   "value": 94948,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1982",
+   "value": 94383,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1981",
+   "value": 94052,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1980",
+   "value": 94538,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1979",
+   "value": 95490,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1978",
+   "value": 96305,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1977",
+   "value": 97017,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1976",
+   "value": 97632,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1975",
+   "value": 98126,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1974",
+   "value": 98486,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1973",
+   "value": 98709,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1972",
+   "value": 98777,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1971",
+   "value": 98648,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1970",
+   "value": 98414,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1969",
+   "value": 98204,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1968",
+   "value": 98078,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1967",
+   "value": 98066,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1966",
+   "value": 98121,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1965",
+   "value": 98067,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1964",
+   "value": 97760,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1963",
+   "value": 97195,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1962",
+   "value": 96375,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1961",
+   "value": 95335,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "1960",
+   "value": 94058,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2025",
+   "value": 168999,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2024",
+   "value": 167777,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2023",
+   "value": 166506,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2022",
+   "value": 165180,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2021",
+   "value": 163730,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2020",
+   "value": 162158,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2019",
+   "value": 161808,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2018",
+   "value": 162679,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2017",
+   "value": 163490,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2016",
+   "value": 164233,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2015",
+   "value": 164905,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2014",
+   "value": 165486,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2013",
+   "value": 165966,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2012",
+   "value": 166331,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2011",
+   "value": 166543,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2010",
+   "value": 166522,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2009",
+   "value": 166173,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2008",
+   "value": 165693,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2007",
+   "value": 165267,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2006",
+   "value": 164839,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2005",
+   "value": 164365,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2004",
+   "value": 163810,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2003",
+   "value": 163137,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2002",
+   "value": 162315,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2001",
+   "value": 161329,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "2000",
+   "value": 160065,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1999",
+   "value": 158289,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1998",
+   "value": 156237,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1997",
+   "value": 154215,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1996",
+   "value": 152169,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1995",
+   "value": 150054,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1994",
+   "value": 147868,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1993",
+   "value": 145654,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1992",
+   "value": 143393,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1991",
+   "value": 141073,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1990",
+   "value": 138610,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1989",
+   "value": 135799,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1988",
+   "value": 132799,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1987",
+   "value": 129858,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1986",
+   "value": 126965,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1985",
+   "value": 124117,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1984",
+   "value": 121302,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1983",
+   "value": 118508,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1982",
+   "value": 115711,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1981",
+   "value": 112902,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1980",
+   "value": 110141,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1979",
+   "value": 107636,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1978",
+   "value": 105424,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1977",
+   "value": 103298,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1976",
+   "value": 101166,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1975",
+   "value": 99057,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1974",
+   "value": 96939,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

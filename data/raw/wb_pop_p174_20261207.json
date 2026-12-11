@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 174,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "2017",
+   "value": 4454805,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "2016",
+   "value": 4367088,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "2015",
+   "value": 4270092,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "2014",
+   "value": 4173398,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "2013",
+   "value": 4076708,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "2012",
+   "value": 3979998,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "2011",
+   "value": 3882986,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "2010",
+   "value": 3786161,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "2009",
+   "value": 3689099,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "2008",
+   "value": 3591977,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "2007",
+   "value": 3494496,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "2006",
+   "value": 3406334,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "2005",
+   "value": 3320396,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "2004",
+   "value": 3236626,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "2003",
+   "value": 3154969,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "2002",
+   "value": 3075373,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "2001",
+   "value": 2997784,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "2000",
+   "value": 2922153,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1999",
+   "value": 2848431,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1998",
+   "value": 2776568,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1997",
+   "value": 2706518,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1996",
+   "value": 2587997,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1995",
+   "value": 2474666,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1994",
+   "value": 2366298,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1993",
+   "value": 2262676,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1992",
+   "value": 2163591,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1991",
+   "value": 2068845,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1990",
+   "value": 1978248,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1989",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1988",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1987",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1986",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1985",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1984",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1983",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1982",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1981",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1980",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1979",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1978",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1977",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1976",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1975",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1974",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1973",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1972",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1971",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1970",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1969",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1968",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1967",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1966",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1965",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1964",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1963",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1962",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1961",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PS",
+    "value": "West Bank and Gaza"
+   },
+   "countryiso3code": "PSE",
+   "date": "1960",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2025",
+   "value": 41773878,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2024",
+   "value": 40583164,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2023",
+   "value": 39390799,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2022",
+   "value": 38222876,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2021",
+   "value": 37140230,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2020",
+   "value": 36134863,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2019",
+   "value": 35111408,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2018",
+   "value": 34085182,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2017",
+   "value": 33090921,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2016",
+   "value": 32109010,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2015",
+   "value": 31159379,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2014",
+   "value": 30226309,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2013",
+   "value": 29312952,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2012",
+   "value": 28433647,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2011",
+   "value": 27582897,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2010",
+   "value": 26754387,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2009",
+   "value": 25927724,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2008",
+   "value": 25111941,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2007",
+   "value": 24318082,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2006",
+   "value": 23543083,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2005",
+   "value": 22790085,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2004",
+   "value": 22095167,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2003",
+   "value": 21456379,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2002",
+   "value": 20835086,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2001",
+   "value": 20226147,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "2000",
+   "value": 19624141,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1999",
+   "value": 19029420,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1998",
+   "value": 18446013,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1997",
+   "value": 17873936,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1996",
+   "value": 17313177,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1995",
+   "value": 16740058,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1994",
+   "value": 16149147,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1993",
+   "value": 15563914,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1992",
+   "value": 14989494,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1991",
+   "value": 14430201,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1990",
+   "value": 13887862,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1989",
+   "value": 13364174,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1988",
+   "value": 12859708,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1987",
+   "value": 12369912,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1986",
+   "value": 11901040,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1985",
+   "value": 11453825,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "YE",
+    "value": "Yemen, Rep."
+   },
+   "countryiso3code": "YEM",
+   "date": "1984",
+   "value": 11025597,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

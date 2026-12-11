@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 84,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GR",
+    "value": "Greece"
+   },
+   "countryiso3code": "GRC",
+   "date": "1975",
+   "value": 9046541,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GR",
+    "value": "Greece"
+   },
+   "countryiso3code": "GRC",
+   "date": "1974",
+   "value": 8962022,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GR",
+    "value": "Greece"
+   },
+   "countryiso3code": "GRC",
+   "date": "1973",
+   "value": 8929086,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GR",
+    "value": "Greece"
+   },
+   "countryiso3code": "GRC",
+   "date": "1972",
+   "value": 8888628,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GR",
+    "value": "Greece"
+   },
+   "countryiso3code": "GRC",
+   "date": "1971",
+   "value": 8831036,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GR",
+    "value": "Greece"
+   },
+   "countryiso3code": "GRC",
+   "date": "1970",
+   "value": 8792806,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GR",
+    "value": "Greece"
+   },
+   "countryiso3code": "GRC",
+   "date": "1969",
+   "value": 8772764,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GR",
+    "value": "Greece"
+   },
+   "countryiso3code": "GRC",
+   "date": "1968",
+   "value": 8740765,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GR",
+    "value": "Greece"
+   },
+   "countryiso3code": "GRC",
+   "date": "1967",
+   "value": 8684088,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GR",
+    "value": "Greece"
+   },
+   "countryiso3code": "GRC",
+   "date": "1966",
+   "value": 8613651,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GR",
+    "value": "Greece"
+   },
+   "countryiso3code": "GRC",
+   "date": "1965",
+   "value": 8550333,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GR",
+    "value": "Greece"
+   },
+   "countryiso3code": "GRC",
+   "date": "1964",
+   "value": 8510429,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GR",
+    "value": "Greece"
+   },
+   "countryiso3code": "GRC",
+   "date": "1963",
+   "value": 8479625,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GR",
+    "value": "Greece"
+   },
+   "countryiso3code": "GRC",
+   "date": "1962",
+   "value": 8448233,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GR",
+    "value": "Greece"
+   },
+   "countryiso3code": "GRC",
+   "date": "1961",
+   "value": 8398050,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GR",
+    "value": "Greece"
+   },
+   "countryiso3code": "GRC",
+   "date": "1960",
+   "value": 8331725,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2025",
+   "value": 56831,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2024",
+   "value": 56836,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2023",
+   "value": 56865,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2022",
+   "value": 56661,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2021",
+   "value": 56653,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2020",
+   "value": 56367,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2019",
+   "value": 56225,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2018",
+   "value": 56023,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2017",
+   "value": 56172,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2016",
+   "value": 56186,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2015",
+   "value": 56114,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2014",
+   "value": 56295,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2013",
+   "value": 56483,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2012",
+   "value": 56810,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2011",
+   "value": 56890,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2010",
+   "value": 56534,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2009",
+   "value": 56323,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2008",
+   "value": 56328,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2007",
+   "value": 56555,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2006",
+   "value": 56775,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2005",
+   "value": 56935,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2004",
+   "value": 56898,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2003",
+   "value": 56751,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2002",
+   "value": 56595,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2001",
+   "value": 56379,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "2000",
+   "value": 56185,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1999",
+   "value": 56100,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1998",
+   "value": 56100,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1997",
+   "value": 56000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1996",
+   "value": 55900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1995",
+   "value": 55800,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1994",
+   "value": 55500,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1993",
+   "value": 55200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1992",
+   "value": 55300,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1991",
+   "value": 55500,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1990",
+   "value": 55600,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1989",
+   "value": 55300,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1988",
+   "value": 54800,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1987",
+   "value": 54100,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1986",
+   "value": 53500,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1985",
+   "value": 53200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1984",
+   "value": 52700,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1983",
+   "value": 52100,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1982",
+   "value": 51500,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1981",
+   "value": 51000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1980",
+   "value": 50200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1979",
+   "value": 49600,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1978",
+   "value": 49200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1977",
+   "value": 49400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1976",
+   "value": 49700,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1975",
+   "value": 49600,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1974",
+   "value": 49500,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1973",
+   "value": 49000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1972",
+   "value": 48300,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1971",
+   "value": 47200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1970",
+   "value": 46400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1969",
+   "value": 44900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1968",
+   "value": 43400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1967",
+   "value": 41900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1966",
+   "value": 40500,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1965",
+   "value": 39200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1964",
+   "value": 37600,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1963",
+   "value": 36400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1962",
+   "value": 35000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1961",
+   "value": 33700,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GL",
+    "value": "Greenland"
+   },
+   "countryiso3code": "GRL",
+   "date": "1960",
+   "value": 32500,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2025",
+   "value": 117303,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2024",
+   "value": 117207,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2023",
+   "value": 117081,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2022",
+   "value": 116913,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2021",
+   "value": 116688,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2020",
+   "value": 116341,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2019",
+   "value": 115981,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2018",
+   "value": 115691,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2017",
+   "value": 115438,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2016",
+   "value": 115130,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2015",
+   "value": 114676,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2014",
+   "value": 114132,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2013",
+   "value": 113487,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2012",
+   "value": 112775,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2011",
+   "value": 112079,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2010",
+   "value": 111586,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2009",
+   "value": 111254,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GD",
+    "value": "Grenada"
+   },
+   "countryiso3code": "GRD",
+   "date": "2008",
+   "value": 110896,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

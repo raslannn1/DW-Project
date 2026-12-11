@@ -1,0 +1,505 @@
+{
+ "@odata.context": "http://www.who.int/api/news/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "value": [
+  {
+   "UrlName": "28-december-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-12-28T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "27-december-2018-typhoid-pakistan-en",
+   "PublicationDateAndTime": "2018-12-27T00:00:00Z",
+   "Title": "Typhoid fever – Pakistan"
+  },
+  {
+   "UrlName": "20-december-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-12-20T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "18-December-2018-yellowfever-netherlands-en",
+   "PublicationDateAndTime": "2018-12-18T00:00:00Z",
+   "Title": "Yellow Fever – Netherlands"
+  },
+  {
+   "UrlName": "13-December-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-12-13T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "06-December-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-12-06T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "29-november-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-11-29T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "22-november-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-11-22T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "20-november-2018-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2018-11-20T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "15-november-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-11-15T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "08-november-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-11-08T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "01-november-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-11-01T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "01-november-2018-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2018-11-01T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "30-october-2018-polio-niger-en",
+   "PublicationDateAndTime": "2018-10-30T00:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 – Niger"
+  },
+  {
+   "UrlName": "25-october-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-10-25T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "18-october-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-10-18T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "15-october-2018-chikungunya-sudan-en",
+   "PublicationDateAndTime": "2018-10-15T00:00:00Z",
+   "Title": "Chikungunya – Sudan"
+  },
+  {
+   "UrlName": "11-october-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-10-11T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "05-october-2018-cholera-zimbabwe-en",
+   "PublicationDateAndTime": "2018-10-05T00:00:00Z",
+   "Title": "Cholera – Zimbabwe"
+  },
+  {
+   "UrlName": "05-october-2018-monkeypox-nigeria-en",
+   "PublicationDateAndTime": "2018-10-05T00:00:00Z",
+   "Title": "Monkeypox – Nigeria"
+  },
+  {
+   "UrlName": "05-october-2018-cholera-niger-en",
+   "PublicationDateAndTime": "2018-10-05T00:00:00Z",
+   "Title": "Cholera – Niger"
+  },
+  {
+   "UrlName": "04-october-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-10-04T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "03-october-2018-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2018-10-03T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "27-september-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-09-27T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "20-september-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-09-20T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "20-september-2018-cholera-zimbabwe-en",
+   "PublicationDateAndTime": "2018-09-20T00:00:00Z",
+   "Title": "Cholera – Zimbabwe"
+  },
+  {
+   "UrlName": "14-september-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-09-14T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "14-september-2018-cholera-algeria-en",
+   "PublicationDateAndTime": "2018-09-14T00:00:00Z",
+   "Title": "Cholera – Algeria"
+  },
+  {
+   "UrlName": "12-september-2018-mers-republic-of-korea-en",
+   "PublicationDateAndTime": "2018-09-12T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Republic of Korea"
+  },
+  {
+   "UrlName": "7-september-2018-yellow-fever-congo-en",
+   "PublicationDateAndTime": "2018-09-07T00:00:00Z",
+   "Title": "Yellow fever – Republic of the Congo"
+  },
+  {
+   "UrlName": "7-september-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-09-07T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "05-september-2018-ah7n9-china-en",
+   "PublicationDateAndTime": "2018-09-05T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China: Update"
+  },
+  {
+   "UrlName": "31-august-2018-mers-united-kingdom-en",
+   "PublicationDateAndTime": "2018-08-31T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – United Kingdom of Great Britain and Northern Ireland"
+  },
+  {
+   "UrlName": "31-august-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-08-31T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "24-august-2018-yellow-fever-french-guiana-en",
+   "PublicationDateAndTime": "2018-08-24T00:00:00Z",
+   "Title": "Yellow fever – France (French Guiana)"
+  },
+  {
+   "UrlName": "24-august-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-08-24T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "17-august-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-08-17T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "14-august-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-08-14T00:00:00Z",
+   "Title": "Ebola virus disease in the Democratic Republic of the Congo – Operational readiness and preparedness in neighbouring countries"
+  },
+  {
+   "UrlName": "9-august-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-08-09T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "08-august-2018-polio-nigeria-en",
+   "PublicationDateAndTime": "2018-08-08T00:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 – Nigeria"
+  },
+  {
+   "UrlName": "07-august-2018-nipah-virus-india-en",
+   "PublicationDateAndTime": "2018-08-07T00:00:00Z",
+   "Title": "Nipah virus – India"
+  },
+  {
+   "UrlName": "4-august-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-08-04T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "25-july-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-07-25T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "10-july-2018-polio-drc-en",
+   "PublicationDateAndTime": "2018-07-10T00:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "06-july-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-07-06T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "02-July-2018-polio-png-en",
+   "PublicationDateAndTime": "2018-07-02T00:00:00Z",
+   "Title": "Circulating vaccine derived poliovirus – Papua New Guinea"
+  },
+  {
+   "UrlName": "20-june-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-06-20T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "20-june-2018-measles-japan-en",
+   "PublicationDateAndTime": "2018-06-20T00:00:00Z",
+   "Title": "Measles – Japan"
+  },
+  {
+   "UrlName": "18-june-2018-rift-valley-fever-kenya-en",
+   "PublicationDateAndTime": "2018-06-18T00:00:00Z",
+   "Title": "Rift Valley fever – Kenya"
+  },
+  {
+   "UrlName": "18-june-2018-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2018-06-18T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "14-june-2018-cholera-cameroon-en",
+   "PublicationDateAndTime": "2018-06-14T00:00:00Z",
+   "Title": "Cholera – Cameroon"
+  },
+  {
+   "UrlName": "13-june-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-06-13T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "11-june-2018-ebola-en",
+   "PublicationDateAndTime": "2018-06-11T00:00:00Z",
+   "Title": "Ebola virus disease – Operational readiness and preparedness in nine countries neighbouring the Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "11-june-2018-measles-brazil-en",
+   "PublicationDateAndTime": "2018-06-11T00:00:00Z",
+   "Title": "Measles – Brazil"
+  },
+  {
+   "UrlName": "06-june-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-06-06T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "05-june-2018-monkeypox-cameroon-en",
+   "PublicationDateAndTime": "2018-06-05T00:00:00Z",
+   "Title": "Monkeypox – Cameroon"
+  },
+  {
+   "UrlName": "05-june-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-06-05T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo: Points of Entry"
+  },
+  {
+   "UrlName": "31-may-2018-nipah-virus-india-en",
+   "PublicationDateAndTime": "2018-05-31T00:00:00Z",
+   "Title": "Nipah virus - India"
+  },
+  {
+   "UrlName": "30-may-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-05-30T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "28-may-2018-mers-uae-en",
+   "PublicationDateAndTime": "2018-05-28T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – United Arab Emirates"
+  },
+  {
+   "UrlName": "23-may-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-05-23T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "21-may-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-05-21T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo: Update on Ring Vaccination"
+  },
+  {
+   "UrlName": "17-may-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-05-17T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "17-May-2018-polio-somalia-kenya-en",
+   "PublicationDateAndTime": "2018-05-17T00:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus – Horn of Africa"
+  },
+  {
+   "UrlName": "14-may-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-05-14T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "10-may-2018-ebola-drc-en",
+   "PublicationDateAndTime": "2018-05-10T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "02-may-2018-listeriosis-south-africa-en",
+   "PublicationDateAndTime": "2018-05-02T00:00:00Z",
+   "Title": "Listeriosis – South Africa"
+  },
+  {
+   "UrlName": "01-may-2018-dengue-reunion-en",
+   "PublicationDateAndTime": "2018-05-01T00:00:00Z",
+   "Title": "Dengue – Réunion, France"
+  },
+  {
+   "UrlName": "20-april-2018-lassa-fever-nigeria-en",
+   "PublicationDateAndTime": "2018-04-20T00:00:00Z",
+   "Title": "Lassa Fever – Nigeria"
+  },
+  {
+   "UrlName": "09-april-2018-listeriosis-australia-en",
+   "PublicationDateAndTime": "2018-04-09T00:00:00Z",
+   "Title": "Listeriosis – Australia"
+  },
+  {
+   "UrlName": "29-march-2018-cholera-somalia-en",
+   "PublicationDateAndTime": "2018-03-29T00:00:00Z",
+   "Title": "Cholera – Somalia"
+  },
+  {
+   "UrlName": "28-march-2018-listeriosis-south-africa-en",
+   "PublicationDateAndTime": "2018-03-28T00:00:00Z",
+   "Title": "Listeriosis – South Africa"
+  },
+  {
+   "UrlName": "23-march-2018-lassa-fever-nigeria-en",
+   "PublicationDateAndTime": "2018-03-23T00:00:00Z",
+   "Title": "Lassa Fever – Nigeria"
+  },
+  {
+   "UrlName": "23-march-2018-seasonal-reassortant-ah1n2-netherlands-en",
+   "PublicationDateAndTime": "2018-03-23T00:00:00Z",
+   "Title": "Human infection with a seasonal reassortant A(H1N2) influenza virus – Netherlands"
+  },
+  {
+   "UrlName": "15-march-2018-mers-oman-en",
+   "PublicationDateAndTime": "2018-03-15T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Oman"
+  },
+  {
+   "UrlName": "09-march-2018-yellow-fever-brazil-en",
+   "PublicationDateAndTime": "2018-03-09T00:00:00Z",
+   "Title": "Yellow fever – Brazil"
+  },
+  {
+   "UrlName": "2018-DON23",
+   "PublicationDateAndTime": "2018-03-09T00:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 – Somalia"
+  },
+  {
+   "UrlName": "02-march-2018-cholera-drc-en",
+   "PublicationDateAndTime": "2018-03-02T00:00:00Z",
+   "Title": "Cholera – Kinshasa, Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "01-march-2018-lassa-fever-nigeria-en",
+   "PublicationDateAndTime": "2018-03-01T00:00:00Z",
+   "Title": "Lassa Fever – Nigeria"
+  },
+  {
+   "UrlName": "27-february-2018-chikungunya-kenya-en",
+   "PublicationDateAndTime": "2018-02-27T00:00:00Z",
+   "Title": "Chikungunya – Mombasa, Kenya"
+  },
+  {
+   "UrlName": "27-february-2018-yellow-fever-brazil-en",
+   "PublicationDateAndTime": "2018-02-27T00:00:00Z",
+   "Title": "Yellow fever – Brazil"
+  },
+  {
+   "UrlName": "26-february-2018-rift-valley-fever-gambia-en",
+   "PublicationDateAndTime": "2018-02-26T00:00:00Z",
+   "Title": "Rift Valley fever – Gambia"
+  },
+  {
+   "UrlName": "22-february-2018-ah7n4-china-en",
+   "PublicationDateAndTime": "2018-02-22T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N4) virus – China"
+  },
+  {
+   "UrlName": "22-february-2018-lassa-fever-liberia-en",
+   "PublicationDateAndTime": "2018-02-22T00:00:00Z",
+   "Title": "Lassa Fever – Liberia"
+  },
+  {
+   "UrlName": "19-february-2018-cholera-mozambique-en",
+   "PublicationDateAndTime": "2018-02-19T00:00:00Z",
+   "Title": "Cholera – Mozambique"
+  },
+  {
+   "UrlName": "26-january-2018-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2018-01-26T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "22-january-2018-yellow-fever-brazil-en",
+   "PublicationDateAndTime": "2018-01-22T00:00:00Z",
+   "Title": "Yellow fever – Brazil"
+  },
+  {
+   "UrlName": "15-january-2018-hepatitis-e-namibia-en",
+   "PublicationDateAndTime": "2018-01-15T00:00:00Z",
+   "Title": "Hepatitis E – Namibia"
+  },
+  {
+   "UrlName": "12-january-2018-cholera-tanzania-en",
+   "PublicationDateAndTime": "2018-01-12T00:00:00Z",
+   "Title": "Cholera – United Republic of Tanzania"
+  },
+  {
+   "UrlName": "08-january-2018-mers-cov-malaysia-en",
+   "PublicationDateAndTime": "2018-01-08T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Malaysia"
+  },
+  {
+   "UrlName": "22-december-2017-mers-cov-united-arab-emirates-en",
+   "PublicationDateAndTime": "2017-12-22T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – United Arab Emirates"
+  },
+  {
+   "UrlName": "22-december-2017-salmonella-agona-infections-france-en",
+   "PublicationDateAndTime": "2017-12-22T00:00:00Z",
+   "Title": "Outbreak of Salmonella Agona infections linked to internationally distributed infant formula – France"
+  },
+  {
+   "UrlName": "22-december-2017-yellow-fever-nigeria-en",
+   "PublicationDateAndTime": "2017-12-22T00:00:00Z",
+   "Title": "Yellow fever – Nigeria"
+  },
+  {
+   "UrlName": "22-december-2017-diphtheria-yemen-en",
+   "PublicationDateAndTime": "2017-12-22T00:00:00Z",
+   "Title": "Diphtheria – Yemen"
+  },
+  {
+   "UrlName": "21-december-2017-monkeypox-nigeria-en",
+   "PublicationDateAndTime": "2017-12-21T00:00:00Z",
+   "Title": "Monkeypox – Nigeria"
+  },
+  {
+   "UrlName": "19-december-2017-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2017-12-19T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "13-december-2017-diphtheria-bangladesh-en",
+   "PublicationDateAndTime": "2017-12-13T00:00:00Z",
+   "Title": "Diphtheria – Cox’s Bazar in Bangladesh"
+  },
+  {
+   "UrlName": "11-december-2017-cholera-kenya-en",
+   "PublicationDateAndTime": "2017-12-11T00:00:00Z",
+   "Title": "Cholera – Kenya"
+  },
+  {
+   "UrlName": "11-december-2017-cholera-zambia-en",
+   "PublicationDateAndTime": "2017-12-11T00:00:00Z",
+   "Title": "Cholera – Zambia"
+  },
+  {
+   "UrlName": "27-november-2017-plague-madagascar-en",
+   "PublicationDateAndTime": "2017-11-27T00:00:00Z",
+   "Title": "Plague – Madagascar"
+  }
+ ]
+}

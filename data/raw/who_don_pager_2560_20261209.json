@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2002_07_17-en",
+   "PublicationDateAndTime": "2002-07-17T00:00:00Z",
+   "Title": "2002 - Acute watery diarrhoeal syndrome in Afghanistan"
+  },
+  {
+   "UrlName": "2002_07_12-en",
+   "PublicationDateAndTime": "2002-07-12T00:00:00Z",
+   "Title": "2002 - Dengue/dengue haemorrhagic fever in El Salvador - Update"
+  },
+  {
+   "UrlName": "2002_07_10-en",
+   "PublicationDateAndTime": "2002-07-10T00:00:00Z",
+   "Title": "2002 - Suspected acute haemorrhagic fever syndrome in The Republic of the Congo - Update 2"
+  },
+  {
+   "UrlName": "2002DON184",
+   "PublicationDateAndTime": "2002-06-28T10:00:00Z",
+   "Title": "Cholera - Mozambique"
+  },
+  {
+   "UrlName": "2002_06_28b-en",
+   "PublicationDateAndTime": "2002-06-28T00:00:00Z",
+   "Title": "2002 - Leishmaniasis in Afghanistan - Update"
+  },
+  {
+   "UrlName": "2002_06_28a-en",
+   "PublicationDateAndTime": "2002-06-28T00:00:00Z",
+   "Title": "2002 - Suspected acute haemorrhagic fever syndrome in Gabon - Update"
+  },
+  {
+   "UrlName": "2002_06_24e-en",
+   "PublicationDateAndTime": "2002-06-24T00:00:00Z",
+   "Title": "2002 - Suspected acute haemorrhagic fever syndrome in Gabon"
+  },
+  {
+   "UrlName": "2002_06_21e-en",
+   "PublicationDateAndTime": "2002-06-21T00:00:00Z",
+   "Title": "2002 - Dengue/dengue haemorrhagic fever in El Salvador"
+  },
+  {
+   "UrlName": "2002_06_19e-en",
+   "PublicationDateAndTime": "2002-06-19T00:00:00Z",
+   "Title": "2002 - Suspected acute haemorrhagic fever syndrome in The Republic of the Congo - Update"
+  },
+  {
+   "UrlName": "2002_06_12e-en",
+   "PublicationDateAndTime": "2002-06-12T00:00:00Z",
+   "Title": "2002 - Suspected acute haemorrhagic fever syndrome- The Republic of the Congo"
+  },
+  {
+   "UrlName": "2002_06_05e-en",
+   "PublicationDateAndTime": "2002-06-05T00:00:00Z",
+   "Title": "2002 - Plague in Malawi"
+  },
+  {
+   "UrlName": "2002_05_22-en",
+   "PublicationDateAndTime": "2002-05-22T00:00:00Z",
+   "Title": "2002 - Leishmaniasis in Afghanistan"
+  },
+  {
+   "UrlName": "2002_05_17-en",
+   "PublicationDateAndTime": "2002-05-17T00:00:00Z",
+   "Title": "2002 - Meningococcal disease in Burkina Faso - Update 6"
+  },
+  {
+   "UrlName": "2002_05_09-en",
+   "PublicationDateAndTime": "2002-05-09T00:00:00Z",
+   "Title": "2002 - Ebola haemorrhagic fever in Gabon - Update 23"
+  },
+  {
+   "UrlName": "2002_05_08-en",
+   "PublicationDateAndTime": "2002-05-08T00:00:00Z",
+   "Title": "2002 - Dengue/dengue haemorrhagic fever in Brazil"
+  },
+  {
+   "UrlName": "2002_05_06-en",
+   "PublicationDateAndTime": "2002-05-06T00:00:00Z",
+   "Title": "2002 - Meningococcal disease in the African Meningitis Belt - Update 2"
+  },
+  {
+   "UrlName": "2002_05_03-en",
+   "PublicationDateAndTime": "2002-05-03T00:00:00Z",
+   "Title": "2002 - Acute respiratory syndrome in Greece - Update 1"
+  },
+  {
+   "UrlName": "2002_04_26-en",
+   "PublicationDateAndTime": "2002-04-26T00:00:00Z",
+   "Title": "2002 - Acute respiratory syndrome in Greece - Update"
+  },
+  {
+   "UrlName": "2002_04_25-en",
+   "PublicationDateAndTime": "2002-04-25T00:00:00Z",
+   "Title": "2002 - Acute respiratory syndrome in Greece"
+  },
+  {
+   "UrlName": "2002_03_26-en",
+   "PublicationDateAndTime": "2002-03-26T00:00:00Z",
+   "Title": "2002 - Cholera in Malawi"
+  },
+  {
+   "UrlName": "2002_03_22-en",
+   "PublicationDateAndTime": "2002-03-22T00:00:00Z",
+   "Title": "2002 - Ebola haemorrhagic fever in Gabon/The Republic of the Congo - Update 21"
+  },
+  {
+   "UrlName": "2002DON183",
+   "PublicationDateAndTime": "2002-03-21T11:00:00Z",
+   "Title": "Dengue - Brazil"
+  },
+  {
+   "UrlName": "2002_03_15-en",
+   "PublicationDateAndTime": "2002-03-15T00:00:00Z",
+   "Title": "2002 - Cholera in Democratic Republic of Congo - Update"
+  },
+  {
+   "UrlName": "2002_03_14-en",
+   "PublicationDateAndTime": "2002-03-14T00:00:00Z",
+   "Title": "2002 - Ebola haemorrhagic fever in Gabon/The Republic of the Congo - Update 20"
+  },
+  {
+   "UrlName": "2002DON182",
+   "PublicationDateAndTime": "2002-03-08T11:00:00Z",
+   "Title": "Meningococcal meningitis - Burkina Faso"
+  },
+  {
+   "UrlName": "2002_03_08a-en",
+   "PublicationDateAndTime": "2002-03-08T00:00:00Z",
+   "Title": "2002 - Meningococcal disease in Ethiopia - Update 2"
+  },
+  {
+   "UrlName": "2002_03_07-en",
+   "PublicationDateAndTime": "2002-03-07T00:00:00Z",
+   "Title": "2002 - Meningococcal disease in Burkina Faso"
+  },
+  {
+   "UrlName": "2002_03_06-en",
+   "PublicationDateAndTime": "2002-03-06T00:00:00Z",
+   "Title": "2002 - Ebola haemorragic fever in Gabon - Update 19"
+  },
+  {
+   "UrlName": "2002_03_05-en",
+   "PublicationDateAndTime": "2002-03-05T00:00:00Z",
+   "Title": "2002 - Cholera in Democratic Republic of Congo"
+  },
+  {
+   "UrlName": "2002_02_25-en",
+   "PublicationDateAndTime": "2002-02-25T00:00:00Z",
+   "Title": "2002 - Ebola haemorrhagic fever in Gabon- Update 18"
+  },
+  {
+   "UrlName": "2002DON181",
+   "PublicationDateAndTime": "2002-02-21T11:00:00Z",
+   "Title": "Meningococcal meningitis - Ethiopia"
+  },
+  {
+   "UrlName": "2002_02_21a-en",
+   "PublicationDateAndTime": "2002-02-21T00:00:00Z",
+   "Title": "2002 - Ebola haemorrhagic fever in Gabon/ The Republic of the Congo - Update 17"
+  },
+  {
+   "UrlName": "2002_02_20-en",
+   "PublicationDateAndTime": "2002-02-20T00:00:00Z",
+   "Title": "2002 - Plague in India"
+  },
+  {
+   "UrlName": "2002_02_15-en",
+   "PublicationDateAndTime": "2002-02-15T00:00:00Z",
+   "Title": "2002 - Meningococcal disease in Democratic Republic of Congo - Update 2"
+  },
+  {
+   "UrlName": "2002_02_12-en",
+   "PublicationDateAndTime": "2002-02-12T00:00:00Z",
+   "Title": "2002 - Leishmaniasis in Pakistan - Update"
+  },
+  {
+   "UrlName": "2002_02_08-en",
+   "PublicationDateAndTime": "2002-02-08T00:00:00Z",
+   "Title": "2002 - Isolation of H5 viruses in poultry in Hong Kong Special Administrative"
+  },
+  {
+   "UrlName": "2002_02_07-en",
+   "PublicationDateAndTime": "2002-02-07T00:00:00Z",
+   "Title": "2002 - Ebola haemorrhagic fever in Gabon/The Republic of the Congo - Update 16"
+  },
+  {
+   "UrlName": "2002_02_06-en",
+   "PublicationDateAndTime": "2002-02-06T00:00:00Z",
+   "Title": "2002 - Tularemia in Kosovo- Update 2"
+  },
+  {
+   "UrlName": "2002_01_28-en",
+   "PublicationDateAndTime": "2002-01-28T00:00:00Z",
+   "Title": "2002 - Meningococcal meningitis in Somalia - Update 1"
+  },
+  {
+   "UrlName": "2002_01_25-en",
+   "PublicationDateAndTime": "2002-01-25T00:00:00Z",
+   "Title": "2002 - Tularemia in Kosovo - Update"
+  }
+ ]
+}

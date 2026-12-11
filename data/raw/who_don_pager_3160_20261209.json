@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "1996_07_05b-en",
+   "PublicationDateAndTime": "1996-07-05T00:00:00Z",
+   "Title": "1996 - Cholera in Zaire - Update"
+  },
+  {
+   "UrlName": "1996_07_05-en",
+   "PublicationDateAndTime": "1996-07-05T00:00:00Z",
+   "Title": "1996 - Cholera in Chad"
+  },
+  {
+   "UrlName": "1996_06_14b-en",
+   "PublicationDateAndTime": "1996-06-14T00:00:00Z",
+   "Title": "1996 - Dengue/dengue haemorrhagic fever in Malaysia and Indonesia"
+  },
+  {
+   "UrlName": "1996_06_14c-en",
+   "PublicationDateAndTime": "1996-06-14T00:00:00Z",
+   "Title": "1996 - Cholera in the Philippines"
+  },
+  {
+   "UrlName": "1996_06_14d-en",
+   "PublicationDateAndTime": "1996-06-14T00:00:00Z",
+   "Title": "1996 - Cholera in Malaysia"
+  },
+  {
+   "UrlName": "1996_06_14a-en",
+   "PublicationDateAndTime": "1996-06-14T00:00:00Z",
+   "Title": "1996 - Lassa fever in Sierra Leone - Update 2"
+  },
+  {
+   "UrlName": "1996_06_03-en",
+   "PublicationDateAndTime": "1996-06-03T00:00:00Z",
+   "Title": "1996 - Meningococcal infection in the Balearic Isles (Spain) - Update"
+  },
+  {
+   "UrlName": "1996_05_31-en",
+   "PublicationDateAndTime": "1996-05-31T00:00:00Z",
+   "Title": "1996 - Meningococcal infection in Balearic Isles (Spain)"
+  },
+  {
+   "UrlName": "1996_05_28-en",
+   "PublicationDateAndTime": "1996-05-28T00:00:00Z",
+   "Title": "1996 - Lassa fever in Sierra Leone - Confirmed"
+  },
+  {
+   "UrlName": "1996_05_20-en",
+   "PublicationDateAndTime": "1996-05-20T00:00:00Z",
+   "Title": "1996 - Cholera in Malaysia"
+  },
+  {
+   "UrlName": "1996_05_15-en",
+   "PublicationDateAndTime": "1996-05-15T00:00:00Z",
+   "Title": "1996 - Lassa fever in Sierra Leone - Suspected"
+  },
+  {
+   "UrlName": "1996_05_03-en",
+   "PublicationDateAndTime": "1996-05-03T00:00:00Z",
+   "Title": "1996 - Meningococcal meningitis in Mali"
+  },
+  {
+   "UrlName": "1996_04_30-en",
+   "PublicationDateAndTime": "1996-04-30T00:00:00Z",
+   "Title": "1996 - Ebola-Reston Investigation, Philippines - Update"
+  },
+  {
+   "UrlName": "1996_04_26-en",
+   "PublicationDateAndTime": "1996-04-26T00:00:00Z",
+   "Title": "1996 - Cholera in Liberia"
+  },
+  {
+   "UrlName": "1996_04_26b-en",
+   "PublicationDateAndTime": "1996-04-26T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in Gabon - Update 3"
+  },
+  {
+   "UrlName": "1996_04_17-en",
+   "PublicationDateAndTime": "1996-04-17T00:00:00Z",
+   "Title": "1996 - Ebola-like Reston virus in monkeys"
+  },
+  {
+   "UrlName": "1996_04_11-en",
+   "PublicationDateAndTime": "1996-04-11T00:00:00Z",
+   "Title": "1996 - Buffalopox in India"
+  },
+  {
+   "UrlName": "1996_04_04b-en",
+   "PublicationDateAndTime": "1996-04-04T00:00:00Z",
+   "Title": "1996 - Cholera in Zaire"
+  },
+  {
+   "UrlName": "1996_04_04a-en",
+   "PublicationDateAndTime": "1996-04-04T00:00:00Z",
+   "Title": "1996 - Bovine Spongiform Encephalopathy (BSE) - Update"
+  },
+  {
+   "UrlName": "1996_03_28-en",
+   "PublicationDateAndTime": "1996-03-28T00:00:00Z",
+   "Title": "1996 - Bovine Spongiform Encephalopathy (BSE)"
+  },
+  {
+   "UrlName": "1996_03_27-en",
+   "PublicationDateAndTime": "1996-03-27T00:00:00Z",
+   "Title": "1996 - Cerebrospinal meningitis in Africa (summary) - Update 2"
+  },
+  {
+   "UrlName": "1996_03_21-en",
+   "PublicationDateAndTime": "1996-03-21T00:00:00Z",
+   "Title": "1996 - Creutzfeldt-Jakob Disease (CJD)"
+  },
+  {
+   "UrlName": "1996_03_19-en",
+   "PublicationDateAndTime": "1996-03-19T00:00:00Z",
+   "Title": "1996 - Cerebrospinal meningitis in Africa (summary) - Update"
+  },
+  {
+   "UrlName": "1996_03_15a-en",
+   "PublicationDateAndTime": "1996-03-15T00:00:00Z",
+   "Title": "1996 - Cholera in Nigeria - Update 3"
+  },
+  {
+   "UrlName": "1996_03_15b-en",
+   "PublicationDateAndTime": "1996-03-15T00:00:00Z",
+   "Title": "1996 - Cerebrospinal meningitis in Africa (summary)"
+  },
+  {
+   "UrlName": "1996_03_15c-en",
+   "PublicationDateAndTime": "1996-03-15T00:00:00Z",
+   "Title": "1996 - Cholera in Senegal"
+  },
+  {
+   "UrlName": "1996_03_12-en",
+   "PublicationDateAndTime": "1996-03-12T00:00:00Z",
+   "Title": "1996 - Cerebrospinal meningitis in Chad"
+  },
+  {
+   "UrlName": "1996_03_12b-en",
+   "PublicationDateAndTime": "1996-03-12T00:00:00Z",
+   "Title": "1996 - Cerebrospinal meningitis in Nigeria - Update 2"
+  },
+  {
+   "UrlName": "1996_03_07b-en",
+   "PublicationDateAndTime": "1996-03-07T00:00:00Z",
+   "Title": "1996 - Cerebrospinal meningitis in Nigeria - Update"
+  },
+  {
+   "UrlName": "1996_03_07a-en",
+   "PublicationDateAndTime": "1996-03-07T00:00:00Z",
+   "Title": "1996 - Cholera in Nigeria - Update 2"
+  },
+  {
+   "UrlName": "1996_03_06a-en",
+   "PublicationDateAndTime": "1996-03-06T00:00:00Z",
+   "Title": "1996 - Global Cholera Update 2"
+  },
+  {
+   "UrlName": "1996_03_06b-en",
+   "PublicationDateAndTime": "1996-03-06T00:00:00Z",
+   "Title": "1996 - Meningococcal meningitis in Nigeria"
+  },
+  {
+   "UrlName": "1996_03_06c-en",
+   "PublicationDateAndTime": "1996-03-06T00:00:00Z",
+   "Title": "1996 - Cholera in Nigeria - Update"
+  },
+  {
+   "UrlName": "1996_03_01c-en",
+   "PublicationDateAndTime": "1996-03-01T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in Gabon - Update 2"
+  },
+  {
+   "UrlName": "1996_03_01b-en",
+   "PublicationDateAndTime": "1996-03-01T00:00:00Z",
+   "Title": "1996 - Meningococcal meningitis in Nigeria"
+  },
+  {
+   "UrlName": "1996_03_01a-en",
+   "PublicationDateAndTime": "1996-03-01T00:00:00Z",
+   "Title": "1996 - Cholera in Nigeria"
+  },
+  {
+   "UrlName": "1996_02_29a-en",
+   "PublicationDateAndTime": "1996-02-29T00:00:00Z",
+   "Title": "1996 - Cholera in Ecuador"
+  },
+  {
+   "UrlName": "1996_02_29b-en",
+   "PublicationDateAndTime": "1996-02-29T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in Gabon - Update"
+  },
+  {
+   "UrlName": "1996_02_19b-en",
+   "PublicationDateAndTime": "1996-02-19T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in Gabon"
+  },
+  {
+   "UrlName": "1996_02_19a-en",
+   "PublicationDateAndTime": "1996-02-19T00:00:00Z",
+   "Title": "1996 - Cerebrospinal meningitis in Burkina Faso"
+  }
+ ]
+}

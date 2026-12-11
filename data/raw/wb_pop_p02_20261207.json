@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 2,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1991",
+   "value": 214885785,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1990",
+   "value": 209281291,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1989",
+   "value": 203785781,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1988",
+   "value": 198216830,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1987",
+   "value": 192844453,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1986",
+   "value": 187637529,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1985",
+   "value": 182564486,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1984",
+   "value": 177653652,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1983",
+   "value": 173065335,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1982",
+   "value": 168431728,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1981",
+   "value": 163628870,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1980",
+   "value": 159037032,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1979",
+   "value": 154596206,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1978",
+   "value": 150280969,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1977",
+   "value": 146140666,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1976",
+   "value": 142222964,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1975",
+   "value": 138459092,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1974",
+   "value": 134804113,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1973",
+   "value": 131345703,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1972",
+   "value": 128075363,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1971",
+   "value": 124974798,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1970",
+   "value": 121991241,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1969",
+   "value": 119082123,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1968",
+   "value": 116317933,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1967",
+   "value": 113711893,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1966",
+   "value": 111201929,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1965",
+   "value": 108754449,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1964",
+   "value": 106384410,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1963",
+   "value": 104089175,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1962",
+   "value": 101854756,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1961",
+   "value": 99706674,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZI",
+    "value": "Africa Western and Central"
+   },
+   "countryiso3code": "AFW",
+   "date": "1960",
+   "value": 97630925,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2025",
+   "value": 503356133,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2024",
+   "value": 492612632,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2023",
+   "value": 482105978,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2022",
+   "value": 471352066,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2021",
+   "value": 460646603,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2020",
+   "value": 453723239,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2019",
+   "value": 444281315,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2018",
+   "value": 435998060,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2017",
+   "value": 428315886,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2016",
+   "value": 419808341,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2015",
+   "value": 410190679,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2014",
+   "value": 400231008,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2013",
+   "value": 390954281,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2012",
+   "value": 381030177,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2011",
+   "value": 372054934,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2010",
+   "value": 363568534,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2009",
+   "value": 356386673,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2008",
+   "value": 347684619,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2007",
+   "value": 338947976,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2006",
+   "value": 330526310,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2005",
+   "value": 322628451,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2004",
+   "value": 315060277,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2003",
+   "value": 307815105,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2002",
+   "value": 300691509,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2001",
+   "value": 293580252,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "2000",
+   "value": 286548096,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1999",
+   "value": 279709634,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1998",
+   "value": 273094199,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1997",
+   "value": 266565183,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1996",
+   "value": 260229121,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1995",
+   "value": 253952538,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1994",
+   "value": 247626514,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1993",
+   "value": 240926205,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1992",
+   "value": 234321565,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1991",
+   "value": 228402316,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1990",
+   "value": 223184294,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1989",
+   "value": 215969068,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1988",
+   "value": 210269696,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1987",
+   "value": 204524595,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1986",
+   "value": 198509771,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1985",
+   "value": 192563243,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1984",
+   "value": 186733957,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1983",
+   "value": 180973288,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1982",
+   "value": 175370356,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1981",
+   "value": 170015485,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1980",
+   "value": 164657321,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1979",
+   "value": 159054118,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1978",
+   "value": 153568663,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1977",
+   "value": 148599336,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1976",
+   "value": 144014135,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1975",
+   "value": 139495837,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1974",
+   "value": 135282861,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1973",
+   "value": 131335660,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1972",
+   "value": 127535560,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1971",
+   "value": 123950810,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1970",
+   "value": 120469263,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1969",
+   "value": 117053219,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1968",
+   "value": 113712171,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1967",
+   "value": 110491709,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1966",
+   "value": 107403055,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1965",
+   "value": 104494008,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1964",
+   "value": 101729760,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1963",
+   "value": 99038509,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1962",
+   "value": 96428599,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1961",
+   "value": 93931683,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "1A",
+    "value": "Arab World"
+   },
+   "countryiso3code": "ARB",
+   "date": "1960",
+   "value": 91540853,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2025",
+   "value": 4556558,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2024",
+   "value": 4539060,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

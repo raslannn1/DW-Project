@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 21,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2005",
+   "value": 556210211,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2004",
+   "value": 543086512,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2003",
+   "value": 530338988,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2002",
+   "value": 518193093,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2001",
+   "value": 506478256,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2000",
+   "value": 494850317,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1999",
+   "value": 483430509,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1998",
+   "value": 472047033,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1997",
+   "value": 460864078,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1996",
+   "value": 449859387,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1995",
+   "value": 438968860,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1994",
+   "value": 428117445,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1993",
+   "value": 417150344,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1992",
+   "value": 405847278,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1991",
+   "value": 394251647,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1990",
+   "value": 383279026,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1989",
+   "value": 370724431,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1988",
+   "value": 359728415,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1987",
+   "value": 348933449,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1986",
+   "value": 338209596,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1985",
+   "value": 327681501,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1984",
+   "value": 317366458,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1983",
+   "value": 307301861,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1982",
+   "value": 297671219,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1981",
+   "value": 288391729,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1980",
+   "value": 279347788,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1979",
+   "value": 270666000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1978",
+   "value": 262393904,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1977",
+   "value": 254463059,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1976",
+   "value": 246821883,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1975",
+   "value": 239405806,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1974",
+   "value": 232392106,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1973",
+   "value": 225808044,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1972",
+   "value": 219448355,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1971",
+   "value": 213438350,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1970",
+   "value": 207569650,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1969",
+   "value": 201742643,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1968",
+   "value": 196098319,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1967",
+   "value": 190664582,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1966",
+   "value": 185366083,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1965",
+   "value": 180361095,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1964",
+   "value": 175548682,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1963",
+   "value": 170881281,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1962",
+   "value": 166390935,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1961",
+   "value": 162068656,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "1960",
+   "value": 157933392,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2025",
+   "value": 753903407,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2024",
+   "value": 741690916,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2023",
+   "value": 729077445,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2022",
+   "value": 716508657,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2021",
+   "value": 704458802,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2020",
+   "value": 692532027,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2019",
+   "value": 680490997,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2018",
+   "value": 668447432,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2017",
+   "value": 656767614,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2016",
+   "value": 645837915,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2015",
+   "value": 635352686,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2014",
+   "value": 624564062,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2013",
+   "value": 613151287,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2012",
+   "value": 601566988,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2011",
+   "value": 589646039,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2010",
+   "value": 577396038,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2009",
+   "value": 565038251,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2008",
+   "value": 552681993,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2007",
+   "value": 540838105,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2006",
+   "value": 529158464,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2005",
+   "value": 517240777,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2004",
+   "value": 505618583,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2003",
+   "value": 494288606,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2002",
+   "value": 483540516,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2001",
+   "value": 473223662,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "2000",
+   "value": 462980522,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1999",
+   "value": 452793419,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1998",
+   "value": 442475967,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1997",
+   "value": 432334916,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1996",
+   "value": 422368926,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1995",
+   "value": 412447289,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1994",
+   "value": 402475400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1993",
+   "value": 392371485,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1992",
+   "value": 381995940,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1991",
+   "value": 371610655,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1990",
+   "value": 361322200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1989",
+   "value": 349120795,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1988",
+   "value": 339013669,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1987",
+   "value": 329101677,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1986",
+   "value": 319257806,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1985",
+   "value": 309566339,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1984",
+   "value": 300042126,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1983",
+   "value": 290721921,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1982",
+   "value": 281844787,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1981",
+   "value": 273288518,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1980",
+   "value": 264948525,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1979",
+   "value": 256976193,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1978",
+   "value": 249392069,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1977",
+   "value": 242098387,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1976",
+   "value": 235058983,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1975",
+   "value": 228187384,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1974",
+   "value": 221668657,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1973",
+   "value": 215569107,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+   },
+   "countryiso3code": "MNA",
+   "date": "1972",
+   "value": 209697605,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

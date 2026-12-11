@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2011_12_01-en",
+   "PublicationDateAndTime": "2011-12-01T00:00:00Z",
+   "Title": "Yellow Fever in Senegal"
+  },
+  {
+   "UrlName": "2011_11_29-en",
+   "PublicationDateAndTime": "2011-11-29T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 57"
+  },
+  {
+   "UrlName": "2011_11_24-en",
+   "PublicationDateAndTime": "2011-11-24T00:00:00Z",
+   "Title": "Influenza like illness in the United States of America"
+  },
+  {
+   "UrlName": "2011_11_15-en",
+   "PublicationDateAndTime": "2011-11-15T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia - update 8"
+  },
+  {
+   "UrlName": "2011_11_11-en",
+   "PublicationDateAndTime": "2011-11-11T00:00:00Z",
+   "Title": "Nigeria: mass lead poisoning from mining activities, Zamfara State - Update 1"
+  },
+  {
+   "UrlName": "2011_11_02-en",
+   "PublicationDateAndTime": "2011-11-02T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 56"
+  },
+  {
+   "UrlName": "2011_10_26-en",
+   "PublicationDateAndTime": "2011-10-26T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia - update 7"
+  },
+  {
+   "UrlName": "2011_10_10-en",
+   "PublicationDateAndTime": "2011-10-10T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia - update 6"
+  },
+  {
+   "UrlName": "2011_10_07-en",
+   "PublicationDateAndTime": "2011-10-07T00:00:00Z",
+   "Title": "Measles outbreaks: Regions of the Americas, Europe and Africa"
+  },
+  {
+   "UrlName": "2011_09_20-en",
+   "PublicationDateAndTime": "2011-09-20T00:00:00Z",
+   "Title": "Confirmed international spread of wild poliovirus from Pakistan"
+  },
+  {
+   "UrlName": "2011_09_01-en",
+   "PublicationDateAndTime": "2011-09-01T00:00:00Z",
+   "Title": "Wild poliovirus confirmed in China"
+  },
+  {
+   "UrlName": "2011_08_19-en",
+   "PublicationDateAndTime": "2011-08-19T00:00:00Z",
+   "Title": "Avian influenza – situation in Cambodia - update 6"
+  },
+  {
+   "UrlName": "2011_08_16-en",
+   "PublicationDateAndTime": "2011-08-16T00:00:00Z",
+   "Title": "West Nile Virus Infection (WNV) in Europe"
+  },
+  {
+   "UrlName": "2011_08_15-en",
+   "PublicationDateAndTime": "2011-08-15T00:00:00Z",
+   "Title": "Outbreak of illness in schools in Angola"
+  },
+  {
+   "UrlName": "2011_08_09-en",
+   "PublicationDateAndTime": "2011-08-09T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 55"
+  },
+  {
+   "UrlName": "2011_08_02-en",
+   "PublicationDateAndTime": "2011-08-02T00:00:00Z",
+   "Title": "Avian influenza – situation in Cambodia - update 5"
+  },
+  {
+   "UrlName": "2011_07_22-en",
+   "PublicationDateAndTime": "2011-07-22T00:00:00Z",
+   "Title": "Cholera outbreaks in the Democratic Republic of Congo (DRC) and the Republic of Congo"
+  },
+  {
+   "UrlName": "2011_07_07-en",
+   "PublicationDateAndTime": "2011-07-07T00:00:00Z",
+   "Title": "Poliomyelitis in Pakistan"
+  },
+  {
+   "UrlName": "2011_06_22-en",
+   "PublicationDateAndTime": "2011-06-22T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 54"
+  },
+  {
+   "UrlName": "2011_06_16-en",
+   "PublicationDateAndTime": "2011-06-16T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 53"
+  },
+  {
+   "UrlName": "2011DON036",
+   "PublicationDateAndTime": "2011-06-10T10:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Cambodia"
+  },
+  {
+   "UrlName": "2011_06_10a-en",
+   "PublicationDateAndTime": "2011-06-10T00:00:00Z",
+   "Title": "Poliomyelitis in Chad"
+  },
+  {
+   "UrlName": "2011_06_03-en",
+   "PublicationDateAndTime": "2011-06-03T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia - update 5"
+  },
+  {
+   "UrlName": "2011_06_02-en",
+   "PublicationDateAndTime": "2011-06-02T00:00:00Z",
+   "Title": "EHEC outbreak: Increase in cases in Germany"
+  },
+  {
+   "UrlName": "2011_06_01-en",
+   "PublicationDateAndTime": "2011-06-01T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 52"
+  },
+  {
+   "UrlName": "2011_05_27-en",
+   "PublicationDateAndTime": "2011-05-27T00:00:00Z",
+   "Title": "Outbreak of haemolytic uraemic syndrome in Germany"
+  },
+  {
+   "UrlName": "2011_05_18-en",
+   "PublicationDateAndTime": "2011-05-18T00:00:00Z",
+   "Title": "Ebola  in Uganda"
+  },
+  {
+   "UrlName": "2011_05_13-en",
+   "PublicationDateAndTime": "2011-05-13T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia - update 4"
+  },
+  {
+   "UrlName": "2011DON035",
+   "PublicationDateAndTime": "2011-04-21T10:00:00Z",
+   "Title": "Measles - Region of Europe"
+  },
+  {
+   "UrlName": "2011_04_21d-en",
+   "PublicationDateAndTime": "2011-04-21T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 51"
+  },
+  {
+   "UrlName": "2011_04_21c-en",
+   "PublicationDateAndTime": "2011-04-21T00:00:00Z",
+   "Title": "Avian influenza – situation in Cambodia - update 3"
+  },
+  {
+   "UrlName": "2011_04_21a-en",
+   "PublicationDateAndTime": "2011-04-21T00:00:00Z",
+   "Title": "Wild poliovirus in Côte d'Ivoire"
+  },
+  {
+   "UrlName": "2011DON034",
+   "PublicationDateAndTime": "2011-04-11T10:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Egypt"
+  },
+  {
+   "UrlName": "2011_04_11a-en",
+   "PublicationDateAndTime": "2011-04-11T00:00:00Z",
+   "Title": "Avian influenza - situation in Bangladesh - update"
+  },
+  {
+   "UrlName": "2011_04_11b-en",
+   "PublicationDateAndTime": "2011-04-11T00:00:00Z",
+   "Title": "Avian influenza – situation in Cambodia - update 2"
+  },
+  {
+   "UrlName": "2011_04_06-en",
+   "PublicationDateAndTime": "2011-04-06T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 49"
+  },
+  {
+   "UrlName": "2011_04_01-en",
+   "PublicationDateAndTime": "2011-04-01T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia - update 3"
+  },
+  {
+   "UrlName": "2011_03_29-en",
+   "PublicationDateAndTime": "2011-03-29T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 48"
+  },
+  {
+   "UrlName": "2011_03_25-en",
+   "PublicationDateAndTime": "2011-03-25T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia - update 2"
+  },
+  {
+   "UrlName": "2011_03_16-en",
+   "PublicationDateAndTime": "2011-03-16T00:00:00Z",
+   "Title": "Avian influenza - situation in Bangladesh"
+  }
+ ]
+}

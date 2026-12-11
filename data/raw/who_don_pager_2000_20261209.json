@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2006_02_20-en",
+   "PublicationDateAndTime": "2006-02-20T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia - update 4"
+  },
+  {
+   "UrlName": "2006_02_17a-en",
+   "PublicationDateAndTime": "2006-02-17T00:00:00Z",
+   "Title": "Chikungunya in La Réunion Island (France)"
+  },
+  {
+   "UrlName": "2006_02_17-en",
+   "PublicationDateAndTime": "2006-02-17T00:00:00Z",
+   "Title": "Avian influenza – situation in Iraq - update 3"
+  },
+  {
+   "UrlName": "2007DON086",
+   "PublicationDateAndTime": "2006-02-13T11:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Indonesia"
+  },
+  {
+   "UrlName": "2006_02_13a-en",
+   "PublicationDateAndTime": "2006-02-13T00:00:00Z",
+   "Title": "Avian influenza – situation in China – update 4"
+  },
+  {
+   "UrlName": "2006_02_10-en",
+   "PublicationDateAndTime": "2006-02-10T00:00:00Z",
+   "Title": "Meningococcal disease in Uganda - update"
+  },
+  {
+   "UrlName": "2006_02_09-en",
+   "PublicationDateAndTime": "2006-02-09T00:00:00Z",
+   "Title": "Avian influenza – situation in China – update 3"
+  },
+  {
+   "UrlName": "2006_02_08-en",
+   "PublicationDateAndTime": "2006-02-08T00:00:00Z",
+   "Title": "Avian influenza - situation (birds) in Nigeria"
+  },
+  {
+   "UrlName": "2006_02_07-en",
+   "PublicationDateAndTime": "2006-02-07T00:00:00Z",
+   "Title": "Avian influenza – situation in Iraq - Update 2"
+  },
+  {
+   "UrlName": "2006_02_06-en",
+   "PublicationDateAndTime": "2006-02-06T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia - update 2"
+  },
+  {
+   "UrlName": "2006_02_03-en",
+   "PublicationDateAndTime": "2006-02-03T00:00:00Z",
+   "Title": "Meningococcal disease in Sudan"
+  },
+  {
+   "UrlName": "2006_02_02-en",
+   "PublicationDateAndTime": "2006-02-02T00:00:00Z",
+   "Title": "Avian influenza – situation in Iraq - Update"
+  },
+  {
+   "UrlName": "2006_01_30a-en",
+   "PublicationDateAndTime": "2006-01-30T00:00:00Z",
+   "Title": "Avian influenza – situation in Iraq"
+  },
+  {
+   "UrlName": "2006_01_30-en",
+   "PublicationDateAndTime": "2006-01-30T00:00:00Z",
+   "Title": "Avian influenza – situation in Turkey – update 7"
+  },
+  {
+   "UrlName": "2006DON085",
+   "PublicationDateAndTime": "2006-01-25T11:00:00Z",
+   "Title": "Meningococcal Meningitis - Uganda"
+  },
+  {
+   "UrlName": "2006_01_25a-en",
+   "PublicationDateAndTime": "2006-01-25T00:00:00Z",
+   "Title": "Avian influenza – situation in China – update 2"
+  },
+  {
+   "UrlName": "2006_01_23-en",
+   "PublicationDateAndTime": "2006-01-23T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia - update"
+  },
+  {
+   "UrlName": "2006_01_19-en",
+   "PublicationDateAndTime": "2006-01-19T00:00:00Z",
+   "Title": "Avian influenza – situation in China - update"
+  },
+  {
+   "UrlName": "2006_01_18-en",
+   "PublicationDateAndTime": "2006-01-18T00:00:00Z",
+   "Title": "Avian influenza – situation in Turkey – update 6"
+  },
+  {
+   "UrlName": "2006_01_16-en",
+   "PublicationDateAndTime": "2006-01-16T00:00:00Z",
+   "Title": "Avian influenza – situation in Turkey - update 5"
+  },
+  {
+   "UrlName": "2006_01_14-en",
+   "PublicationDateAndTime": "2006-01-14T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia"
+  },
+  {
+   "UrlName": "2006_01_12-en",
+   "PublicationDateAndTime": "2006-01-12T00:00:00Z",
+   "Title": "Avian influenza – situation in Turkey - update 4Sequencing of human virus"
+  },
+  {
+   "UrlName": "2006DON084",
+   "PublicationDateAndTime": "2006-01-10T11:00:00Z",
+   "Title": "Influenza A (H5N1) virus - China"
+  },
+  {
+   "UrlName": "2006_01_10a-en",
+   "PublicationDateAndTime": "2006-01-10T00:00:00Z",
+   "Title": "Avian influenza – situation in Turkey - update 3"
+  },
+  {
+   "UrlName": "2006_01_09-en",
+   "PublicationDateAndTime": "2006-01-09T00:00:00Z",
+   "Title": "Avian influenza – situation in Turkey - update 2"
+  },
+  {
+   "UrlName": "2006_01_07-en",
+   "PublicationDateAndTime": "2006-01-07T00:00:00Z",
+   "Title": "Avian influenza – situation in Turkey - update"
+  },
+  {
+   "UrlName": "2006_01_05-en",
+   "PublicationDateAndTime": "2006-01-05T00:00:00Z",
+   "Title": "Avian influenza – situation in Turkey"
+  },
+  {
+   "UrlName": "2005_12_30-en",
+   "PublicationDateAndTime": "2005-12-30T00:00:00Z",
+   "Title": "Avian influenza – situation in China – update 51"
+  },
+  {
+   "UrlName": "2005_12_23-en",
+   "PublicationDateAndTime": "2005-12-23T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 50"
+  },
+  {
+   "UrlName": "2005_12_19-en",
+   "PublicationDateAndTime": "2005-12-19T00:00:00Z",
+   "Title": "Yellow fever in Guinea - update"
+  },
+  {
+   "UrlName": "2005_12_16-en",
+   "PublicationDateAndTime": "2005-12-16T00:00:00Z",
+   "Title": "Avian influenza – situation in China – update 49"
+  },
+  {
+   "UrlName": "2005_12_14-en",
+   "PublicationDateAndTime": "2005-12-14T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 48"
+  },
+  {
+   "UrlName": "2005_12_09-en",
+   "PublicationDateAndTime": "2005-12-09T00:00:00Z",
+   "Title": "Avian influenza – situation in China, Thailand – update 47"
+  },
+  {
+   "UrlName": "2005_12_09a-en",
+   "PublicationDateAndTime": "2005-12-09T00:00:00Z",
+   "Title": "Yellow fever in Sudan - update 2"
+  },
+  {
+   "UrlName": "2005DON131",
+   "PublicationDateAndTime": "2005-12-07T11:00:00Z",
+   "Title": "Yellow fever - Côte d'Ivoire"
+  },
+  {
+   "UrlName": "2005_12_07a-en",
+   "PublicationDateAndTime": "2005-12-07T00:00:00Z",
+   "Title": "Avian influenza – situation in China – update 46"
+  },
+  {
+   "UrlName": "2005_12_06-en",
+   "PublicationDateAndTime": "2005-12-06T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 45"
+  },
+  {
+   "UrlName": "2005_11_29-en",
+   "PublicationDateAndTime": "2005-11-29T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia, China – update 44"
+  },
+  {
+   "UrlName": "2005_11_28a-en",
+   "PublicationDateAndTime": "2005-11-28T00:00:00Z",
+   "Title": "Yellow fever in Mali - Update 3"
+  },
+  {
+   "UrlName": "2005DON130",
+   "PublicationDateAndTime": "2005-11-27T23:00:00Z",
+   "Title": "Yellow fever - Sudan"
+  }
+ ]
+}

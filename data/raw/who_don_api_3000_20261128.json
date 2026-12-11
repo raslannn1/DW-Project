@@ -1,0 +1,505 @@
+{
+ "@odata.context": "http://www.who.int/api/news/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "value": [
+  {
+   "UrlName": "1998_01_20-en",
+   "PublicationDateAndTime": "1998-01-20T00:00:00Z",
+   "Title": "1998 - Influenza A(H5N1) in Hong Kong - Update 8"
+  },
+  {
+   "UrlName": "1998_01_19-en",
+   "PublicationDateAndTime": "1998-01-19T00:00:00Z",
+   "Title": "1998 - Influenza A(H5N1) in Hong Kong - Update 7"
+  },
+  {
+   "UrlName": "1998_01_16-en",
+   "PublicationDateAndTime": "1998-01-16T00:00:00Z",
+   "Title": "1998 - Rift Valley Fever in Kenya and Somalia - Update 2"
+  },
+  {
+   "UrlName": "1998_01_15-en",
+   "PublicationDateAndTime": "1998-01-15T00:00:00Z",
+   "Title": "1998 - Influenza A(H5N1) in Hong Kong - Update 6"
+  },
+  {
+   "UrlName": "1998_01_14b-en",
+   "PublicationDateAndTime": "1998-01-14T00:00:00Z",
+   "Title": "1998 - Rift Valley fever in Kenya - Update"
+  },
+  {
+   "UrlName": "1998_01_14a-en",
+   "PublicationDateAndTime": "1998-01-14T00:00:00Z",
+   "Title": "1998 - Influenza A(H5N1) in Hong Kong - Update 5"
+  },
+  {
+   "UrlName": "1998_01_13-en",
+   "PublicationDateAndTime": "1998-01-13T00:00:00Z",
+   "Title": "1998 - Influenza A(H5N1) in Hong Kong - Update 4"
+  },
+  {
+   "UrlName": "1998_01_12b-en",
+   "PublicationDateAndTime": "1998-01-12T00:00:00Z",
+   "Title": "1998 - Influenza A(H5N1) in Hong Kong - Update 3"
+  },
+  {
+   "UrlName": "1998_01_12a-en",
+   "PublicationDateAndTime": "1998-01-12T00:00:00Z",
+   "Title": "1998 - Cholera in Chile"
+  },
+  {
+   "UrlName": "1998_01_09b-en",
+   "PublicationDateAndTime": "1998-01-09T00:00:00Z",
+   "Title": "1998 - Influenza A(H5N1) in Hong Kong - Update 2"
+  },
+  {
+   "UrlName": "1998_01_09a-en",
+   "PublicationDateAndTime": "1998-01-09T00:00:00Z",
+   "Title": "1998 - Health conditions for travellers to Saudi Arabia - Pilgrimage to Mecca (Hajj)"
+  },
+  {
+   "UrlName": "1998_01_09c-en",
+   "PublicationDateAndTime": "1998-01-09T00:00:00Z",
+   "Title": "1998 - Cholera in Africa"
+  },
+  {
+   "UrlName": "1998_01_07a-en",
+   "PublicationDateAndTime": "1998-01-07T00:00:00Z",
+   "Title": "1998 - Cholera in the United Republic of Tanzania (including Zanzibar)"
+  },
+  {
+   "UrlName": "1998_01_07b-en",
+   "PublicationDateAndTime": "1998-01-07T00:00:00Z",
+   "Title": "1998 - Influenza A(H5N1) in Hong Kong - Update"
+  },
+  {
+   "UrlName": "1998_01_06a-en",
+   "PublicationDateAndTime": "1998-01-06T00:00:00Z",
+   "Title": "1998 - Cholera outbreak in the Democratic Republic of Congo"
+  },
+  {
+   "UrlName": "1998_01_06b-en",
+   "PublicationDateAndTime": "1998-01-06T00:00:00Z",
+   "Title": "1998 - Rift Valley fever in Kenya"
+  },
+  {
+   "UrlName": "1998_01_05-en",
+   "PublicationDateAndTime": "1998-01-05T00:00:00Z",
+   "Title": "1998 - Influenza A(H5N1) in Hong Kong"
+  },
+  {
+   "UrlName": "1997_11_26a-en",
+   "PublicationDateAndTime": "1997-11-26T00:00:00Z",
+   "Title": "1997 - Cholera in Mozambique - Update 4"
+  },
+  {
+   "UrlName": "1997_11_26b-en",
+   "PublicationDateAndTime": "1997-11-26T00:00:00Z",
+   "Title": "1997 - Cholera in Djibouti - Update"
+  },
+  {
+   "UrlName": "1997_11_21a-en",
+   "PublicationDateAndTime": "1997-11-21T00:00:00Z",
+   "Title": "1997 - Plague in Mozambique - Update"
+  },
+  {
+   "UrlName": "1997_11_21b-en",
+   "PublicationDateAndTime": "1997-11-21T00:00:00Z",
+   "Title": "1997 - Cholera in Djibouti"
+  },
+  {
+   "UrlName": "1997_11_19-en",
+   "PublicationDateAndTime": "1997-11-19T00:00:00Z",
+   "Title": "1997 - Cholera in Mozambique - Update 3"
+  },
+  {
+   "UrlName": "1997_11_14a-en",
+   "PublicationDateAndTime": "1997-11-14T00:00:00Z",
+   "Title": "1997 - Cholera in Mozambique - Update 2"
+  },
+  {
+   "UrlName": "1997_11_14b-en",
+   "PublicationDateAndTime": "1997-11-14T00:00:00Z",
+   "Title": "1997 - Monkeypox in the Democratic Republic of the Congo (former Zaire) - Update"
+  },
+  {
+   "UrlName": "1997_10_31-en",
+   "PublicationDateAndTime": "1997-10-31T00:00:00Z",
+   "Title": "1997 - Absence of Lassa fever in Ghana"
+  },
+  {
+   "UrlName": "1997_10_30-en",
+   "PublicationDateAndTime": "1997-10-30T00:00:00Z",
+   "Title": "1997 - Plague in Malawi"
+  },
+  {
+   "UrlName": "1997_10_28b-en",
+   "PublicationDateAndTime": "1997-10-28T00:00:00Z",
+   "Title": "1997 - Cholera in Kenya"
+  },
+  {
+   "UrlName": "1997_10_28a-en",
+   "PublicationDateAndTime": "1997-10-28T00:00:00Z",
+   "Title": "1997 - Cholera in Mozambique - Update"
+  },
+  {
+   "UrlName": "1997_10_27-en",
+   "PublicationDateAndTime": "1997-10-27T00:00:00Z",
+   "Title": "1997 - Leptospirosis in India"
+  },
+  {
+   "UrlName": "1997_10_10-en",
+   "PublicationDateAndTime": "1997-10-10T00:00:00Z",
+   "Title": "1997 - Encephalitis in Nepal - Update"
+  },
+  {
+   "UrlName": "1997_10_02a-en",
+   "PublicationDateAndTime": "1997-10-02T00:00:00Z",
+   "Title": "1997 - Transmissible spongiform encephalopathies (TSEs)"
+  },
+  {
+   "UrlName": "1997_10_02b-en",
+   "PublicationDateAndTime": "1997-10-02T00:00:00Z",
+   "Title": "1997 - Hantavirus Pulmonary Syndrome in the Americas"
+  },
+  {
+   "UrlName": "1997_09_22-en",
+   "PublicationDateAndTime": "1997-09-22T00:00:00Z",
+   "Title": "1997 - Cholera in Kenya"
+  },
+  {
+   "UrlName": "1997_09_02b-en",
+   "PublicationDateAndTime": "1997-09-02T00:00:00Z",
+   "Title": "1997 - Cholera in Mozambique"
+  },
+  {
+   "UrlName": "1997_09_02a-en",
+   "PublicationDateAndTime": "1997-09-02T00:00:00Z",
+   "Title": "1997 - Meningitis in Zimbabwe"
+  },
+  {
+   "UrlName": "1997_09_02c-en",
+   "PublicationDateAndTime": "1997-09-02T00:00:00Z",
+   "Title": "1997 - Encephalitis in Nepal"
+  },
+  {
+   "UrlName": "1997_08_11-en",
+   "PublicationDateAndTime": "1997-08-11T00:00:00Z",
+   "Title": "Yellow fever - Liberia"
+  },
+  {
+   "UrlName": "1997_08_08-en",
+   "PublicationDateAndTime": "1997-08-08T00:00:00Z",
+   "Title": "1997 - Plague in Mozambique"
+  },
+  {
+   "UrlName": "1997_07_31b-en",
+   "PublicationDateAndTime": "1997-07-31T00:00:00Z",
+   "Title": "1997 - Monkeypox in the Democratic Republic of the Congo (former Zaire)"
+  },
+  {
+   "UrlName": "1997_07_31a-en",
+   "PublicationDateAndTime": "1997-07-31T00:00:00Z",
+   "Title": "1997 - Dengue outbreak in Malaysia"
+  },
+  {
+   "UrlName": "1997_07_30-en",
+   "PublicationDateAndTime": "1997-07-30T00:00:00Z",
+   "Title": "1997 - Cholera in Central African Republic"
+  },
+  {
+   "UrlName": "1997_07_07-en",
+   "PublicationDateAndTime": "1997-07-07T00:00:00Z",
+   "Title": "1997 - Viral meningitis in Gaza"
+  },
+  {
+   "UrlName": "1997_07_03-en",
+   "PublicationDateAndTime": "1997-07-03T00:00:00Z",
+   "Title": "1997 - Fatal myocarditis in Malaysia - Update 4"
+  },
+  {
+   "UrlName": "1997_06_26-en",
+   "PublicationDateAndTime": "1997-06-26T00:00:00Z",
+   "Title": "1997 - Fatal myocarditis in Malaysia - Update 3"
+  },
+  {
+   "UrlName": "1997_06_19a-en",
+   "PublicationDateAndTime": "1997-06-19T00:00:00Z",
+   "Title": "1997 - Fatal myocarditis in Malaysia - Update 2"
+  },
+  {
+   "UrlName": "1997_06_19b-en",
+   "PublicationDateAndTime": "1997-06-19T00:00:00Z",
+   "Title": "1997 - Vancomycin resistant Staphylococcus aureus"
+  },
+  {
+   "UrlName": "1997_06_18-en",
+   "PublicationDateAndTime": "1997-06-18T00:00:00Z",
+   "Title": "1997 - Dengue in Cuba"
+  },
+  {
+   "UrlName": "1997_06_10-en",
+   "PublicationDateAndTime": "1997-06-10T00:00:00Z",
+   "Title": "1997 - Fatal myocarditis in Malaysia - Update"
+  },
+  {
+   "UrlName": "1997_06_06-en",
+   "PublicationDateAndTime": "1997-06-06T00:00:00Z",
+   "Title": "1997 - Fatal myocarditis in Malaysia"
+  },
+  {
+   "UrlName": "1997_06_05-en",
+   "PublicationDateAndTime": "1997-06-05T00:00:00Z",
+   "Title": "1997 - Anthrax in Ghana"
+  },
+  {
+   "UrlName": "1997_06_04-en",
+   "PublicationDateAndTime": "1997-06-04T00:00:00Z",
+   "Title": "1997 - Cholera in Somalia"
+  },
+  {
+   "UrlName": "1997_05_22-en",
+   "PublicationDateAndTime": "1997-05-22T00:00:00Z",
+   "Title": "1997 - Lassa fever in Sierra Leone - Update 2"
+  },
+  {
+   "UrlName": "1997_05_20-en",
+   "PublicationDateAndTime": "1997-05-20T00:00:00Z",
+   "Title": "1997 - International Travel and Health"
+  },
+  {
+   "UrlName": "1997_05_09-en",
+   "PublicationDateAndTime": "1997-05-09T00:00:00Z",
+   "Title": "1997 - Cholera in Somalia - Update"
+  },
+  {
+   "UrlName": "1997_05_06a-en",
+   "PublicationDateAndTime": "1997-05-06T00:00:00Z",
+   "Title": "1997 - Rabies post-exposure treatment"
+  },
+  {
+   "UrlName": "1997_05_06c-en",
+   "PublicationDateAndTime": "1997-05-06T00:00:00Z",
+   "Title": "1997 - Louse-borne typhus in Burundi"
+  },
+  {
+   "UrlName": "1997_05_06b-en",
+   "PublicationDateAndTime": "1997-05-06T00:00:00Z",
+   "Title": "1997 - Cholera in Tanzania"
+  },
+  {
+   "UrlName": "1997_05_01-en",
+   "PublicationDateAndTime": "1997-05-01T00:00:00Z",
+   "Title": "1997 - Lassa fever in Sierra Leone - Update"
+  },
+  {
+   "UrlName": "1997_04_24b-en",
+   "PublicationDateAndTime": "1997-04-24T00:00:00Z",
+   "Title": "1997 - Monkeypox"
+  },
+  {
+   "UrlName": "1997_04_24a-en",
+   "PublicationDateAndTime": "1997-04-24T00:00:00Z",
+   "Title": "1997 - Surveillance Standards"
+  },
+  {
+   "UrlName": "1997_04_15b-en",
+   "PublicationDateAndTime": "1997-04-15T00:00:00Z",
+   "Title": "1997 - Cholera in Zaire"
+  },
+  {
+   "UrlName": "1997_04_15a-en",
+   "PublicationDateAndTime": "1997-04-15T00:00:00Z",
+   "Title": "1997 - Cholera in Somalia"
+  },
+  {
+   "UrlName": "1997_04_14-en",
+   "PublicationDateAndTime": "1997-04-14T00:00:00Z",
+   "Title": "1997 - Monkeypox changes its pattern of human infection"
+  },
+  {
+   "UrlName": "1997_04_11-en",
+   "PublicationDateAndTime": "1997-04-11T00:00:00Z",
+   "Title": "1997 - Meningitis in West Africa"
+  },
+  {
+   "UrlName": "1997_03_28-en",
+   "PublicationDateAndTime": "1997-03-28T00:00:00Z",
+   "Title": "1997 - Medical Impact of Use of Antimicrobial drugs in Food Animals"
+  },
+  {
+   "UrlName": "1997_03_27-en",
+   "PublicationDateAndTime": "1997-03-27T00:00:00Z",
+   "Title": "1997 - Meningitis in West Africa"
+  },
+  {
+   "UrlName": "1997_03_21a-en",
+   "PublicationDateAndTime": "1997-03-21T00:00:00Z",
+   "Title": "1997 - Meningitis in Ghana - Update"
+  },
+  {
+   "UrlName": "1997_03_21c-en",
+   "PublicationDateAndTime": "1997-03-21T00:00:00Z",
+   "Title": "1997 - Monkeypox in the Democratic Republic of the Congo (former Zaire)"
+  },
+  {
+   "UrlName": "1997_03_21b-en",
+   "PublicationDateAndTime": "1997-03-21T00:00:00Z",
+   "Title": "1997 - Lassa fever in Sierra Leone"
+  },
+  {
+   "UrlName": "1997_03_12-en",
+   "PublicationDateAndTime": "1997-03-12T00:00:00Z",
+   "Title": "1997 - O'nyong-nyong (ONN) fever in Uganda"
+  },
+  {
+   "UrlName": "1997_03_11-en",
+   "PublicationDateAndTime": "1997-03-11T00:00:00Z",
+   "Title": "1997 - Yellow Fever in Bolivia"
+  },
+  {
+   "UrlName": "1997_03_06-en",
+   "PublicationDateAndTime": "1997-03-06T00:00:00Z",
+   "Title": "1997 - Meningitis in Ghana"
+  },
+  {
+   "UrlName": "1997_03_02-en",
+   "PublicationDateAndTime": "1997-03-02T00:00:00Z",
+   "Title": "1997 - Ebola haemorrhagic fever in Gabon (new outbreak) - Update 16"
+  },
+  {
+   "UrlName": "1997_02_28a-en",
+   "PublicationDateAndTime": "1997-02-28T00:00:00Z",
+   "Title": "1997 - Dengue fever in the Cook Islands"
+  },
+  {
+   "UrlName": "1997_02_28b-en",
+   "PublicationDateAndTime": "1997-02-28T00:00:00Z",
+   "Title": "1997 - Typhoid fever in Tadjikistan"
+  },
+  {
+   "UrlName": "1997_02_28c-en",
+   "PublicationDateAndTime": "1997-02-28T00:00:00Z",
+   "Title": "1997 - Meningococcal disease in Spain"
+  },
+  {
+   "UrlName": "1997_02_20-en",
+   "PublicationDateAndTime": "1997-02-20T00:00:00Z",
+   "Title": "1997 - Influenza vaccine for 1997-1998 season"
+  },
+  {
+   "UrlName": "1997_02_07c-en",
+   "PublicationDateAndTime": "1997-02-07T00:00:00Z",
+   "Title": "1997 - Meningitis outbreak in Togo - Update 2"
+  },
+  {
+   "UrlName": "1997_02_07b-en",
+   "PublicationDateAndTime": "1997-02-07T00:00:00Z",
+   "Title": "1997 - Bubonic plague in Zambia"
+  },
+  {
+   "UrlName": "1997_02_07a-en",
+   "PublicationDateAndTime": "1997-02-07T00:00:00Z",
+   "Title": "1997 - Ebola haemorrhagic fever in Gabon (new outbreak) - Update 15"
+  },
+  {
+   "UrlName": "1997_01_31a-en",
+   "PublicationDateAndTime": "1997-01-31T00:00:00Z",
+   "Title": "1997 - Meningitis in West Africa"
+  },
+  {
+   "UrlName": "1997_01_31b-en",
+   "PublicationDateAndTime": "1997-01-31T00:00:00Z",
+   "Title": "1997 - Bubonic Plague in Zambia"
+  },
+  {
+   "UrlName": "1997_01_27-en",
+   "PublicationDateAndTime": "1997-01-27T00:00:00Z",
+   "Title": "1997 - Meningitis outbreak in Togo - Update"
+  },
+  {
+   "UrlName": "1997_01_24-en",
+   "PublicationDateAndTime": "1997-01-24T00:00:00Z",
+   "Title": "1997 - Meningitis outbreak in Togo"
+  },
+  {
+   "UrlName": "1997_01_22-en",
+   "PublicationDateAndTime": "1997-01-22T00:00:00Z",
+   "Title": "1997 - Cholera in Bolivia"
+  },
+  {
+   "UrlName": "1997_01_21-en",
+   "PublicationDateAndTime": "1997-01-21T00:00:00Z",
+   "Title": "1997 - Ebola haemorrhagic fever in Gabon (new outbreak) - Update 14"
+  },
+  {
+   "UrlName": "1997_01_20-en",
+   "PublicationDateAndTime": "1997-01-20T00:00:00Z",
+   "Title": "1997 - Health situation in Rwandan refugee camp in Zaire"
+  },
+  {
+   "UrlName": "1997_01_17b-en",
+   "PublicationDateAndTime": "1997-01-17T00:00:00Z",
+   "Title": "1997 - Cholera in Burundi - Update"
+  },
+  {
+   "UrlName": "1997_01_17a-en",
+   "PublicationDateAndTime": "1997-01-17T00:00:00Z",
+   "Title": "1997 - Measles in Guadeloupe"
+  },
+  {
+   "UrlName": "1997_01_16-en",
+   "PublicationDateAndTime": "1997-01-16T00:00:00Z",
+   "Title": "1997 - Ebola haemorrhagic fever in Gabon (new outbreak) - Update 13"
+  },
+  {
+   "UrlName": "1997_01_09a-en",
+   "PublicationDateAndTime": "1997-01-09T00:00:00Z",
+   "Title": "1997 - Cholera in Burundi"
+  },
+  {
+   "UrlName": "1997_01_09b-en",
+   "PublicationDateAndTime": "1997-01-08T00:00:00Z",
+   "Title": "1997 - Ebola haemorrhagic fever in Gabon (new outbreak) - Update 12"
+  },
+  {
+   "UrlName": "1997_01_08-en",
+   "PublicationDateAndTime": "1997-01-08T00:00:00Z",
+   "Title": "1997 - Ebola haemorrhagic fever in Gabon (new outbreak) - Update 11"
+  },
+  {
+   "UrlName": "1997_01_02-en",
+   "PublicationDateAndTime": "1997-01-02T00:00:00Z",
+   "Title": "1997 - Ebola haemorrhagic fever in Gabon (new outbreak) - Update 10"
+  },
+  {
+   "UrlName": "1996_12_24-en",
+   "PublicationDateAndTime": "1996-12-24T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in Gabon (new outbreak) - Update 9"
+  },
+  {
+   "UrlName": "1996_12_20-en",
+   "PublicationDateAndTime": "1996-12-20T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in Gabon (new outbreak) - Update 8"
+  },
+  {
+   "UrlName": "1996_12_13b-en",
+   "PublicationDateAndTime": "1996-12-13T00:00:00Z",
+   "Title": "1996 - E.coli O157 infection in UK"
+  },
+  {
+   "UrlName": "1996_12_13a-en",
+   "PublicationDateAndTime": "1996-12-13T00:00:00Z",
+   "Title": "1996 - Cholera in Rwanda and Zaire"
+  },
+  {
+   "UrlName": "1996_12_06b-en",
+   "PublicationDateAndTime": "1996-12-06T00:00:00Z",
+   "Title": "1996 - Yellow fever in Ghana - Update"
+  },
+  {
+   "UrlName": "1996_12_06a-en",
+   "PublicationDateAndTime": "1996-12-06T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in Gabon (new outbreak) - Update 7"
+  }
+ ]
+}

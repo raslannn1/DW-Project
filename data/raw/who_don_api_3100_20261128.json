@@ -1,0 +1,505 @@
+{
+ "@odata.context": "http://www.who.int/api/news/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "value": [
+  {
+   "UrlName": "1996_12_06c-en",
+   "PublicationDateAndTime": "1996-12-06T00:00:00Z",
+   "Title": "1996 - Cholera in refugees: Kigoma, Tanzania"
+  },
+  {
+   "UrlName": "1996_12_05-en",
+   "PublicationDateAndTime": "1996-12-05T00:00:00Z",
+   "Title": "1996 - Yellow Fever in Ghana"
+  },
+  {
+   "UrlName": "1996_12_03-en",
+   "PublicationDateAndTime": "1996-12-03T00:00:00Z",
+   "Title": "1996 - Health conditions for travellers to Saudi Arabia - Pilgrimage to Mecca (Hajj)"
+  },
+  {
+   "UrlName": "1996_11_28c-en",
+   "PublicationDateAndTime": "1996-11-28T00:00:00Z",
+   "Title": "1996 - Rwanda repatriation movement"
+  },
+  {
+   "UrlName": "1996_11_28a-en",
+   "PublicationDateAndTime": "1996-11-28T00:00:00Z",
+   "Title": "1996 - Dengue/dengue haemorrhagic fever in India - Update 4"
+  },
+  {
+   "UrlName": "1996_11_28b-en",
+   "PublicationDateAndTime": "1996-11-28T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in South Africa - Update 2"
+  },
+  {
+   "UrlName": "1996_11_25-en",
+   "PublicationDateAndTime": "1996-11-25T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in Gabon (new outbreak) - Update 6"
+  },
+  {
+   "UrlName": "1996_11_22-en",
+   "PublicationDateAndTime": "1996-11-22T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in South Africa - Update"
+  },
+  {
+   "UrlName": "1996_11_20-en",
+   "PublicationDateAndTime": "1996-11-20T00:00:00Z",
+   "Title": "1996 - Dengue/dengue haemorrhagic fever in India - Update 3"
+  },
+  {
+   "UrlName": "1996_11_19-en",
+   "PublicationDateAndTime": "1996-11-19T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in Gabon (new outbreak) - Update 5"
+  },
+  {
+   "UrlName": "1996_11_18-en",
+   "PublicationDateAndTime": "1996-11-18T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in South Africa"
+  },
+  {
+   "UrlName": "1996_11_15b-en",
+   "PublicationDateAndTime": "1996-11-15T00:00:00Z",
+   "Title": "1996 - Cholera in Zaire (new outbreak)"
+  },
+  {
+   "UrlName": "1996_11_15a-en",
+   "PublicationDateAndTime": "1996-11-15T00:00:00Z",
+   "Title": "1996 - Dengue/dengue haemorrhagic fever in India - Update 2"
+  },
+  {
+   "UrlName": "1996_11_12a-en",
+   "PublicationDateAndTime": "1996-11-12T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in Gabon (new outbreak) - Update 4"
+  },
+  {
+   "UrlName": "1996_11_12b-en",
+   "PublicationDateAndTime": "1996-11-12T00:00:00Z",
+   "Title": "1996 - Dengue haemorrhagic fever in India"
+  },
+  {
+   "UrlName": "1996_11_05-en",
+   "PublicationDateAndTime": "1996-11-05T00:00:00Z",
+   "Title": "1996 - Crimean-Congo Haemorrhagic Fever in South Africa"
+  },
+  {
+   "UrlName": "1996_11_01-en",
+   "PublicationDateAndTime": "1996-11-01T00:00:00Z",
+   "Title": "1996 - Yellow fever in Benin - Update"
+  },
+  {
+   "UrlName": "1996_10_31b-en",
+   "PublicationDateAndTime": "1996-10-31T00:00:00Z",
+   "Title": "1996 - Yellow fever in travellers"
+  },
+  {
+   "UrlName": "1996_10_31a-en",
+   "PublicationDateAndTime": "1996-10-31T00:00:00Z",
+   "Title": "1996 - Dengue/dengue haemorrhagic fever in India - Update"
+  },
+  {
+   "UrlName": "1996_10_24-en",
+   "PublicationDateAndTime": "1996-10-24T00:00:00Z",
+   "Title": "1996 - Dengue/dengue haemorrhagic fever in India - Update"
+  },
+  {
+   "UrlName": "1996_10_21-en",
+   "PublicationDateAndTime": "1996-10-21T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in Gabon (new outbreak) - Update 3"
+  },
+  {
+   "UrlName": "1996_10_18-en",
+   "PublicationDateAndTime": "1996-10-18T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in Gabon (new outbreak) - Update 2"
+  },
+  {
+   "UrlName": "1996_10_17b-en",
+   "PublicationDateAndTime": "1996-10-17T00:00:00Z",
+   "Title": "1996 - Cholera in Africa"
+  },
+  {
+   "UrlName": "1996_10_17a-en",
+   "PublicationDateAndTime": "1996-10-17T00:00:00Z",
+   "Title": "1996 - Dengue/dengue haemorrhagic fever in India"
+  },
+  {
+   "UrlName": "1996_10_15b-en",
+   "PublicationDateAndTime": "1996-10-15T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in Gabon (new outbreak) - Update"
+  },
+  {
+   "UrlName": "1996_10_15a-en",
+   "PublicationDateAndTime": "1996-10-15T00:00:00Z",
+   "Title": "1996 - Outbreak of viral meningitis in Romania"
+  },
+  {
+   "UrlName": "1996_10_14-en",
+   "PublicationDateAndTime": "1996-10-14T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in Gabon (new outbreak)"
+  },
+  {
+   "UrlName": "1996_10_04-en",
+   "PublicationDateAndTime": "1996-10-04T00:00:00Z",
+   "Title": "1996 - Japanese encephalitis in Nepal"
+  },
+  {
+   "UrlName": "1996_10_02-en",
+   "PublicationDateAndTime": "1996-10-02T00:00:00Z",
+   "Title": "1996 - Yellow Fever in Benin"
+  },
+  {
+   "UrlName": "1996_09_24-en",
+   "PublicationDateAndTime": "1996-09-24T00:00:00Z",
+   "Title": "1996 - Viral meningitis in Romania - Update 3"
+  },
+  {
+   "UrlName": "1996_09_18-en",
+   "PublicationDateAndTime": "1996-09-18T00:00:00Z",
+   "Title": "1996 - Polio outbreak in Albania"
+  },
+  {
+   "UrlName": "1996_09_12-en",
+   "PublicationDateAndTime": "1996-09-12T00:00:00Z",
+   "Title": "1996 - Cholera in the Philipines (new outbreak)"
+  },
+  {
+   "UrlName": "1996_09_09-en",
+   "PublicationDateAndTime": "1996-09-09T00:00:00Z",
+   "Title": "1996 - Viral Meningitis in Romania - Update 2"
+  },
+  {
+   "UrlName": "1996_09_03-en",
+   "PublicationDateAndTime": "1996-09-03T00:00:00Z",
+   "Title": "1996 - Viral Meningitis in Romania - Update"
+  },
+  {
+   "UrlName": "1996_09_02b-en",
+   "PublicationDateAndTime": "1996-09-02T00:00:00Z",
+   "Title": "1996 - Meningitis in Uganda"
+  },
+  {
+   "UrlName": "1996_09_02a-en",
+   "PublicationDateAndTime": "1996-09-02T00:00:00Z",
+   "Title": "1996 - Viral Meningitis in Romania - Suspected"
+  },
+  {
+   "UrlName": "1996_08_28-en",
+   "PublicationDateAndTime": "1996-08-28T00:00:00Z",
+   "Title": "1996 - Enterohaemorrhagic Escherichia coli in Japan - Update"
+  },
+  {
+   "UrlName": "1996_08_21b-en",
+   "PublicationDateAndTime": "1996-08-21T00:00:00Z",
+   "Title": "1996 - Viral meningitis in Cyprus - Update"
+  },
+  {
+   "UrlName": "1996_08_21a-en",
+   "PublicationDateAndTime": "1996-08-21T00:00:00Z",
+   "Title": "1996 - Cholera in Mongolia - Update 2"
+  },
+  {
+   "UrlName": "1996_08_14c-en",
+   "PublicationDateAndTime": "1996-08-14T00:00:00Z",
+   "Title": "1996 - Cholera in Mongolia - Update"
+  },
+  {
+   "UrlName": "1996_08_14a-en",
+   "PublicationDateAndTime": "1996-08-14T00:00:00Z",
+   "Title": "1996 - Cholera in Liberia"
+  },
+  {
+   "UrlName": "1996_08_14b-en",
+   "PublicationDateAndTime": "1996-08-14T00:00:00Z",
+   "Title": "1996 - Cerebrospinal meningitis in Mozambique - Update"
+  },
+  {
+   "UrlName": "1996_08_13a-en",
+   "PublicationDateAndTime": "1996-08-13T00:00:00Z",
+   "Title": "1996 - Dengue/dengue haemorrhagic fever in Venezuela"
+  },
+  {
+   "UrlName": "1996_08_13b-en",
+   "PublicationDateAndTime": "1996-08-13T00:00:00Z",
+   "Title": "1996 - Cholera in Mongolia"
+  },
+  {
+   "UrlName": "1996_08_12c-en",
+   "PublicationDateAndTime": "1996-08-12T00:00:00Z",
+   "Title": "1996 - Influenza and malaria in Ghana"
+  },
+  {
+   "UrlName": "1996_08_12b-en",
+   "PublicationDateAndTime": "1996-08-12T00:00:00Z",
+   "Title": "1996 - Viral meningitis in Cyprus"
+  },
+  {
+   "UrlName": "1996_08_12a-en",
+   "PublicationDateAndTime": "1996-08-12T00:00:00Z",
+   "Title": "1996 - Outbreak of food-borne intoxication in India"
+  },
+  {
+   "UrlName": "1996_08_06a-en",
+   "PublicationDateAndTime": "1996-08-06T00:00:00Z",
+   "Title": "1996 - Typhoid fever in Tajikistan - Update"
+  },
+  {
+   "UrlName": "1996_08_06b-en",
+   "PublicationDateAndTime": "1996-08-06T00:00:00Z",
+   "Title": "1996 - Venezuelan Equine Encephalitis in Mexico"
+  },
+  {
+   "UrlName": "1996_08_02-en",
+   "PublicationDateAndTime": "1996-08-02T00:00:00Z",
+   "Title": "1996 - Typhoid fever in Tajikistan"
+  },
+  {
+   "UrlName": "1996_07_30a-en",
+   "PublicationDateAndTime": "1996-07-30T00:00:00Z",
+   "Title": "1996 - Lassa fever in Sierra Leone - Update 3"
+  },
+  {
+   "UrlName": "1996_07_30b-en",
+   "PublicationDateAndTime": "1996-07-30T00:00:00Z",
+   "Title": "1996 - Cerebrospinal meningitis in Angola"
+  },
+  {
+   "UrlName": "1996_07_26-en",
+   "PublicationDateAndTime": "1996-07-26T00:00:00Z",
+   "Title": "1996 - Enterohaemorrhagic Escherichia Coli in Japan"
+  },
+  {
+   "UrlName": "1996_07_19c-en",
+   "PublicationDateAndTime": "1996-07-19T00:00:00Z",
+   "Title": "1996 - Cholera in Nigeria - Update 4"
+  },
+  {
+   "UrlName": "1996_07_19b-en",
+   "PublicationDateAndTime": "1996-07-19T00:00:00Z",
+   "Title": "1996 - Cholera in Chad - Update"
+  },
+  {
+   "UrlName": "1996_07_19a-en",
+   "PublicationDateAndTime": "1996-07-19T00:00:00Z",
+   "Title": "1996 - Diphtheria in Laos and Thailand"
+  },
+  {
+   "UrlName": "1996_07_18-en",
+   "PublicationDateAndTime": "1996-07-18T00:00:00Z",
+   "Title": "1996 - Dengue/dengue haemorrhagic fever in the Philippines and Malaysia"
+  },
+  {
+   "UrlName": "1996_07_11-en",
+   "PublicationDateAndTime": "1996-07-11T00:00:00Z",
+   "Title": "1996 - Cerebrospinal meningitis in Mozambique"
+  },
+  {
+   "UrlName": "1996_07_05b-en",
+   "PublicationDateAndTime": "1996-07-05T00:00:00Z",
+   "Title": "1996 - Cholera in Zaire - Update"
+  },
+  {
+   "UrlName": "1996_07_05-en",
+   "PublicationDateAndTime": "1996-07-05T00:00:00Z",
+   "Title": "1996 - Cholera in Chad"
+  },
+  {
+   "UrlName": "1996_06_14b-en",
+   "PublicationDateAndTime": "1996-06-14T00:00:00Z",
+   "Title": "1996 - Dengue/dengue haemorrhagic fever in Malaysia and Indonesia"
+  },
+  {
+   "UrlName": "1996_06_14c-en",
+   "PublicationDateAndTime": "1996-06-14T00:00:00Z",
+   "Title": "1996 - Cholera in the Philippines"
+  },
+  {
+   "UrlName": "1996_06_14d-en",
+   "PublicationDateAndTime": "1996-06-14T00:00:00Z",
+   "Title": "1996 - Cholera in Malaysia"
+  },
+  {
+   "UrlName": "1996_06_14a-en",
+   "PublicationDateAndTime": "1996-06-14T00:00:00Z",
+   "Title": "1996 - Lassa fever in Sierra Leone - Update 2"
+  },
+  {
+   "UrlName": "1996_06_03-en",
+   "PublicationDateAndTime": "1996-06-03T00:00:00Z",
+   "Title": "1996 - Meningococcal infection in the Balearic Isles (Spain) - Update"
+  },
+  {
+   "UrlName": "1996_05_31-en",
+   "PublicationDateAndTime": "1996-05-31T00:00:00Z",
+   "Title": "1996 - Meningococcal infection in Balearic Isles (Spain)"
+  },
+  {
+   "UrlName": "1996_05_28-en",
+   "PublicationDateAndTime": "1996-05-28T00:00:00Z",
+   "Title": "1996 - Lassa fever in Sierra Leone - Confirmed"
+  },
+  {
+   "UrlName": "1996_05_20-en",
+   "PublicationDateAndTime": "1996-05-20T00:00:00Z",
+   "Title": "1996 - Cholera in Malaysia"
+  },
+  {
+   "UrlName": "1996_05_15-en",
+   "PublicationDateAndTime": "1996-05-15T00:00:00Z",
+   "Title": "1996 - Lassa fever in Sierra Leone - Suspected"
+  },
+  {
+   "UrlName": "1996_05_03-en",
+   "PublicationDateAndTime": "1996-05-03T00:00:00Z",
+   "Title": "1996 - Meningococcal meningitis in Mali"
+  },
+  {
+   "UrlName": "1996_04_30-en",
+   "PublicationDateAndTime": "1996-04-30T00:00:00Z",
+   "Title": "1996 - Ebola-Reston Investigation, Philippines - Update"
+  },
+  {
+   "UrlName": "1996_04_26-en",
+   "PublicationDateAndTime": "1996-04-26T00:00:00Z",
+   "Title": "1996 - Cholera in Liberia"
+  },
+  {
+   "UrlName": "1996_04_26b-en",
+   "PublicationDateAndTime": "1996-04-26T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in Gabon - Update 3"
+  },
+  {
+   "UrlName": "1996_04_17-en",
+   "PublicationDateAndTime": "1996-04-17T00:00:00Z",
+   "Title": "1996 - Ebola-like Reston virus in monkeys"
+  },
+  {
+   "UrlName": "1996_04_11-en",
+   "PublicationDateAndTime": "1996-04-11T00:00:00Z",
+   "Title": "1996 - Buffalopox in India"
+  },
+  {
+   "UrlName": "1996_04_04b-en",
+   "PublicationDateAndTime": "1996-04-04T00:00:00Z",
+   "Title": "1996 - Cholera in Zaire"
+  },
+  {
+   "UrlName": "1996_04_04a-en",
+   "PublicationDateAndTime": "1996-04-04T00:00:00Z",
+   "Title": "1996 - Bovine Spongiform Encephalopathy (BSE) - Update"
+  },
+  {
+   "UrlName": "1996_03_28-en",
+   "PublicationDateAndTime": "1996-03-28T00:00:00Z",
+   "Title": "1996 - Bovine Spongiform Encephalopathy (BSE)"
+  },
+  {
+   "UrlName": "1996_03_27-en",
+   "PublicationDateAndTime": "1996-03-27T00:00:00Z",
+   "Title": "1996 - Cerebrospinal meningitis in Africa (summary) - Update 2"
+  },
+  {
+   "UrlName": "1996_03_21-en",
+   "PublicationDateAndTime": "1996-03-21T00:00:00Z",
+   "Title": "1996 - Creutzfeldt-Jakob Disease (CJD)"
+  },
+  {
+   "UrlName": "1996_03_19-en",
+   "PublicationDateAndTime": "1996-03-19T00:00:00Z",
+   "Title": "1996 - Cerebrospinal meningitis in Africa (summary) - Update"
+  },
+  {
+   "UrlName": "1996_03_15a-en",
+   "PublicationDateAndTime": "1996-03-15T00:00:00Z",
+   "Title": "1996 - Cholera in Nigeria - Update 3"
+  },
+  {
+   "UrlName": "1996_03_15b-en",
+   "PublicationDateAndTime": "1996-03-15T00:00:00Z",
+   "Title": "1996 - Cerebrospinal meningitis in Africa (summary)"
+  },
+  {
+   "UrlName": "1996_03_15c-en",
+   "PublicationDateAndTime": "1996-03-15T00:00:00Z",
+   "Title": "1996 - Cholera in Senegal"
+  },
+  {
+   "UrlName": "1996_03_12-en",
+   "PublicationDateAndTime": "1996-03-12T00:00:00Z",
+   "Title": "1996 - Cerebrospinal meningitis in Chad"
+  },
+  {
+   "UrlName": "1996_03_12b-en",
+   "PublicationDateAndTime": "1996-03-12T00:00:00Z",
+   "Title": "1996 - Cerebrospinal meningitis in Nigeria - Update 2"
+  },
+  {
+   "UrlName": "1996_03_07b-en",
+   "PublicationDateAndTime": "1996-03-07T00:00:00Z",
+   "Title": "1996 - Cerebrospinal meningitis in Nigeria - Update"
+  },
+  {
+   "UrlName": "1996_03_07a-en",
+   "PublicationDateAndTime": "1996-03-07T00:00:00Z",
+   "Title": "1996 - Cholera in Nigeria - Update 2"
+  },
+  {
+   "UrlName": "1996_03_06a-en",
+   "PublicationDateAndTime": "1996-03-06T00:00:00Z",
+   "Title": "1996 - Global Cholera Update 2"
+  },
+  {
+   "UrlName": "1996_03_06b-en",
+   "PublicationDateAndTime": "1996-03-06T00:00:00Z",
+   "Title": "1996 - Meningococcal meningitis in Nigeria"
+  },
+  {
+   "UrlName": "1996_03_06c-en",
+   "PublicationDateAndTime": "1996-03-06T00:00:00Z",
+   "Title": "1996 - Cholera in Nigeria - Update"
+  },
+  {
+   "UrlName": "1996_03_01c-en",
+   "PublicationDateAndTime": "1996-03-01T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in Gabon - Update 2"
+  },
+  {
+   "UrlName": "1996_03_01b-en",
+   "PublicationDateAndTime": "1996-03-01T00:00:00Z",
+   "Title": "1996 - Meningococcal meningitis in Nigeria"
+  },
+  {
+   "UrlName": "1996_03_01a-en",
+   "PublicationDateAndTime": "1996-03-01T00:00:00Z",
+   "Title": "1996 - Cholera in Nigeria"
+  },
+  {
+   "UrlName": "1996_02_29a-en",
+   "PublicationDateAndTime": "1996-02-29T00:00:00Z",
+   "Title": "1996 - Cholera in Ecuador"
+  },
+  {
+   "UrlName": "1996_02_29b-en",
+   "PublicationDateAndTime": "1996-02-29T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in Gabon - Update"
+  },
+  {
+   "UrlName": "1996_02_19b-en",
+   "PublicationDateAndTime": "1996-02-19T00:00:00Z",
+   "Title": "1996 - Ebola haemorrhagic fever in Gabon"
+  },
+  {
+   "UrlName": "1996_02_19a-en",
+   "PublicationDateAndTime": "1996-02-19T00:00:00Z",
+   "Title": "1996 - Cerebrospinal meningitis in Burkina Faso"
+  },
+  {
+   "UrlName": "1996_02_19c-en",
+   "PublicationDateAndTime": "1996-02-19T00:00:00Z",
+   "Title": "1996 - Cerebrospinal meningitis in Nigeria"
+  },
+  {
+   "UrlName": "1996_02_15-en",
+   "PublicationDateAndTime": "1996-02-15T00:00:00Z",
+   "Title": "1996 - Cholera in Africa"
+  }
+ ]
+}

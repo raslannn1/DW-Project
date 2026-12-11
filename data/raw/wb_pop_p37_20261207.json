@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 37,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1989",
+   "value": 11238562,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1988",
+   "value": 10861291,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1987",
+   "value": 10497858,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1986",
+   "value": 10139450,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1985",
+   "value": 9779120,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1984",
+   "value": 9425917,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1983",
+   "value": 9082983,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1982",
+   "value": 8751648,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1981",
+   "value": 8435607,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1980",
+   "value": 8133872,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1979",
+   "value": 7847207,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1978",
+   "value": 7576734,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1977",
+   "value": 7317829,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1976",
+   "value": 7074664,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1975",
+   "value": 6842947,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1974",
+   "value": 6613367,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1973",
+   "value": 6388528,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1972",
+   "value": 6174262,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1971",
+   "value": 5991102,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1970",
+   "value": 5852788,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1969",
+   "value": 5763685,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1968",
+   "value": 5702699,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1967",
+   "value": 5641807,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1966",
+   "value": 5581386,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1965",
+   "value": 5521981,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1964",
+   "value": 5464187,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1963",
+   "value": 5408320,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1962",
+   "value": 5354310,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1961",
+   "value": 5301583,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AO",
+    "value": "Angola"
+   },
+   "countryiso3code": "AGO",
+   "date": "1960",
+   "value": 5231654,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2025",
+   "value": 94209,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2024",
+   "value": 93772,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2023",
+   "value": 93316,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2022",
+   "value": 92840,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2021",
+   "value": 92349,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2020",
+   "value": 91846,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2019",
+   "value": 91364,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2018",
+   "value": 90926,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2017",
+   "value": 90468,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2016",
+   "value": 89969,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2015",
+   "value": 89409,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2014",
+   "value": 88765,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2013",
+   "value": 88064,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2012",
+   "value": 87260,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2011",
+   "value": 86332,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2010",
+   "value": 85320,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2009",
+   "value": 84173,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2008",
+   "value": 82912,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2007",
+   "value": 81704,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2006",
+   "value": 80604,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2005",
+   "value": 79611,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2004",
+   "value": 78719,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2003",
+   "value": 77884,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2002",
+   "value": 77032,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2001",
+   "value": 76069,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "2000",
+   "value": 74912,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1999",
+   "value": 73666,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1998",
+   "value": 72412,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1997",
+   "value": 71053,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1996",
+   "value": 69612,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1995",
+   "value": 68189,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1994",
+   "value": 66843,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1993",
+   "value": 65587,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1992",
+   "value": 64404,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1991",
+   "value": 63387,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1990",
+   "value": 63066,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1989",
+   "value": 63325,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1988",
+   "value": 63623,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1987",
+   "value": 63946,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1986",
+   "value": 64276,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1985",
+   "value": 64591,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1984",
+   "value": 64882,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1983",
+   "value": 64934,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1982",
+   "value": 64785,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1981",
+   "value": 64665,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1980",
+   "value": 64513,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1979",
+   "value": 64274,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1978",
+   "value": 64038,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1977",
+   "value": 63862,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1976",
+   "value": 63762,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1975",
+   "value": 63839,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1974",
+   "value": 64058,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1973",
+   "value": 64342,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1972",
+   "value": 64615,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1971",
+   "value": 64729,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1970",
+   "value": 64528,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1969",
+   "value": 63819,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1968",
+   "value": 62809,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1967",
+   "value": 61837,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1966",
+   "value": 60900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1965",
+   "value": 59970,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1964",
+   "value": 59020,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1963",
+   "value": 58138,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1962",
+   "value": 57336,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1961",
+   "value": 56540,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AG",
+    "value": "Antigua and Barbuda"
+   },
+   "countryiso3code": "ATG",
+   "date": "1960",
+   "value": 55603,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AR",
+    "value": "Argentina"
+   },
+   "countryiso3code": "ARG",
+   "date": "2025",
+   "value": 45851378,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AR",
+    "value": "Argentina"
+   },
+   "countryiso3code": "ARG",
+   "date": "2024",
+   "value": 45696159,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AR",
+    "value": "Argentina"
+   },
+   "countryiso3code": "ARG",
+   "date": "2023",
+   "value": 45538401,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AR",
+    "value": "Argentina"
+   },
+   "countryiso3code": "ARG",
+   "date": "2022",
+   "value": 45407904,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

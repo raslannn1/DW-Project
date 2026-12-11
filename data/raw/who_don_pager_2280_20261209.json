@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2004_02_11-en",
+   "PublicationDateAndTime": "2004-02-11T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 21:Global surveillance guidelines, Investigation of possible human-to-human transmission: data on second sister in family cluster in Viet Nam"
+  },
+  {
+   "UrlName": "2004_02_09-en",
+   "PublicationDateAndTime": "2004-02-09T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 20: Overview of the global situation: public health concerns, Situation (human) in Viet Nam"
+  },
+  {
+   "UrlName": "2004_02_06-en",
+   "PublicationDateAndTime": "2004-02-06T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 19: Investigation of possible human-to-human transmission in Viet Nam: new data are reassuring"
+  },
+  {
+   "UrlName": "2004_02_05-en",
+   "PublicationDateAndTime": "2004-02-05T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 18: FAO/OIE/WHO Technical Consultation on the Control of Avian Influenza,  Situation (human) in Thailand and Viet Nam"
+  },
+  {
+   "UrlName": "2004_02_04-en",
+   "PublicationDateAndTime": "2004-02-04T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 17: Situation (human) in Thailand and (poultry) in China, Indonesia and Worldwide"
+  },
+  {
+   "UrlName": "2004_02_03-en",
+   "PublicationDateAndTime": "2004-02-03T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 16: Situation in Viet Nam"
+  },
+  {
+   "UrlName": "2004_02_02-en",
+   "PublicationDateAndTime": "2004-02-02T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 15: Additional confirmed human case in Thailand; China announces suspected spread of infection in poultry; investigation of possible human-to-human transmission"
+  },
+  {
+   "UrlName": "2004_02_01-en",
+   "PublicationDateAndTime": "2004-02-01T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 14: Two additional human cases of H5N1 infection laboratory confirmed in Viet Nam,Investigation of a family cluster"
+  },
+  {
+   "UrlName": "2004_01_31-en",
+   "PublicationDateAndTime": "2004-01-31T00:00:00Z",
+   "Title": "New case of laboratory-confirmed SARS in Guangdong, China - update 5"
+  },
+  {
+   "UrlName": "2004_01_30-en",
+   "PublicationDateAndTime": "2004-01-30T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 13: China confirms spread of infection in poultry, Development of an H5N1 vaccine for humans: need for samples and viruses, Protection of workers involved in culling operations"
+  },
+  {
+   "UrlName": "2004_01_29-en",
+   "PublicationDateAndTime": "2004-01-29T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) in humans  - update 12: Prevention of further cases of H5N1 disease in humans,Investigation of the origins of the current outbreaks in poultry"
+  },
+  {
+   "UrlName": "2004_01_28-en",
+   "PublicationDateAndTime": "2004-01-28T00:00:00Z",
+   "Title": "Cholera in Chad, Mozambique and Zambia"
+  },
+  {
+   "UrlName": "2004_01_28a-en",
+   "PublicationDateAndTime": "2004-01-28T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) in humans  - update 11: Note to national authorities, Situation in Viet Nam, Rapid - and safe - culling of infected poultry: the first line of defence for protecting international public health"
+  },
+  {
+   "UrlName": "severe-acute-respiratory-syndrome-coronavirus---china",
+   "PublicationDateAndTime": "2004-01-27T11:00:00Z",
+   "Title": "Severe acute respiratory syndrome coronavirus - China"
+  },
+  {
+   "UrlName": "2004_01_27b-en",
+   "PublicationDateAndTime": "2004-01-27T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) in China - update 10"
+  },
+  {
+   "UrlName": "2004_01_27a-en",
+   "PublicationDateAndTime": "2004-01-27T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) in humans - update 9: Situation in Thailand, Overview of the current situation"
+  },
+  {
+   "UrlName": "2004_01_26-en",
+   "PublicationDateAndTime": "2004-01-26T00:00:00Z",
+   "Title": "Avian influenza A(H5N1)- update 8: Situation in Thailand, Advice to international travellers"
+  },
+  {
+   "UrlName": "2004_01_24-en",
+   "PublicationDateAndTime": "2004-01-24T00:00:00Z",
+   "Title": "Avian influenza A(H5N1)- update 7: Two further cases confirmed in Viet Nam, Overview of the current situation, Implications for food safety"
+  },
+  {
+   "UrlName": "2004_01_23-en",
+   "PublicationDateAndTime": "2004-01-23T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) in humans in Thailand - update 6"
+  },
+  {
+   "UrlName": "2004_01_22-en",
+   "PublicationDateAndTime": "2004-01-22T00:00:00Z",
+   "Title": "Avian influenza H5N1 infection in humans: urgent need to eliminate the animal reservoir - update 5"
+  },
+  {
+   "UrlName": "2004_01_21-en",
+   "PublicationDateAndTime": "2004-01-21T00:00:00Z",
+   "Title": "Human influenza A/H3N2 activity increases in many countries in central and eastern Europe - update 8"
+  },
+  {
+   "UrlName": "2004_01_20-en",
+   "PublicationDateAndTime": "2004-01-20T00:00:00Z",
+   "Title": "Development of a vaccine effective against avian influenza H5N1 infection in humans - update 4"
+  },
+  {
+   "UrlName": "2004_01_19-en",
+   "PublicationDateAndTime": "2004-01-19T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) in humans in Viet Nam - update 3"
+  },
+  {
+   "UrlName": "2004_01_16-en",
+   "PublicationDateAndTime": "2004-01-16T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) in humans in Viet Nam and in poultry in Asian countries - update 2"
+  },
+  {
+   "UrlName": "2004_01_14-en",
+   "PublicationDateAndTime": "2004-01-14T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) in humans in Viet Nam and poultry in Asia - update"
+  },
+  {
+   "UrlName": "2004DON132",
+   "PublicationDateAndTime": "2004-01-13T11:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Viet Nam"
+  },
+  {
+   "UrlName": "2004_01_13a-en",
+   "PublicationDateAndTime": "2004-01-13T00:00:00Z",
+   "Title": "Human influenza A(H3N2) activity remains widespread in many countries - update 7"
+  },
+  {
+   "UrlName": "2004_01_08-en",
+   "PublicationDateAndTime": "2004-01-08T00:00:00Z",
+   "Title": "Update 3: Announcement of suspected SARS case in southern China; Investigation of source of infection for confirmed case begins tomorrow"
+  },
+  {
+   "UrlName": "2004_01_07-en",
+   "PublicationDateAndTime": "2004-01-07T00:00:00Z",
+   "Title": "Human influenza activity still increasing in many countries and moving eastwards - update 6"
+  },
+  {
+   "UrlName": "2004_01_06-en",
+   "PublicationDateAndTime": "2004-01-06T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in the Republic of the Congo - update 6"
+  },
+  {
+   "UrlName": "2004_01_05-en",
+   "PublicationDateAndTime": "2004-01-05T00:00:00Z",
+   "Title": "Laboratory confirmation of a SARS case in southern China - update 2"
+  },
+  {
+   "UrlName": "2003_12_30-en",
+   "PublicationDateAndTime": "2003-12-30T00:00:00Z",
+   "Title": "Suspected Severe Acute Respiratory Syndrome (SARS) case in southern China - update"
+  },
+  {
+   "UrlName": "2003_12_28-en",
+   "PublicationDateAndTime": "2003-12-28T00:00:00Z",
+   "Title": "Suspected Severe Acute Respiratory Syndrome (SARS) case in southern China"
+  },
+  {
+   "UrlName": "2003_12_23-en",
+   "PublicationDateAndTime": "2003-12-23T00:00:00Z",
+   "Title": "Widespread human influenza activity persists in northern hemisphere - update 5"
+  },
+  {
+   "UrlName": "2003DON181",
+   "PublicationDateAndTime": "2003-12-17T11:00:00Z",
+   "Title": "Severe acute respiratory syndrome - China"
+  },
+  {
+   "UrlName": "2003_12_17c-en",
+   "PublicationDateAndTime": "2003-12-17T00:00:00Z",
+   "Title": "Cholera in Mali - update 2"
+  },
+  {
+   "UrlName": "2003_12_17a-en",
+   "PublicationDateAndTime": "2003-12-17T00:00:00Z",
+   "Title": "Human influenza activity further increases and spreads to more countries in northern hemisphere - update 4"
+  },
+  {
+   "UrlName": "2003_12_12-en",
+   "PublicationDateAndTime": "2003-12-12T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in the Republic of the Congo - update 5"
+  },
+  {
+   "UrlName": "2003DON180",
+   "PublicationDateAndTime": "2003-12-10T11:00:00Z",
+   "Title": "Influenza A (H9N2) virus - China"
+  },
+  {
+   "UrlName": "2003_12_10a-en",
+   "PublicationDateAndTime": "2003-12-10T00:00:00Z",
+   "Title": "Human influenza epidemic spreads to more countries in northern hemisphere - update 3"
+  }
+ ]
+}

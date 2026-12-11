@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 118,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "2007",
+   "value": 109880,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "2006",
+   "value": 110729,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "2005",
+   "value": 111412,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "2004",
+   "value": 111925,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "2003",
+   "value": 112285,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "2002",
+   "value": 112448,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "2001",
+   "value": 112365,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "2000",
+   "value": 112044,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1999",
+   "value": 111680,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1998",
+   "value": 111377,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1997",
+   "value": 111071,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1996",
+   "value": 110710,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1995",
+   "value": 110230,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1994",
+   "value": 109075,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1993",
+   "value": 107066,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1992",
+   "value": 104806,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1991",
+   "value": 102754,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1990",
+   "value": 100888,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1989",
+   "value": 99003,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1988",
+   "value": 97097,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1987",
+   "value": 94844,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1986",
+   "value": 92266,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1985",
+   "value": 89707,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1984",
+   "value": 87176,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1983",
+   "value": 84680,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1982",
+   "value": 82219,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1981",
+   "value": 79794,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1980",
+   "value": 77407,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1979",
+   "value": 75054,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1978",
+   "value": 72754,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1977",
+   "value": 70753,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1976",
+   "value": 69049,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1975",
+   "value": 67428,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1974",
+   "value": 65749,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1973",
+   "value": 63986,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1972",
+   "value": 62278,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1971",
+   "value": 60636,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1970",
+   "value": 58922,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1969",
+   "value": 57145,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1968",
+   "value": 55457,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1967",
+   "value": 53846,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1966",
+   "value": 52258,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1965",
+   "value": 50684,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1964",
+   "value": 49181,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1963",
+   "value": 47744,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1962",
+   "value": 46218,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1961",
+   "value": 44610,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "FM",
+    "value": "Micronesia, Fed. Sts."
+   },
+   "countryiso3code": "FSM",
+   "date": "1960",
+   "value": 43061,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2025",
+   "value": 2360527,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2024",
+   "value": 2402306,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2023",
+   "value": 2457783,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2022",
+   "value": 2528654,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2021",
+   "value": 2595809,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2020",
+   "value": 2635130,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2019",
+   "value": 2664224,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2018",
+   "value": 2707203,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2017",
+   "value": 2755189,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2016",
+   "value": 2803186,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2015",
+   "value": 2835978,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2014",
+   "value": 2857815,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2013",
+   "value": 2859558,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2012",
+   "value": 2860324,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2011",
+   "value": 2860699,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2010",
+   "value": 2862354,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2009",
+   "value": 2865213,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2008",
+   "value": 2868833,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2007",
+   "value": 2874299,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2006",
+   "value": 2880967,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2005",
+   "value": 2888985,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2004",
+   "value": 2896023,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2003",
+   "value": 2903198,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2002",
+   "value": 2911385,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2001",
+   "value": 2918135,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "2000",
+   "value": 2924668,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1999",
+   "value": 2930622,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1998",
+   "value": 2935227,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1997",
+   "value": 2936413,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1996",
+   "value": 2947293,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1995",
+   "value": 2953200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1994",
+   "value": 2966745,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1993",
+   "value": 2975966,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1992",
+   "value": 2980965,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1991",
+   "value": 2981566,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1990",
+   "value": 2977912,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1989",
+   "value": 2970039,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1988",
+   "value": 2948891,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1987",
+   "value": 2916306,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1986",
+   "value": 2883057,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1985",
+   "value": 2850787,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1984",
+   "value": 2820518,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1983",
+   "value": 2791207,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1982",
+   "value": 2763101,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1981",
+   "value": 2735987,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1980",
+   "value": 2708675,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1979",
+   "value": 2683035,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1978",
+   "value": 2656211,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1977",
+   "value": 2626298,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1976",
+   "value": 2596491,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1975",
+   "value": 2566998,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1974",
+   "value": 2538164,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

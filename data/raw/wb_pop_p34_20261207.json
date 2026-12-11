@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 34,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2025",
+   "value": 2349580,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2024",
+   "value": 2377128,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2023",
+   "value": 2411658,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2022",
+   "value": 2451636,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2021",
+   "value": 2489762,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2020",
+   "value": 2528480,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2019",
+   "value": 2567801,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2018",
+   "value": 2607733,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2017",
+   "value": 2648285,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2016",
+   "value": 2689469,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2015",
+   "value": 2731293,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2014",
+   "value": 2773767,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2013",
+   "value": 2816902,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2012",
+   "value": 2860708,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2011",
+   "value": 2905195,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2010",
+   "value": 2913021,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2009",
+   "value": 2927519,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2008",
+   "value": 2947314,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2007",
+   "value": 2970017,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2006",
+   "value": 2992547,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2005",
+   "value": 3011487,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2004",
+   "value": 3026939,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2003",
+   "value": 3039616,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2002",
+   "value": 3051010,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2001",
+   "value": 3060173,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "2000",
+   "value": 3089027,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1999",
+   "value": 3108778,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1998",
+   "value": 3128530,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1997",
+   "value": 3148281,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1996",
+   "value": 3168033,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1995",
+   "value": 3187784,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1994",
+   "value": 3207536,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1993",
+   "value": 3227287,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1992",
+   "value": 3247039,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1991",
+   "value": 3266790,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1990",
+   "value": 3286542,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1989",
+   "value": 3227943,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1988",
+   "value": 3142336,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1987",
+   "value": 3083605,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1986",
+   "value": 3022635,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1985",
+   "value": 2964762,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1984",
+   "value": 2904429,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1983",
+   "value": 2843960,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1982",
+   "value": 2784278,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1981",
+   "value": 2726056,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1980",
+   "value": 2671997,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1979",
+   "value": 2617832,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1978",
+   "value": 2566266,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1977",
+   "value": 2513546,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1976",
+   "value": 2458526,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1975",
+   "value": 2404831,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1974",
+   "value": 2350124,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1973",
+   "value": 2296752,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1972",
+   "value": 2243126,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1971",
+   "value": 2187853,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1970",
+   "value": 2135479,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1969",
+   "value": 2081695,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1968",
+   "value": 2022272,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1967",
+   "value": 1965598,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1966",
+   "value": 1914573,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1965",
+   "value": 1864791,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1964",
+   "value": 1814135,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1963",
+   "value": 1762621,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1962",
+   "value": 1711319,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1961",
+   "value": 1659800,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AL",
+    "value": "Albania"
+   },
+   "countryiso3code": "ALB",
+   "date": "1960",
+   "value": 1608800,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2025",
+   "value": 47435312,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2024",
+   "value": 46814308,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2023",
+   "value": 46164219,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2022",
+   "value": 45477389,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2021",
+   "value": 44761099,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2020",
+   "value": 44042091,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2019",
+   "value": 43294546,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2018",
+   "value": 42505035,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2017",
+   "value": 41689299,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2016",
+   "value": 40850721,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2015",
+   "value": 40019529,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2014",
+   "value": 39205031,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2013",
+   "value": 38414171,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2012",
+   "value": 37646166,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2011",
+   "value": 36903376,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2010",
+   "value": 36188236,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2009",
+   "value": 35490445,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2008",
+   "value": 34816961,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2007",
+   "value": 34189416,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2006",
+   "value": 33623506,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2005",
+   "value": 33109249,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2004",
+   "value": 32628286,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2003",
+   "value": 32175818,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2002",
+   "value": 31750835,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2001",
+   "value": 31331221,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "2000",
+   "value": 30903893,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1999",
+   "value": 30474354,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1998",
+   "value": 30054133,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1997",
+   "value": 29579301,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1996",
+   "value": 29033044,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1995",
+   "value": 28470191,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1994",
+   "value": 27887279,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1993",
+   "value": 27277048,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1992",
+   "value": 26628568,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

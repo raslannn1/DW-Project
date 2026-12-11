@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 10,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1983",
+   "value": 412072128,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1982",
+   "value": 410988238,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1981",
+   "value": 409724709,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1980",
+   "value": 407986180,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1979",
+   "value": 406112162,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1978",
+   "value": 404312949,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1977",
+   "value": 402445831,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1976",
+   "value": 400490355,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1975",
+   "value": 398397694,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1974",
+   "value": 396124649,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1973",
+   "value": 393739994,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1972",
+   "value": 391197266,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1971",
+   "value": 388553371,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1970",
+   "value": 386406167,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1969",
+   "value": 384226226,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1968",
+   "value": 381579577,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1967",
+   "value": 378902917,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1966",
+   "value": 376058575,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1965",
+   "value": 373129199,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1964",
+   "value": 370055037,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1963",
+   "value": 366840786,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1962",
+   "value": 363707978,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1961",
+   "value": 360681613,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EU",
+    "value": "European Union"
+   },
+   "countryiso3code": "EUU",
+   "date": "1960",
+   "value": 357710476,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2025",
+   "value": 1103451863,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2024",
+   "value": 1078261697,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2023",
+   "value": 1054625719,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2022",
+   "value": 1034802200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2021",
+   "value": 1015788062,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2020",
+   "value": 994374267,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2019",
+   "value": 972794447,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2018",
+   "value": 951258660,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2017",
+   "value": 930175697,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2016",
+   "value": 909627126,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2015",
+   "value": 889774290,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2014",
+   "value": 870593761,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2013",
+   "value": 851209143,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2012",
+   "value": 831491497,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2011",
+   "value": 812088085,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2010",
+   "value": 793226968,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2009",
+   "value": 774682166,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2008",
+   "value": 756539795,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2007",
+   "value": 739275518,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2006",
+   "value": 722467948,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2005",
+   "value": 705268238,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2004",
+   "value": 688401143,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2003",
+   "value": 672124700,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2002",
+   "value": 656429936,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2001",
+   "value": 641478494,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "2000",
+   "value": 627338622,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1999",
+   "value": 613451731,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1998",
+   "value": 599492953,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1997",
+   "value": 586321524,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1996",
+   "value": 574101965,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1995",
+   "value": 561901234,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1994",
+   "value": 548180007,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1993",
+   "value": 534035225,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1992",
+   "value": 520735050,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1991",
+   "value": 508039815,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1990",
+   "value": 496294136,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1989",
+   "value": 482951314,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1988",
+   "value": 471745149,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1987",
+   "value": 460879642,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1986",
+   "value": 449950638,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1985",
+   "value": 439132632,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1984",
+   "value": 428249922,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1983",
+   "value": 417733415,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1982",
+   "value": 407788630,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1981",
+   "value": 397776372,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1980",
+   "value": 388553854,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1979",
+   "value": 379594049,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1978",
+   "value": 369889461,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1977",
+   "value": 360679098,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1976",
+   "value": 352223458,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1975",
+   "value": 343881672,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1974",
+   "value": 335754320,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1973",
+   "value": 327837519,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1972",
+   "value": 320161154,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1971",
+   "value": 312806700,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1970",
+   "value": 305719594,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1969",
+   "value": 298844301,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1968",
+   "value": 292125717,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1967",
+   "value": 285589841,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1966",
+   "value": 279262068,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1965",
+   "value": 273082688,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1964",
+   "value": 267028698,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1963",
+   "value": 261131552,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1962",
+   "value": 255396951,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1961",
+   "value": 249865310,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "F2",
+    "value": "Fragility, Conflict, and Violence (FCV) situations"
+   },
+   "countryiso3code": "FCV",
+   "date": "1960",
+   "value": 244557541,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XE",
+    "value": "Heavily indebted poor countries (HIPC)"
+   },
+   "countryiso3code": "HPC",
+   "date": "2025",
+   "value": 965148593,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XE",
+    "value": "Heavily indebted poor countries (HIPC)"
+   },
+   "countryiso3code": "HPC",
+   "date": "2024",
+   "value": 940304348,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XE",
+    "value": "Heavily indebted poor countries (HIPC)"
+   },
+   "countryiso3code": "HPC",
+   "date": "2023",
+   "value": 916223767,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XE",
+    "value": "Heavily indebted poor countries (HIPC)"
+   },
+   "countryiso3code": "HPC",
+   "date": "2022",
+   "value": 892885172,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XE",
+    "value": "Heavily indebted poor countries (HIPC)"
+   },
+   "countryiso3code": "HPC",
+   "date": "2021",
+   "value": 869987833,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XE",
+    "value": "Heavily indebted poor countries (HIPC)"
+   },
+   "countryiso3code": "HPC",
+   "date": "2020",
+   "value": 846861642,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XE",
+    "value": "Heavily indebted poor countries (HIPC)"
+   },
+   "countryiso3code": "HPC",
+   "date": "2019",
+   "value": 823805910,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XE",
+    "value": "Heavily indebted poor countries (HIPC)"
+   },
+   "countryiso3code": "HPC",
+   "date": "2018",
+   "value": 801220102,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XE",
+    "value": "Heavily indebted poor countries (HIPC)"
+   },
+   "countryiso3code": "HPC",
+   "date": "2017",
+   "value": 778657210,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XE",
+    "value": "Heavily indebted poor countries (HIPC)"
+   },
+   "countryiso3code": "HPC",
+   "date": "2016",
+   "value": 756237630,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

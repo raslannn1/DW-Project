@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 130,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1995",
+   "value": 48176,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1994",
+   "value": 46730,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1993",
+   "value": 45952,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1992",
+   "value": 45181,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1991",
+   "value": 44393,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1990",
+   "value": 43342,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1989",
+   "value": 41303,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1988",
+   "value": 38519,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1987",
+   "value": 35736,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1986",
+   "value": 32980,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1985",
+   "value": 30258,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1984",
+   "value": 27575,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1983",
+   "value": 24936,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1982",
+   "value": 22350,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1981",
+   "value": 19826,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1980",
+   "value": 17625,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1979",
+   "value": 16488,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1978",
+   "value": 16130,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1977",
+   "value": 15787,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1976",
+   "value": 15438,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1975",
+   "value": 15065,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1974",
+   "value": 14655,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1973",
+   "value": 13880,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1972",
+   "value": 12636,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1971",
+   "value": 11271,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1970",
+   "value": 10170,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1969",
+   "value": 9989,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1968",
+   "value": 10468,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1967",
+   "value": 10749,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1966",
+   "value": 10612,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1965",
+   "value": 10264,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1964",
+   "value": 9925,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1963",
+   "value": 9595,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1962",
+   "value": 9280,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1961",
+   "value": 8995,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1960",
+   "value": 8736,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2025",
+   "value": 5610870,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2024",
+   "value": 5572279,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2023",
+   "value": 5519601,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2022",
+   "value": 5457127,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2021",
+   "value": 5408320,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2020",
+   "value": 5379475,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2019",
+   "value": 5347896,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2018",
+   "value": 5311916,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2017",
+   "value": 5276968,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2016",
+   "value": 5234519,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2015",
+   "value": 5188607,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2014",
+   "value": 5137232,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2013",
+   "value": 5079623,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2012",
+   "value": 5018573,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2011",
+   "value": 4953088,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2010",
+   "value": 4889252,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2009",
+   "value": 4828726,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2008",
+   "value": 4768212,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2007",
+   "value": 4709153,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2006",
+   "value": 4660677,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2005",
+   "value": 4623291,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2004",
+   "value": 4591910,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2003",
+   "value": 4564855,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2002",
+   "value": 4538159,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2001",
+   "value": 4513751,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "2000",
+   "value": 4490967,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1999",
+   "value": 4461913,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1998",
+   "value": 4431464,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1997",
+   "value": 4405157,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1996",
+   "value": 4381336,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1995",
+   "value": 4359184,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1994",
+   "value": 4336613,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1993",
+   "value": 4311991,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1992",
+   "value": 4286401,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1991",
+   "value": 4261732,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1990",
+   "value": 4241473,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1989",
+   "value": 4226901,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1988",
+   "value": 4209488,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1987",
+   "value": 4186905,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1986",
+   "value": 4167354,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1985",
+   "value": 4152516,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1984",
+   "value": 4140099,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1983",
+   "value": 4128432,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1982",
+   "value": 4114787,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1981",
+   "value": 4099702,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1980",
+   "value": 4085620,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1979",
+   "value": 4072517,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1978",
+   "value": 4058671,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1977",
+   "value": 4043205,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1976",
+   "value": 4026152,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1975",
+   "value": 4007313,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1974",
+   "value": 3985258,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1973",
+   "value": 3960612,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1972",
+   "value": 3933004,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1971",
+   "value": 3903039,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1970",
+   "value": 3875763,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1969",
+   "value": 3847707,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1968",
+   "value": 3816486,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1967",
+   "value": 3784539,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1966",
+   "value": 3753012,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1965",
+   "value": 3723168,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1964",
+   "value": 3694339,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1963",
+   "value": 3666537,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NO",
+    "value": "Norway"
+   },
+   "countryiso3code": "NOR",
+   "date": "1962",
+   "value": 3638918,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

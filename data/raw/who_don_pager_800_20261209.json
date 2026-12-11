@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "8-february-2016-gbs-brazil-en",
+   "PublicationDateAndTime": "2016-02-08T00:00:00Z",
+   "Title": "Guillain-Barré syndrome – Brazil"
+  },
+  {
+   "UrlName": "8-february-2016-gbs-france-martinique-en",
+   "PublicationDateAndTime": "2016-02-08T00:00:00Z",
+   "Title": "Guillain-Barré syndrome – France - Martinique"
+  },
+  {
+   "UrlName": "8-february-2016-zika-americas-region-en",
+   "PublicationDateAndTime": "2016-02-08T00:00:00Z",
+   "Title": "Zika virus disease – Region of the Americas"
+  },
+  {
+   "UrlName": "2-february-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-02-02T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "29-january-2016-zika-usa-en",
+   "PublicationDateAndTime": "2016-01-29T00:00:00Z",
+   "Title": "Zika virus disease – United States of America"
+  },
+  {
+   "UrlName": "29-january-2016-mers-thailand-en",
+   "PublicationDateAndTime": "2016-01-29T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Thailand"
+  },
+  {
+   "UrlName": "29-january-2016-polio-lao-en",
+   "PublicationDateAndTime": "2016-01-29T00:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 1– Lao People’s Democratic Republic"
+  },
+  {
+   "UrlName": "27-january-2016-lassa-fever-nigeria-en",
+   "PublicationDateAndTime": "2016-01-27T00:00:00Z",
+   "Title": "Lassa Fever – Nigeria"
+  },
+  {
+   "UrlName": "27-january-2016-zika-dominican-republic-en",
+   "PublicationDateAndTime": "2016-01-27T00:00:00Z",
+   "Title": "Zika virus disease – Dominican Republic"
+  },
+  {
+   "UrlName": "26-january-2016-mers-are-en",
+   "PublicationDateAndTime": "2016-01-26T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – United Arab Emirates"
+  },
+  {
+   "UrlName": "26-january-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-01-26T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "26-january-2016-avian-influenza-china-en",
+   "PublicationDateAndTime": "2016-01-26T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H5N6) virus – China"
+  },
+  {
+   "UrlName": "21-january-2016-zika-haiti-en",
+   "PublicationDateAndTime": "2016-01-21T00:00:00Z",
+   "Title": "Zika virus disease – Haiti"
+  },
+  {
+   "UrlName": "21-january-2016-gbs-el-salvador-en",
+   "PublicationDateAndTime": "2016-01-21T00:00:00Z",
+   "Title": "Guillain-Barré syndrome – El Salvador"
+  },
+  {
+   "UrlName": "21-january-2016-zika-france-en",
+   "PublicationDateAndTime": "2016-01-21T00:00:00Z",
+   "Title": "Zika virus disease – France"
+  },
+  {
+   "UrlName": "20-january-2016-zika-bolivia-en",
+   "PublicationDateAndTime": "2016-01-20T00:00:00Z",
+   "Title": "Zika virus disease – Bolivia"
+  },
+  {
+   "UrlName": "20-january-2016-zika-guyana-barbados-ecuador-en",
+   "PublicationDateAndTime": "2016-01-20T00:00:00Z",
+   "Title": "Zika virus disease – Guyana, Barbados and Ecuador"
+  },
+  {
+   "UrlName": "19-january-2016-avian-influenza-china-en",
+   "PublicationDateAndTime": "2016-01-19T00:00:00Z",
+   "Title": "Influenza A H7N9 virus – China"
+  },
+  {
+   "UrlName": "11-january-2016-avian-influenza-china-en",
+   "PublicationDateAndTime": "2016-01-11T00:00:00Z",
+   "Title": "Influenza A H5N6 virus – China"
+  },
+  {
+   "UrlName": "8-january-2016-zika-france-en",
+   "PublicationDateAndTime": "2016-01-08T00:00:00Z",
+   "Title": "Zika virus disease – France"
+  },
+  {
+   "UrlName": "8-january-2016-brazil-microcephaly-en",
+   "PublicationDateAndTime": "2016-01-08T00:00:00Z",
+   "Title": "Microcephaly – Brazil"
+  },
+  {
+   "UrlName": "8-january-2016-zika-usa-en",
+   "PublicationDateAndTime": "2016-01-08T00:00:00Z",
+   "Title": "Zika virus disease – United States of America"
+  },
+  {
+   "UrlName": "7-january-2016-mers-oman-en",
+   "PublicationDateAndTime": "2016-01-07T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Oman"
+  },
+  {
+   "UrlName": "4-january-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-01-04T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "4-january-2016-avian-influenza-china-en",
+   "PublicationDateAndTime": "2016-01-04T00:00:00Z",
+   "Title": "Influenza A H5N6 virus – China"
+  },
+  {
+   "UrlName": "22-december-2015-zika-panama-en",
+   "PublicationDateAndTime": "2015-12-22T00:00:00Z",
+   "Title": "Zika virus disease–Panama"
+  },
+  {
+   "UrlName": "21-december-2015-zika-honduras-en",
+   "PublicationDateAndTime": "2015-12-21T00:00:00Z",
+   "Title": "Zika virus disease – Honduras"
+  },
+  {
+   "UrlName": "21-december-2015-polio-myanmar-en",
+   "PublicationDateAndTime": "2015-12-21T00:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2– Myanmar"
+  },
+  {
+   "UrlName": "21-december-2015-zika-cape-verde-en",
+   "PublicationDateAndTime": "2015-12-21T00:00:00Z",
+   "Title": "Zika virus infection – Cabo Verde"
+  },
+  {
+   "UrlName": "17-december-2015-avian-influenza-china-en",
+   "PublicationDateAndTime": "2015-12-17T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "15-december-2015-polio-lao-en",
+   "PublicationDateAndTime": "2015-12-15T00:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type1 – Lao People’s Democratic Republic"
+  },
+  {
+   "UrlName": "15-december-2015-microcephaly-brazil-en",
+   "PublicationDateAndTime": "2015-12-15T00:00:00Z",
+   "Title": "Microcephaly – Brazil"
+  },
+  {
+   "UrlName": "15-december-2015-cholera-drc-en",
+   "PublicationDateAndTime": "2015-12-15T00:00:00Z",
+   "Title": "Cholera – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "05-december-2015-zika-panama-en",
+   "PublicationDateAndTime": "2015-12-05T00:00:00Z",
+   "Title": "Zika virus disease – Panama"
+  },
+  {
+   "UrlName": "4-december-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-12-04T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "03-december-2015-zika-paraguay-en",
+   "PublicationDateAndTime": "2015-12-03T00:00:00Z",
+   "Title": "Zika virus disease – Paraguay"
+  },
+  {
+   "UrlName": "03-december-2015-zika-venezuela-en",
+   "PublicationDateAndTime": "2015-12-03T00:00:00Z",
+   "Title": "Zika virus disease – Venezuela (Bolivarian Republic of)"
+  },
+  {
+   "UrlName": "03-december-2015-zika-mexico-en",
+   "PublicationDateAndTime": "2015-12-03T00:00:00Z",
+   "Title": "Zika virus disease – Mexico"
+  },
+  {
+   "UrlName": "27-november-2015-zika-guatemala-en",
+   "PublicationDateAndTime": "2015-11-27T00:00:00Z",
+   "Title": "Zika virus disease – Guatemala"
+  },
+  {
+   "UrlName": "27-november-2015-microcephaly-en",
+   "PublicationDateAndTime": "2015-11-27T00:00:00Z",
+   "Title": "Microcephaly – Brazil"
+  }
+ ]
+}

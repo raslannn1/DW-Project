@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 66,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1993",
+   "value": 10841031,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1992",
+   "value": 10785801,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1991",
+   "value": 10717640,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1990",
+   "value": 10631799,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1989",
+   "value": 10533243,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1988",
+   "value": 10432585,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1987",
+   "value": 10335342,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1986",
+   "value": 10244247,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1985",
+   "value": 10157228,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1984",
+   "value": 10073299,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1983",
+   "value": 9991026,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1982",
+   "value": 9912681,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1981",
+   "value": 9849320,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1980",
+   "value": 9804796,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1979",
+   "value": 9763355,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1978",
+   "value": 9711980,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1977",
+   "value": 9648440,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1976",
+   "value": 9571242,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1975",
+   "value": 9479726,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1974",
+   "value": 9374183,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1973",
+   "value": 9255328,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1972",
+   "value": 9123891,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1971",
+   "value": 8979085,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1970",
+   "value": 8824382,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1969",
+   "value": 8666640,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1968",
+   "value": 8509522,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1967",
+   "value": 8352625,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1966",
+   "value": 8193450,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1965",
+   "value": 8030797,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1964",
+   "value": 7866020,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1963",
+   "value": 7701660,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1962",
+   "value": 7541098,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1961",
+   "value": 7387117,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CU",
+    "value": "Cuba"
+   },
+   "countryiso3code": "CUB",
+   "date": "1960",
+   "value": 7238081,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2025",
+   "value": 156263,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2024",
+   "value": 155967,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2023",
+   "value": 154654,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2022",
+   "value": 153321,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2021",
+   "value": 153948,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2020",
+   "value": 155482,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2019",
+   "value": 157441,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2018",
+   "value": 159336,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2017",
+   "value": 160175,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2016",
+   "value": 159664,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2015",
+   "value": 157980,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2014",
+   "value": 155909,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2013",
+   "value": 153822,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2012",
+   "value": 152088,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2011",
+   "value": 150831,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2010",
+   "value": 148703,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2009",
+   "value": 146833,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2008",
+   "value": 145880,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2007",
+   "value": 144056,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2006",
+   "value": 141239,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2005",
+   "value": 137658,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2004",
+   "value": 134192,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2003",
+   "value": 131897,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2002",
+   "value": 129205,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2001",
+   "value": 129047,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "2000",
+   "value": 133860,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1999",
+   "value": 139428,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1998",
+   "value": 144472,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1997",
+   "value": 146956,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1996",
+   "value": 146306,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1995",
+   "value": 145139,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1994",
+   "value": 144630,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1993",
+   "value": 144299,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1992",
+   "value": 143912,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1991",
+   "value": 144403,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1990",
+   "value": 145400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1989",
+   "value": 146937,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1988",
+   "value": 149254,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1987",
+   "value": 151456,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1986",
+   "value": 152662,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1985",
+   "value": 152711,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1984",
+   "value": 151940,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1983",
+   "value": 151159,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1982",
+   "value": 150101,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1981",
+   "value": 148629,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1980",
+   "value": 148041,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1979",
+   "value": 147851,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1978",
+   "value": 148341,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1977",
+   "value": 149459,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1976",
+   "value": 149399,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1975",
+   "value": 149129,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1974",
+   "value": 148351,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1973",
+   "value": 146912,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1972",
+   "value": 147710,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1971",
+   "value": 147389,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1970",
+   "value": 144739,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1969",
+   "value": 142581,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1968",
+   "value": 140298,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1967",
+   "value": 138140,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1966",
+   "value": 136682,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1965",
+   "value": 135266,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1964",
+   "value": 133148,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1963",
+   "value": 130860,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1962",
+   "value": 128414,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1961",
+   "value": 126125,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CW",
+    "value": "Curacao"
+   },
+   "countryiso3code": "CUW",
+   "date": "1960",
+   "value": 124826,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

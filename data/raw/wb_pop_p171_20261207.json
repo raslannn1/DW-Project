@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 171,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1987",
+   "value": 18930070,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1986",
+   "value": 18395621,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1985",
+   "value": 17875339,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1984",
+   "value": 17378846,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1983",
+   "value": 16908400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1982",
+   "value": 16462736,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1981",
+   "value": 16035032,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1980",
+   "value": 15619936,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1979",
+   "value": 15215587,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1978",
+   "value": 14816349,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1977",
+   "value": 14408822,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1976",
+   "value": 13998620,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1975",
+   "value": 13598521,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1974",
+   "value": 13209011,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1973",
+   "value": 12831047,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1972",
+   "value": 12465106,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1971",
+   "value": 12111511,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1970",
+   "value": 11762638,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1969",
+   "value": 11403150,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1968",
+   "value": 11032155,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1967",
+   "value": 10659180,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1966",
+   "value": 10289294,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1965",
+   "value": 9921681,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1964",
+   "value": 9557611,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1963",
+   "value": 9202246,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1962",
+   "value": 8854368,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1961",
+   "value": 8517711,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UZ",
+    "value": "Uzbekistan"
+   },
+   "countryiso3code": "UZB",
+   "date": "1960",
+   "value": 8209109,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2025",
+   "value": 335169,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2024",
+   "value": 327777,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2023",
+   "value": 320409,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2022",
+   "value": 313046,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2021",
+   "value": 305868,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2020",
+   "value": 298858,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2019",
+   "value": 291985,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2018",
+   "value": 285259,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2017",
+   "value": 278507,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2016",
+   "value": 272087,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2015",
+   "value": 266101,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2014",
+   "value": 260240,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2013",
+   "value": 254482,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2012",
+   "value": 248883,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2011",
+   "value": 243474,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2010",
+   "value": 238248,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2009",
+   "value": 232731,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2008",
+   "value": 226896,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2007",
+   "value": 221276,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2006",
+   "value": 215923,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2005",
+   "value": 210760,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2004",
+   "value": 205711,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2003",
+   "value": 200746,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2002",
+   "value": 195863,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2001",
+   "value": 191031,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "2000",
+   "value": 186281,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1999",
+   "value": 182048,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1998",
+   "value": 178313,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1997",
+   "value": 174626,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1996",
+   "value": 170911,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1995",
+   "value": 167137,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1994",
+   "value": 163314,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1993",
+   "value": 159463,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1992",
+   "value": 155608,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1991",
+   "value": 151793,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1990",
+   "value": 148063,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1989",
+   "value": 144393,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1988",
+   "value": 140756,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1987",
+   "value": 137187,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1986",
+   "value": 133720,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1985",
+   "value": 130356,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1984",
+   "value": 127109,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1983",
+   "value": 123998,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1982",
+   "value": 121035,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1981",
+   "value": 118249,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1980",
+   "value": 115660,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1979",
+   "value": 113040,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1978",
+   "value": 109963,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1977",
+   "value": 106618,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1976",
+   "value": 103388,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1975",
+   "value": 100269,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1974",
+   "value": 97260,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1973",
+   "value": 94362,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1972",
+   "value": 91562,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1971",
+   "value": 88862,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1970",
+   "value": 86266,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1969",
+   "value": 83755,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1968",
+   "value": 81314,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1967",
+   "value": 78921,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1966",
+   "value": 76590,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1965",
+   "value": 74358,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1964",
+   "value": 72219,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1963",
+   "value": 70159,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1962",
+   "value": 68174,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1961",
+   "value": 66264,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VU",
+    "value": "Vanuatu"
+   },
+   "countryiso3code": "VUT",
+   "date": "1960",
+   "value": 64431,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VE",
+    "value": "Venezuela, RB"
+   },
+   "countryiso3code": "VEN",
+   "date": "2025",
+   "value": 28516896,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VE",
+    "value": "Venezuela, RB"
+   },
+   "countryiso3code": "VEN",
+   "date": "2024",
+   "value": 28405543,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VE",
+    "value": "Venezuela, RB"
+   },
+   "countryiso3code": "VEN",
+   "date": "2023",
+   "value": 28300854,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VE",
+    "value": "Venezuela, RB"
+   },
+   "countryiso3code": "VEN",
+   "date": "2022",
+   "value": 28213017,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VE",
+    "value": "Venezuela, RB"
+   },
+   "countryiso3code": "VEN",
+   "date": "2021",
+   "value": 28237826,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VE",
+    "value": "Venezuela, RB"
+   },
+   "countryiso3code": "VEN",
+   "date": "2020",
+   "value": 28444077,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

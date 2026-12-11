@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 111,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1981",
+   "value": 244800,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1980",
+   "value": 239650,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1979",
+   "value": 235200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1978",
+   "value": 232400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1977",
+   "value": 232950,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1976",
+   "value": 235600,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1975",
+   "value": 238200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1974",
+   "value": 240550,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1973",
+   "value": 242800,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1972",
+   "value": 245050,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1971",
+   "value": 247400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1970",
+   "value": 257396,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1969",
+   "value": 255306,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1968",
+   "value": 257933,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1967",
+   "value": 260423,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1966",
+   "value": 262942,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1965",
+   "value": 265631,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1964",
+   "value": 225655,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1963",
+   "value": 182135,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1962",
+   "value": 177810,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1961",
+   "value": 173323,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1960",
+   "value": 173315,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2025",
+   "value": 32740678,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2024",
+   "value": 31964956,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2023",
+   "value": 31195932,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2022",
+   "value": 30437261,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2021",
+   "value": 29691083,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2020",
+   "value": 28953556,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2019",
+   "value": 28219554,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2018",
+   "value": 27494926,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2017",
+   "value": 26788375,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2016",
+   "value": 26099952,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2015",
+   "value": 25426702,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2014",
+   "value": 24764348,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2013",
+   "value": 24109290,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2012",
+   "value": 23462438,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2011",
+   "value": 22822300,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2010",
+   "value": 22183340,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2009",
+   "value": 21547280,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2008",
+   "value": 20923840,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2007",
+   "value": 20318583,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2006",
+   "value": 19730909,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2005",
+   "value": 19159707,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2004",
+   "value": 18606608,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2003",
+   "value": 18071854,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2002",
+   "value": 17549913,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2001",
+   "value": 17032939,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "2000",
+   "value": 16516338,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1999",
+   "value": 16000506,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1998",
+   "value": 15489364,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1997",
+   "value": 14990814,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1996",
+   "value": 14510711,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1995",
+   "value": 14051275,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1994",
+   "value": 13613850,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1993",
+   "value": 13197345,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1992",
+   "value": 12800870,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1991",
+   "value": 12421412,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1990",
+   "value": 12055639,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1989",
+   "value": 11704998,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1988",
+   "value": 11369462,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1987",
+   "value": 11047291,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1986",
+   "value": 10736857,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1985",
+   "value": 10433142,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1984",
+   "value": 10134550,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1983",
+   "value": 9843044,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1982",
+   "value": 9557671,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1981",
+   "value": 9279011,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1980",
+   "value": 9006032,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1979",
+   "value": 8737581,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1978",
+   "value": 8475864,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1977",
+   "value": 8222240,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1976",
+   "value": 7976831,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1975",
+   "value": 7739336,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1974",
+   "value": 7509726,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1973",
+   "value": 7288048,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1972",
+   "value": 7074398,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1971",
+   "value": 6868868,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1970",
+   "value": 6672003,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1969",
+   "value": 6484716,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1968",
+   "value": 6306493,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1967",
+   "value": 6136486,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1966",
+   "value": 5974279,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1965",
+   "value": 5819116,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1964",
+   "value": 5669863,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1963",
+   "value": 5525185,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1962",
+   "value": 5384150,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1961",
+   "value": 5246158,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MG",
+    "value": "Madagascar"
+   },
+   "countryiso3code": "MDG",
+   "date": "1960",
+   "value": 5111029,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MW",
+    "value": "Malawi"
+   },
+   "countryiso3code": "MWI",
+   "date": "2025",
+   "value": 22216120,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MW",
+    "value": "Malawi"
+   },
+   "countryiso3code": "MWI",
+   "date": "2024",
+   "value": 21655286,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MW",
+    "value": "Malawi"
+   },
+   "countryiso3code": "MWI",
+   "date": "2023",
+   "value": 21104482,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MW",
+    "value": "Malawi"
+   },
+   "countryiso3code": "MWI",
+   "date": "2022",
+   "value": 20568728,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MW",
+    "value": "Malawi"
+   },
+   "countryiso3code": "MWI",
+   "date": "2021",
+   "value": 20047258,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MW",
+    "value": "Malawi"
+   },
+   "countryiso3code": "MWI",
+   "date": "2020",
+   "value": 19533888,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MW",
+    "value": "Malawi"
+   },
+   "countryiso3code": "MWI",
+   "date": "2019",
+   "value": 19025752,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MW",
+    "value": "Malawi"
+   },
+   "countryiso3code": "MWI",
+   "date": "2018",
+   "value": 18528081,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MW",
+    "value": "Malawi"
+   },
+   "countryiso3code": "MWI",
+   "date": "2017",
+   "value": 18039715,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MW",
+    "value": "Malawi"
+   },
+   "countryiso3code": "MWI",
+   "date": "2016",
+   "value": 17557739,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MW",
+    "value": "Malawi"
+   },
+   "countryiso3code": "MWI",
+   "date": "2015",
+   "value": 17085587,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MW",
+    "value": "Malawi"
+   },
+   "countryiso3code": "MWI",
+   "date": "2014",
+   "value": 16621538,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "27-november-2015-zika-el-salvador-en",
+   "PublicationDateAndTime": "2015-11-27T00:00:00Z",
+   "Title": "Zika virus disease – El Salvador"
+  },
+  {
+   "UrlName": "26-november-2015-cholera-tanzania-en",
+   "PublicationDateAndTime": "2015-11-26T00:00:00Z",
+   "Title": "Cholera – United Republic of Tanzania"
+  },
+  {
+   "UrlName": "26-november-2015-iraq-cholera-en",
+   "PublicationDateAndTime": "2015-11-26T00:00:00Z",
+   "Title": "Cholera – Iraq"
+  },
+  {
+   "UrlName": "20-november-2015-microcephaly-en",
+   "PublicationDateAndTime": "2015-11-20T00:00:00Z",
+   "Title": "Microcephaly – Brazil"
+  },
+  {
+   "UrlName": "16-november-2015-acute-respiratory-syndrome-en",
+   "PublicationDateAndTime": "2015-11-16T00:00:00Z",
+   "Title": "Acute respiratory syndrome – Republic of Korea"
+  },
+  {
+   "UrlName": "13-november-2015-zika-en",
+   "PublicationDateAndTime": "2015-11-13T00:00:00Z",
+   "Title": "Zika virus disease – Suriname"
+  },
+  {
+   "UrlName": "13-november-2015-avian-influenza-china-en",
+   "PublicationDateAndTime": "2015-11-13T00:00:00Z",
+   "Title": "Influenza A H7N9 virus – China"
+  },
+  {
+   "UrlName": "13-november-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-11-13T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "12-november-2015-dengue-en",
+   "PublicationDateAndTime": "2015-11-12T00:00:00Z",
+   "Title": "Dengue– Egypt"
+  },
+  {
+   "UrlName": "11-november-2015-zika-en",
+   "PublicationDateAndTime": "2015-11-11T00:00:00Z",
+   "Title": "Zika virus disease – Suriname"
+  },
+  {
+   "UrlName": "29-october-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-10-29T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "25-october-2015-mers-korea-en",
+   "PublicationDateAndTime": "2015-10-25T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Republic of Korea"
+  },
+  {
+   "UrlName": "22-october-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-10-22T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "21-october-2015-cholera-en",
+   "PublicationDateAndTime": "2015-10-21T00:00:00Z",
+   "Title": "Cholera – United Republic of Tanzania"
+  },
+  {
+   "UrlName": "21-october-2015-zika-en",
+   "PublicationDateAndTime": "2015-10-21T00:00:00Z",
+   "Title": "Zika virus disease – Brazil and Colombia"
+  },
+  {
+   "UrlName": "19-october-2015-avian-influenza-china-en",
+   "PublicationDateAndTime": "2015-10-19T00:00:00Z",
+   "Title": "Influenza A H7N9 virus – China"
+  },
+  {
+   "UrlName": "12-october-2015-cholera-en",
+   "PublicationDateAndTime": "2015-10-12T00:00:00Z",
+   "Title": "Cholera – Iraq"
+  },
+  {
+   "UrlName": "12-october-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-10-12T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "12-october-2015-mers-jordan-en",
+   "PublicationDateAndTime": "2015-10-12T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Jordan"
+  },
+  {
+   "UrlName": "12-october-2015-polio-en",
+   "PublicationDateAndTime": "2015-10-12T00:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 1 – Lao People’s Democratic Republic"
+  },
+  {
+   "UrlName": "01-october-2015-mers-jordan-en",
+   "PublicationDateAndTime": "2015-10-01T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Jordan"
+  },
+  {
+   "UrlName": "30-september-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-09-30T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "28-september-2015-cholera-en",
+   "PublicationDateAndTime": "2015-09-28T00:00:00Z",
+   "Title": "Cholera – Iraq"
+  },
+  {
+   "UrlName": "27-september-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-09-27T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "23-september-2015-mers-kuwait-en",
+   "PublicationDateAndTime": "2015-09-23T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Kuwait"
+  },
+  {
+   "UrlName": "18-september-2015-mers-jordan-en",
+   "PublicationDateAndTime": "2015-09-18T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Jordan"
+  },
+  {
+   "UrlName": "17-september-2015-wnv-en",
+   "PublicationDateAndTime": "2015-09-17T00:00:00Z",
+   "Title": "West Nile virus – Portugal"
+  },
+  {
+   "UrlName": "17-september-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-09-17T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "17-september-2015-chikungunya-en",
+   "PublicationDateAndTime": "2015-09-17T00:00:00Z",
+   "Title": "Chikungunya – Spain (update)"
+  },
+  {
+   "UrlName": "14-september-2015-chikungunya-en",
+   "PublicationDateAndTime": "2015-09-14T00:00:00Z",
+   "Title": "Chikungunya – Senegal"
+  },
+  {
+   "UrlName": "11-september-2015-cholera-en",
+   "PublicationDateAndTime": "2015-09-11T00:00:00Z",
+   "Title": "Cholera – United Republic of Tanzania"
+  },
+  {
+   "UrlName": "09-september-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-09-09T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "08-september-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-09-08T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "06-september-2015-mers-jordan-en",
+   "PublicationDateAndTime": "2015-09-06T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Jordan"
+  },
+  {
+   "UrlName": "06-september-2015-plague-en",
+   "PublicationDateAndTime": "2015-09-06T00:00:00Z",
+   "Title": "Plague – Madagascar"
+  },
+  {
+   "UrlName": "02-september-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-09-02T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "01-september-2015-mers-jordan-en",
+   "PublicationDateAndTime": "2015-09-01T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Jordan"
+  },
+  {
+   "UrlName": "01-september-2015-polio-en",
+   "PublicationDateAndTime": "2015-09-01T00:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 1 – Ukraine"
+  },
+  {
+   "UrlName": "27-august-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-08-27T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "26-august-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-08-26T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  }
+ ]
+}

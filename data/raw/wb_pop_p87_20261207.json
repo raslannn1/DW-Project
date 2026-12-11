@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 87,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2005",
+   "value": 9245844,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2004",
+   "value": 9062726,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2003",
+   "value": 8870781,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2002",
+   "value": 8674066,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2001",
+   "value": 8539960,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2000",
+   "value": 8428832,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1999",
+   "value": 8265123,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1998",
+   "value": 8081990,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1997",
+   "value": 7931370,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1996",
+   "value": 7770035,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1995",
+   "value": 7553249,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1994",
+   "value": 7345107,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1993",
+   "value": 7128177,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1992",
+   "value": 6914366,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1991",
+   "value": 6697166,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1990",
+   "value": 6434374,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1989",
+   "value": 6215811,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1988",
+   "value": 6056574,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1987",
+   "value": 5900198,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1986",
+   "value": 5750668,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1985",
+   "value": 5610373,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1984",
+   "value": 5480096,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1983",
+   "value": 5359814,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1982",
+   "value": 5247672,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1981",
+   "value": 5143288,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1980",
+   "value": 5047419,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1979",
+   "value": 4959283,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1978",
+   "value": 4877854,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1977",
+   "value": 4801128,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1976",
+   "value": 4727022,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1975",
+   "value": 4653876,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1974",
+   "value": 4580510,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1973",
+   "value": 4506324,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1972",
+   "value": 4431292,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1971",
+   "value": 4355200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1970",
+   "value": 4277535,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1969",
+   "value": 4198300,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1968",
+   "value": 4118550,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1967",
+   "value": 4040153,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1966",
+   "value": 3964155,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1965",
+   "value": 3890716,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1964",
+   "value": 3819722,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1963",
+   "value": 3750954,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1962",
+   "value": 3684273,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1961",
+   "value": 3619551,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "1960",
+   "value": 3556749,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2025",
+   "value": 2249515,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2024",
+   "value": 2201352,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2023",
+   "value": 2153339,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2022",
+   "value": 2105529,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2021",
+   "value": 2058841,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2020",
+   "value": 2013255,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2019",
+   "value": 1967696,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2018",
+   "value": 1922168,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2017",
+   "value": 1877072,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2016",
+   "value": 1831893,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2015",
+   "value": 1786457,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2014",
+   "value": 1741122,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2013",
+   "value": 1695973,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2012",
+   "value": 1651417,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2011",
+   "value": 1608076,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2010",
+   "value": 1566347,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2009",
+   "value": 1526377,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2008",
+   "value": 1488054,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2007",
+   "value": 1450986,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2006",
+   "value": 1415303,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2005",
+   "value": 1381585,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2004",
+   "value": 1349563,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2003",
+   "value": 1318806,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2002",
+   "value": 1289307,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2001",
+   "value": 1261273,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "2000",
+   "value": 1234741,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1999",
+   "value": 1210206,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1998",
+   "value": 1187473,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1997",
+   "value": 1165545,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1996",
+   "value": 1143535,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1995",
+   "value": 1119949,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1994",
+   "value": 1092031,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1993",
+   "value": 1058745,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1992",
+   "value": 1024356,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1991",
+   "value": 994639,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1990",
+   "value": 973669,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1989",
+   "value": 957789,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1988",
+   "value": 942061,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1987",
+   "value": 926862,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1986",
+   "value": 912126,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1985",
+   "value": 897697,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1984",
+   "value": 883519,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1983",
+   "value": 869592,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1982",
+   "value": 855891,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1981",
+   "value": 842432,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1980",
+   "value": 829303,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1979",
+   "value": 819867,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1978",
+   "value": 791694,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1977",
+   "value": 741789,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1976",
+   "value": 694191,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1975",
+   "value": 650966,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1974",
+   "value": 613338,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1973",
+   "value": 592808,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GW",
+    "value": "Guinea-Bissau"
+   },
+   "countryiso3code": "GNB",
+   "date": "1972",
+   "value": 586620,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

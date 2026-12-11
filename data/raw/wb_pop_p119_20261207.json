@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 119,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1973",
+   "value": 2510584,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1972",
+   "value": 2484742,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1971",
+   "value": 2460611,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1970",
+   "value": 2437590,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1969",
+   "value": 2408469,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1968",
+   "value": 2373073,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1967",
+   "value": 2337695,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1966",
+   "value": 2301871,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1965",
+   "value": 2265287,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1964",
+   "value": 2228000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1963",
+   "value": 2188895,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1962",
+   "value": 2147227,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1961",
+   "value": 2103327,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MD",
+    "value": "Moldova"
+   },
+   "countryiso3code": "MDA",
+   "date": "1960",
+   "value": 2058020,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2025",
+   "value": 38341,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2024",
+   "value": 38631,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2023",
+   "value": 38956,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2022",
+   "value": 38931,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2021",
+   "value": 38527,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2020",
+   "value": 38050,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2019",
+   "value": 38109,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2018",
+   "value": 38154,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2017",
+   "value": 37678,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2016",
+   "value": 37276,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2015",
+   "value": 36757,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2014",
+   "value": 36128,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2013",
+   "value": 35447,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2012",
+   "value": 34711,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2011",
+   "value": 33946,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2010",
+   "value": 33163,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2009",
+   "value": 32364,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2008",
+   "value": 31836,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2007",
+   "value": 31837,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2006",
+   "value": 32057,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2005",
+   "value": 32210,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2004",
+   "value": 32307,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2003",
+   "value": 32374,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2002",
+   "value": 32422,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2001",
+   "value": 32447,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "2000",
+   "value": 32455,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1999",
+   "value": 32410,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1998",
+   "value": 32267,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1997",
+   "value": 32063,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1996",
+   "value": 31837,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1995",
+   "value": 31609,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1994",
+   "value": 31375,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1993",
+   "value": 31136,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1992",
+   "value": 30887,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1991",
+   "value": 30625,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1990",
+   "value": 30358,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1989",
+   "value": 30084,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1988",
+   "value": 29781,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1987",
+   "value": 29446,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1986",
+   "value": 29093,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1985",
+   "value": 28731,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1984",
+   "value": 28356,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1983",
+   "value": 27960,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1982",
+   "value": 27561,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1981",
+   "value": 27293,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1980",
+   "value": 27122,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1979",
+   "value": 26892,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1978",
+   "value": 26605,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1977",
+   "value": 26273,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1976",
+   "value": 25895,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1975",
+   "value": 25500,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1974",
+   "value": 25235,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1973",
+   "value": 25072,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1972",
+   "value": 24862,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1971",
+   "value": 24576,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1970",
+   "value": 24229,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1969",
+   "value": 23831,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1968",
+   "value": 23437,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1967",
+   "value": 23230,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1966",
+   "value": 23131,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1965",
+   "value": 22941,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1964",
+   "value": 22686,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1963",
+   "value": 22385,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1962",
+   "value": 22078,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1961",
+   "value": 21901,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MC",
+    "value": "Monaco"
+   },
+   "countryiso3code": "MCO",
+   "date": "1960",
+   "value": 21808,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MN",
+    "value": "Mongolia"
+   },
+   "countryiso3code": "MNG",
+   "date": "2025",
+   "value": 3568978,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MN",
+    "value": "Mongolia"
+   },
+   "countryiso3code": "MNG",
+   "date": "2024",
+   "value": 3524788,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MN",
+    "value": "Mongolia"
+   },
+   "countryiso3code": "MNG",
+   "date": "2023",
+   "value": 3481145,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MN",
+    "value": "Mongolia"
+   },
+   "countryiso3code": "MNG",
+   "date": "2022",
+   "value": 3433748,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MN",
+    "value": "Mongolia"
+   },
+   "countryiso3code": "MNG",
+   "date": "2021",
+   "value": 3383741,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MN",
+    "value": "Mongolia"
+   },
+   "countryiso3code": "MNG",
+   "date": "2020",
+   "value": 3327204,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MN",
+    "value": "Mongolia"
+   },
+   "countryiso3code": "MNG",
+   "date": "2019",
+   "value": 3267673,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MN",
+    "value": "Mongolia"
+   },
+   "countryiso3code": "MNG",
+   "date": "2018",
+   "value": 3208189,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MN",
+    "value": "Mongolia"
+   },
+   "countryiso3code": "MNG",
+   "date": "2017",
+   "value": 3148917,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MN",
+    "value": "Mongolia"
+   },
+   "countryiso3code": "MNG",
+   "date": "2016",
+   "value": 3088856,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MN",
+    "value": "Mongolia"
+   },
+   "countryiso3code": "MNG",
+   "date": "2015",
+   "value": 3026864,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MN",
+    "value": "Mongolia"
+   },
+   "countryiso3code": "MNG",
+   "date": "2014",
+   "value": 2963113,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MN",
+    "value": "Mongolia"
+   },
+   "countryiso3code": "MNG",
+   "date": "2013",
+   "value": 2899011,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MN",
+    "value": "Mongolia"
+   },
+   "countryiso3code": "MNG",
+   "date": "2012",
+   "value": 2839705,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MN",
+    "value": "Mongolia"
+   },
+   "countryiso3code": "MNG",
+   "date": "2011",
+   "value": 2786317,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MN",
+    "value": "Mongolia"
+   },
+   "countryiso3code": "MNG",
+   "date": "2010",
+   "value": 2738622,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MN",
+    "value": "Mongolia"
+   },
+   "countryiso3code": "MNG",
+   "date": "2009",
+   "value": 2691115,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MN",
+    "value": "Mongolia"
+   },
+   "countryiso3code": "MNG",
+   "date": "2008",
+   "value": 2643201,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MN",
+    "value": "Mongolia"
+   },
+   "countryiso3code": "MNG",
+   "date": "2007",
+   "value": 2601850,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MN",
+    "value": "Mongolia"
+   },
+   "countryiso3code": "MNG",
+   "date": "2006",
+   "value": 2567168,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

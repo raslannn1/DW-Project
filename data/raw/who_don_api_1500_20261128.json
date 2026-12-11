@@ -1,0 +1,505 @@
+{
+ "@odata.context": "http://www.who.int/api/news/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "value": [
+  {
+   "UrlName": "2010_06_04-en",
+   "PublicationDateAndTime": "2010-06-04T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 103"
+  },
+  {
+   "UrlName": "2010_05_28-en",
+   "PublicationDateAndTime": "2010-05-28T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 102"
+  },
+  {
+   "UrlName": "2010_05_27-en",
+   "PublicationDateAndTime": "2010-05-27T00:00:00Z",
+   "Title": "Yellow fever in Cameroon"
+  },
+  {
+   "UrlName": "2010_05_21-en",
+   "PublicationDateAndTime": "2010-05-21T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 101"
+  },
+  {
+   "UrlName": "2010_05_14-en",
+   "PublicationDateAndTime": "2010-05-14T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 100"
+  },
+  {
+   "UrlName": "2010_05_12-en",
+   "PublicationDateAndTime": "2010-05-12T00:00:00Z",
+   "Title": "Rift Valley fever in South Africa- update 2"
+  },
+  {
+   "UrlName": "2010_05_07-en",
+   "PublicationDateAndTime": "2010-05-07T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 99"
+  },
+  {
+   "UrlName": "2010_05_06-en",
+   "PublicationDateAndTime": "2010-05-06T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia"
+  },
+  {
+   "UrlName": "2010DON041",
+   "PublicationDateAndTime": "2010-05-04T10:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Cambodia"
+  },
+  {
+   "UrlName": "2010_05_04a-en",
+   "PublicationDateAndTime": "2010-05-04T00:00:00Z",
+   "Title": "Rift Valley fever in South Africa- update"
+  },
+  {
+   "UrlName": "2010_04_30a-en",
+   "PublicationDateAndTime": "2010-04-30T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 98"
+  },
+  {
+   "UrlName": "2010_04_29-en",
+   "PublicationDateAndTime": "2010-04-29T00:00:00Z",
+   "Title": "Polio in Tajikistan - Update"
+  },
+  {
+   "UrlName": "2010_04_23a-en",
+   "PublicationDateAndTime": "2010-04-23T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 97"
+  },
+  {
+   "UrlName": "2010_04_23-en",
+   "PublicationDateAndTime": "2010-04-23T00:00:00Z",
+   "Title": "Polio in Tajikistan, first importation since Europe certified polio-free"
+  },
+  {
+   "UrlName": "2010_04_21-en",
+   "PublicationDateAndTime": "2010-04-21T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update 11"
+  },
+  {
+   "UrlName": "2010_04_16-en",
+   "PublicationDateAndTime": "2010-04-16T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 96"
+  },
+  {
+   "UrlName": "_2010_04_09-en",
+   "PublicationDateAndTime": "2010-04-09T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 34"
+  },
+  {
+   "UrlName": "2010_04_09-en",
+   "PublicationDateAndTime": "2010-04-09T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 95"
+  },
+  {
+   "UrlName": "2010DON040",
+   "PublicationDateAndTime": "2010-04-01T10:00:00Z",
+   "Title": "Influenza A(H1N1) virus - Global"
+  },
+  {
+   "UrlName": "2010_04_01a-en",
+   "PublicationDateAndTime": "2010-04-01T00:00:00Z",
+   "Title": "Meningococcal disease in Chad"
+  },
+  {
+   "UrlName": "2010_03_30a-en",
+   "PublicationDateAndTime": "2010-03-30T00:00:00Z",
+   "Title": "Rift Valley fever in South Africa"
+  },
+  {
+   "UrlName": "_2010_03_30-en",
+   "PublicationDateAndTime": "2010-03-30T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 33"
+  },
+  {
+   "UrlName": "2010_03_29a-en",
+   "PublicationDateAndTime": "2010-03-29T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update 10"
+  },
+  {
+   "UrlName": "2010_03_26-en",
+   "PublicationDateAndTime": "2010-03-26T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 93"
+  },
+  {
+   "UrlName": "2010_03_19-en",
+   "PublicationDateAndTime": "2010-03-19T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 92"
+  },
+  {
+   "UrlName": "2010_03_16a-en",
+   "PublicationDateAndTime": "2010-03-16T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update 9"
+  },
+  {
+   "UrlName": "_2010_03_12-en",
+   "PublicationDateAndTime": "2010-03-12T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 32"
+  },
+  {
+   "UrlName": "2010_03_12-en",
+   "PublicationDateAndTime": "2010-03-12T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 91"
+  },
+  {
+   "UrlName": "2010_03_05-en",
+   "PublicationDateAndTime": "2010-03-05T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 90"
+  },
+  {
+   "UrlName": "2010DON039",
+   "PublicationDateAndTime": "2010-03-04T11:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Egypt"
+  },
+  {
+   "UrlName": "2010_03_04a-en",
+   "PublicationDateAndTime": "2010-03-04T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update 8"
+  },
+  {
+   "UrlName": "2010_02_26-en",
+   "PublicationDateAndTime": "2010-02-26T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 89"
+  },
+  {
+   "UrlName": "2010_02_24-en",
+   "PublicationDateAndTime": "2010-02-24T00:00:00Z",
+   "Title": "Yellow fever in Cameroon"
+  },
+  {
+   "UrlName": "2010_02_19-en",
+   "PublicationDateAndTime": "2010-02-19T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 88"
+  },
+  {
+   "UrlName": "2010_02_17-en",
+   "PublicationDateAndTime": "2010-02-17T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 30"
+  },
+  {
+   "UrlName": "2010DON038",
+   "PublicationDateAndTime": "2010-02-12T11:00:00Z",
+   "Title": "Influenza A (H1N1) virus - Multiple Regions"
+  },
+  {
+   "UrlName": "2010_02_12a-en",
+   "PublicationDateAndTime": "2010-02-12T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia"
+  },
+  {
+   "UrlName": "2010_02_10-en",
+   "PublicationDateAndTime": "2010-02-10T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 29"
+  },
+  {
+   "UrlName": "2010_02_08-en",
+   "PublicationDateAndTime": "2010-02-08T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 28"
+  },
+  {
+   "UrlName": "2010_02_5-en",
+   "PublicationDateAndTime": "2010-02-05T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 86"
+  },
+  {
+   "UrlName": "2010_01_29-en",
+   "PublicationDateAndTime": "2010-01-29T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 85"
+  },
+  {
+   "UrlName": "2010_01_28-en",
+   "PublicationDateAndTime": "2010-01-28T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 27"
+  },
+  {
+   "UrlName": "2010_01_22-en",
+   "PublicationDateAndTime": "2010-01-22T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 84"
+  },
+  {
+   "UrlName": "2010_01_15-en",
+   "PublicationDateAndTime": "2010-01-15T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 83"
+  },
+  {
+   "UrlName": "2010_01_12-en",
+   "PublicationDateAndTime": "2010-01-12T00:00:00Z",
+   "Title": "Yellow fever in Guinea"
+  },
+  {
+   "UrlName": "2010DON037",
+   "PublicationDateAndTime": "2010-01-08T11:00:00Z",
+   "Title": "Influenza A (H1N1) virus - Multiple regions"
+  },
+  {
+   "UrlName": "2010_01_08a-en",
+   "PublicationDateAndTime": "2010-01-08T00:00:00Z",
+   "Title": "Yellow fever - Côte d'Ivoire"
+  },
+  {
+   "UrlName": "2009_12_30-en",
+   "PublicationDateAndTime": "2009-12-30T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 81"
+  },
+  {
+   "UrlName": "2009_12_23-en",
+   "PublicationDateAndTime": "2009-12-23T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 80"
+  },
+  {
+   "UrlName": "2009_12_21-en",
+   "PublicationDateAndTime": "2009-12-21T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 26"
+  },
+  {
+   "UrlName": "2009_12_18a-en",
+   "PublicationDateAndTime": "2009-12-18T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 79"
+  },
+  {
+   "UrlName": "2009_12_18-en",
+   "PublicationDateAndTime": "2009-12-18T00:00:00Z",
+   "Title": "Avian influenza – situation in Cambodia"
+  },
+  {
+   "UrlName": "2009_12_11a-en",
+   "PublicationDateAndTime": "2009-12-11T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 78"
+  },
+  {
+   "UrlName": "2009_12_11-en",
+   "PublicationDateAndTime": "2009-12-11T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update 7"
+  },
+  {
+   "UrlName": "2009_12_04-en",
+   "PublicationDateAndTime": "2009-12-04T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 77"
+  },
+  {
+   "UrlName": "2009_12_01-en",
+   "PublicationDateAndTime": "2009-12-01T00:00:00Z",
+   "Title": "Yellow Fever in the Central African Republic"
+  },
+  {
+   "UrlName": "2009_11_27a-en",
+   "PublicationDateAndTime": "2009-11-27T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 76"
+  },
+  {
+   "UrlName": "2009_11_27-en",
+   "PublicationDateAndTime": "2009-11-27T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 25"
+  },
+  {
+   "UrlName": "2009_11_20a-en",
+   "PublicationDateAndTime": "2009-11-20T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 75"
+  },
+  {
+   "UrlName": "2009_11_20-en",
+   "PublicationDateAndTime": "2009-11-20T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 24"
+  },
+  {
+   "UrlName": "2009_11_18-en",
+   "PublicationDateAndTime": "2009-11-18T00:00:00Z",
+   "Title": "Dengue fever in Cape Verde -  update 1"
+  },
+  {
+   "UrlName": "2009_11_16-en",
+   "PublicationDateAndTime": "2009-11-17T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009, Ukraine -  update 2"
+  },
+  {
+   "UrlName": "2009_11_13-en",
+   "PublicationDateAndTime": "2009-11-13T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 74"
+  },
+  {
+   "UrlName": "2009_11_06-en",
+   "PublicationDateAndTime": "2009-11-06T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 73"
+  },
+  {
+   "UrlName": "2009_11_03-en",
+   "PublicationDateAndTime": "2009-11-03T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009, Ukraine -  update 1"
+  },
+  {
+   "UrlName": "2009_11_01-en",
+   "PublicationDateAndTime": "2009-11-01T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009, Ukraine"
+  },
+  {
+   "UrlName": "2009_10_30a-en",
+   "PublicationDateAndTime": "2009-10-30T00:00:00Z",
+   "Title": "Dengue fever in Cape Verde"
+  },
+  {
+   "UrlName": "2009DON062",
+   "PublicationDateAndTime": "2009-10-25T11:00:00Z",
+   "Title": "Influenza A (H1N1) virus - Global"
+  },
+  {
+   "UrlName": "2009_10_23-en",
+   "PublicationDateAndTime": "2009-10-23T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 71"
+  },
+  {
+   "UrlName": "2009_10_16-en",
+   "PublicationDateAndTime": "2009-10-16T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 70"
+  },
+  {
+   "UrlName": "2009_10_09-en",
+   "PublicationDateAndTime": "2009-10-09T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 69"
+  },
+  {
+   "UrlName": "2009_10_02-en",
+   "PublicationDateAndTime": "2009-10-02T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 68"
+  },
+  {
+   "UrlName": "2009_10_01-en",
+   "PublicationDateAndTime": "2009-10-01T00:00:00Z",
+   "Title": "Yellow fever in Cameroon"
+  },
+  {
+   "UrlName": "2009_09_25-en",
+   "PublicationDateAndTime": "2009-09-25T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 67"
+  },
+  {
+   "UrlName": "2009_09_24-en",
+   "PublicationDateAndTime": "2009-09-24T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 23"
+  },
+  {
+   "UrlName": "2009_09_18-en",
+   "PublicationDateAndTime": "2009-09-18T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 66"
+  },
+  {
+   "UrlName": "2009_09_11-en",
+   "PublicationDateAndTime": "2009-09-11T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 65"
+  },
+  {
+   "UrlName": "2009_09_04-en",
+   "PublicationDateAndTime": "2009-09-04T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 64"
+  },
+  {
+   "UrlName": "2009_08_31-en",
+   "PublicationDateAndTime": "2009-08-31T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 22"
+  },
+  {
+   "UrlName": "2009_08_28-en",
+   "PublicationDateAndTime": "2009-08-28T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 63"
+  },
+  {
+   "UrlName": "2009_08_21-en",
+   "PublicationDateAndTime": "2009-08-21T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 62 (revised 21 August 2009)"
+  },
+  {
+   "UrlName": "2009_08_12-en",
+   "PublicationDateAndTime": "2009-08-12T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 61"
+  },
+  {
+   "UrlName": "2009DON061",
+   "PublicationDateAndTime": "2009-08-11T10:00:00Z",
+   "Title": "Plague - China"
+  },
+  {
+   "UrlName": "2009_08_11a-en",
+   "PublicationDateAndTime": "2009-08-11T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 21"
+  },
+  {
+   "UrlName": "2009_08_04-en",
+   "PublicationDateAndTime": "2009-08-04T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 60"
+  },
+  {
+   "UrlName": "2009_07_27-en",
+   "PublicationDateAndTime": "2009-07-27T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 59"
+  },
+  {
+   "UrlName": "2009_07_17-en",
+   "PublicationDateAndTime": "2009-07-17T00:00:00Z",
+   "Title": "Polio in Nigeria"
+  },
+  {
+   "UrlName": "2009_07_06-en",
+   "PublicationDateAndTime": "2009-07-06T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 58"
+  },
+  {
+   "UrlName": "2009_07_03-en",
+   "PublicationDateAndTime": "2009-07-03T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 57"
+  },
+  {
+   "UrlName": "2009_07_01-en",
+   "PublicationDateAndTime": "2009-07-01T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 20"
+  },
+  {
+   "UrlName": "2009_07_01a-en",
+   "PublicationDateAndTime": "2009-07-01T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 56"
+  },
+  {
+   "UrlName": "2009_06_29-en",
+   "PublicationDateAndTime": "2009-06-29T00:00:00Z",
+   "Title": "Influenza A(H1N1) - update 55"
+  },
+  {
+   "UrlName": "2009_06_26-en",
+   "PublicationDateAndTime": "2009-06-26T00:00:00Z",
+   "Title": "Influenza A(H1N1) - update 54"
+  },
+  {
+   "UrlName": "2009_06_24-en",
+   "PublicationDateAndTime": "2009-06-24T00:00:00Z",
+   "Title": "Influenza A(H1N1) - update 53"
+  },
+  {
+   "UrlName": "2009_06_22-en",
+   "PublicationDateAndTime": "2009-06-22T00:00:00Z",
+   "Title": "Influenza A(H1N1) - update 52"
+  },
+  {
+   "UrlName": "2009_06_19-en",
+   "PublicationDateAndTime": "2009-06-19T00:00:00Z",
+   "Title": "Influenza A(H1N1) - update 51"
+  },
+  {
+   "UrlName": "2009_06_17-en",
+   "PublicationDateAndTime": "2009-06-17T00:00:00Z",
+   "Title": "Influenza A(H1N1) - update 50"
+  },
+  {
+   "UrlName": "2009_06_15-en",
+   "PublicationDateAndTime": "2009-06-15T00:00:00Z",
+   "Title": "Influenza A(H1N1) - update 49"
+  },
+  {
+   "UrlName": "2009_06_12-en",
+   "PublicationDateAndTime": "2009-06-12T00:00:00Z",
+   "Title": "Influenza A(H1N1) - update 48"
+  },
+  {
+   "UrlName": "2009_06_11-en",
+   "PublicationDateAndTime": "2009-06-11T00:00:00Z",
+   "Title": "Influenza A(H1N1) - update 47"
+  }
+ ]
+}

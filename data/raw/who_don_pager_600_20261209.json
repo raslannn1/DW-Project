@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "11-december-2017-cholera-zambia-en",
+   "PublicationDateAndTime": "2017-12-11T00:00:00Z",
+   "Title": "Cholera – Zambia"
+  },
+  {
+   "UrlName": "27-november-2017-plague-madagascar-en",
+   "PublicationDateAndTime": "2017-11-27T00:00:00Z",
+   "Title": "Plague – Madagascar"
+  },
+  {
+   "UrlName": "24-november-2017-yellow-fever-brazil-en",
+   "PublicationDateAndTime": "2017-11-24T00:00:00Z",
+   "Title": "Yellow fever – Brazil"
+  },
+  {
+   "UrlName": "15-november-2017-plague-madagascar-en",
+   "PublicationDateAndTime": "2017-11-15T00:00:00Z",
+   "Title": "Plague – Madagascar"
+  },
+  {
+   "UrlName": "15-november-2017-marburg-uganda-kenya-en",
+   "PublicationDateAndTime": "2017-11-15T00:00:00Z",
+   "Title": "Marburg virus disease – Uganda and Kenya"
+  },
+  {
+   "UrlName": "10-november-2017-mers-oman-en",
+   "PublicationDateAndTime": "2017-11-10T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Oman"
+  },
+  {
+   "UrlName": "7-november-2017-marburg-en",
+   "PublicationDateAndTime": "2017-11-07T00:00:00Z",
+   "Title": "Marburg virus disease – Uganda and Kenya"
+  },
+  {
+   "UrlName": "7-november-2017-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2017-11-07T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "6-november-2017-dengue-burkina-faso-en",
+   "PublicationDateAndTime": "2017-11-06T00:00:00Z",
+   "Title": "Dengue – Burkina Faso"
+  },
+  {
+   "UrlName": "02-november-2017-plague-madagascar-en",
+   "PublicationDateAndTime": "2017-11-02T00:00:00Z",
+   "Title": "Plague – Madagascar"
+  },
+  {
+   "UrlName": "26-october-2017-plague-seychelles-en",
+   "PublicationDateAndTime": "2017-10-26T00:00:00Z",
+   "Title": "Seychelles – Suspected Plague (Ex- Madagascar)"
+  },
+  {
+   "UrlName": "26-october-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-10-26T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "25-october-2017-marburg-uganda-en",
+   "PublicationDateAndTime": "2017-10-25T00:00:00Z",
+   "Title": "Marburg virus disease – Uganda"
+  },
+  {
+   "UrlName": "15-october-2017-plague-seychelles-en",
+   "PublicationDateAndTime": "2017-10-15T00:00:00Z",
+   "Title": "Seychelles – Suspected Plague (Ex- Madagascar)"
+  },
+  {
+   "UrlName": "09-october-2017-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2017-10-09T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "02-october-2017-plague-madagascar-en",
+   "PublicationDateAndTime": "2017-10-02T00:00:00Z",
+   "Title": "Plague – Madagascar"
+  },
+  {
+   "UrlName": "29-september-2017-chikungunya-italy-en",
+   "PublicationDateAndTime": "2017-09-29T00:00:00Z",
+   "Title": "Chikungunya – Italy"
+  },
+  {
+   "UrlName": "29-september-2017-plague-madagascar-en",
+   "PublicationDateAndTime": "2017-09-29T00:00:00Z",
+   "Title": "Plague – Madagascar"
+  },
+  {
+   "UrlName": "21-september-2017-mers-uae-en",
+   "PublicationDateAndTime": "2017-09-21T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – United Arab Emirates"
+  },
+  {
+   "UrlName": "15-september-2017-chikungunya-italy-en",
+   "PublicationDateAndTime": "2017-09-15T00:00:00Z",
+   "Title": "Chikungunya – Italy"
+  },
+  {
+   "UrlName": "13-september-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-09-13T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "12-september-2017-mers-oman-en",
+   "PublicationDateAndTime": "2017-09-12T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Oman"
+  },
+  {
+   "UrlName": "6-september-2017-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2017-09-06T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "5-september-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-09-05T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "30-august-2017-yellow-fever-french-guiana-en",
+   "PublicationDateAndTime": "2017-08-30T00:00:00Z",
+   "Title": "Yellow fever – France – French Guiana"
+  },
+  {
+   "UrlName": "28-august-2017-mers-uae-en",
+   "PublicationDateAndTime": "2017-08-28T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – United Arab Emirates"
+  },
+  {
+   "UrlName": "25-august-2017-chikungunya-france-en",
+   "PublicationDateAndTime": "2017-08-25T00:00:00Z",
+   "Title": "Chikungunya – France"
+  },
+  {
+   "UrlName": "17-august-2017-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2017-08-17T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "07-august-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-08-07T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "04-august-2017-dengue-cote-d-ivoire-en",
+   "PublicationDateAndTime": "2017-08-04T00:00:00Z",
+   "Title": "Dengue fever – Côte d’Ivoire"
+  },
+  {
+   "UrlName": "21-july-2017-cholera-kenya-en",
+   "PublicationDateAndTime": "2017-07-21T00:00:00Z",
+   "Title": "Cholera – Kenya"
+  },
+  {
+   "UrlName": "19-july-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-07-19T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "19-july-2017-dengue-sri-lanka-en",
+   "PublicationDateAndTime": "2017-07-19T00:00:00Z",
+   "Title": "Dengue fever – Sri Lanka"
+  },
+  {
+   "UrlName": "12-july-2017-cholera-nigeria-en",
+   "PublicationDateAndTime": "2017-07-12T00:00:00Z",
+   "Title": "Cholera – Nigeria"
+  },
+  {
+   "UrlName": "12-july-2017-hepatitis-e-nigeria-en",
+   "PublicationDateAndTime": "2017-07-12T00:00:00Z",
+   "Title": "Acute hepatitis E – Nigeria"
+  },
+  {
+   "UrlName": "06-july-2017-meningococcal-septicaemia-liberia-en",
+   "PublicationDateAndTime": "2017-07-06T00:00:00Z",
+   "Title": "Meningococcal septicaemia associated with attending a funeral – Liberia"
+  },
+  {
+   "UrlName": "06-july-2017-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2017-07-06T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "04-july-2017-mers-lebanon-en",
+   "PublicationDateAndTime": "2017-07-04T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Lebanon"
+  },
+  {
+   "UrlName": "28-june-2017-lassa-fever-nigeria-en",
+   "PublicationDateAndTime": "2017-06-28T00:00:00Z",
+   "Title": "Lassa Fever – Nigeria"
+  },
+  {
+   "UrlName": "28-june-2017-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2017-06-28T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  }
+ ]
+}

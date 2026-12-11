@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "10-february-2017-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2017-02-10T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "27-january-2017-yellow-fever-brazil-en",
+   "PublicationDateAndTime": "2017-01-27T00:00:00Z",
+   "Title": "Yellow fever – Brazil"
+  },
+  {
+   "UrlName": "26-january-2017-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2017-01-26T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "24-january-2017-hepatitis-e-chad-en",
+   "PublicationDateAndTime": "2017-01-24T00:00:00Z",
+   "Title": "Hepatitis E – Chad"
+  },
+  {
+   "UrlName": "18-january-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-01-18T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "17-january-2017-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2017-01-17T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "17-january-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-01-17T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "13-january-2017-yellow-fever-brazil-en",
+   "PublicationDateAndTime": "2017-01-13T00:00:00Z",
+   "Title": "Yellow fever – Brazil"
+  },
+  {
+   "UrlName": "09-january-2017-plague-mdg-en",
+   "PublicationDateAndTime": "2017-01-09T00:00:00Z",
+   "Title": "Plague – Madagascar"
+  },
+  {
+   "UrlName": "03-january-2017-ah7n9-china-en",
+   "PublicationDateAndTime": "2017-01-03T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "27-december-2016-polio-pakistan-en",
+   "PublicationDateAndTime": "2016-12-27T00:00:00Z",
+   "Title": "Summary of poliovirus circulation in 2016 – Pakistan"
+  },
+  {
+   "UrlName": "23-december-2016-ah7n9-china-en",
+   "PublicationDateAndTime": "2016-12-23T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "19-december-2016-2-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-12-19T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "19-december-2016-1-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-12-19T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "19-december-2016-2-ah7n9-china-en",
+   "PublicationDateAndTime": "2016-12-19T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "19-december-2016-1-ah7n9-china-en",
+   "PublicationDateAndTime": "2016-12-19T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "8-december-2016-mers-oman-en",
+   "PublicationDateAndTime": "2016-12-08T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Oman"
+  },
+  {
+   "UrlName": "07-december-2016-ah5n6-china-en",
+   "PublicationDateAndTime": "2016-12-07T00:00:00Z",
+   "Title": "Human infections with avian influenza A(H5N6) virus – China"
+  },
+  {
+   "UrlName": "5-december-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-12-05T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "28-november-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-11-28T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "24-november-2016-rift-valley-fever-niger-en",
+   "PublicationDateAndTime": "2016-11-24T00:00:00Z",
+   "Title": "Rift Valley Fever in Niger"
+  },
+  {
+   "UrlName": "18-november-2016-dengue-burkina-faso-en",
+   "PublicationDateAndTime": "2016-11-18T00:00:00Z",
+   "Title": "Dengue Fever – Burkina Faso"
+  },
+  {
+   "UrlName": "17-november-2016-ah7n9-china-en",
+   "PublicationDateAndTime": "2016-11-17T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "11-november-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-11-11T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "31-october-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-10-31T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "13-october-2016-monkeypox-caf-en",
+   "PublicationDateAndTime": "2016-10-13T00:00:00Z",
+   "Title": "Monkeypox in Central African Republic"
+  },
+  {
+   "UrlName": "06-october-2016-polio-nigeria-en",
+   "PublicationDateAndTime": "2016-10-06T00:00:00Z",
+   "Title": "Wild poliovirus type 1 and circulating vaccine-derived poliovirus type 2 - Nigeria"
+  },
+  {
+   "UrlName": "29-september-2016-rift-valley-fever-niger-en",
+   "PublicationDateAndTime": "2016-09-29T00:00:00Z",
+   "Title": "Rift Valley fever in Niger"
+  },
+  {
+   "UrlName": "21-september-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-09-21T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "20-september-2016-mers-austria-en",
+   "PublicationDateAndTime": "2016-09-20T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Austria"
+  },
+  {
+   "UrlName": "16-september-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-09-16T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "26-august-2016-mers-thailand-en",
+   "PublicationDateAndTime": "2016-08-26T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Thailand"
+  },
+  {
+   "UrlName": "17-august-2016-ah7n9-china-en",
+   "PublicationDateAndTime": "2016-08-17T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "09-august-2016-chikungunya-kenya-en",
+   "PublicationDateAndTime": "2016-08-09T00:00:00Z",
+   "Title": "Chikungunya – Kenya"
+  },
+  {
+   "UrlName": "02-august-2016-rift-valley-fever-china-en",
+   "PublicationDateAndTime": "2016-08-02T00:00:00Z",
+   "Title": "Rift Valley fever in China"
+  },
+  {
+   "UrlName": "25-july-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-07-25T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "22-july-2016-ah7n9-china-en",
+   "PublicationDateAndTime": "2016-07-22T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "20-july-2016-ehec-uk-en",
+   "PublicationDateAndTime": "2016-07-20T00:00:00Z",
+   "Title": "Enterohaemorrhagic Escherischia coli – United Kingdom"
+  },
+  {
+   "UrlName": "06-july-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-07-06T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "01-july-2016-ah7n9-china-en",
+   "PublicationDateAndTime": "2016-07-01T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  }
+ ]
+}

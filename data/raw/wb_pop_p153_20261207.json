@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 153,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "2005",
+   "value": 46437,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "2004",
+   "value": 46315,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "2003",
+   "value": 46176,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "2002",
+   "value": 46020,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "2001",
+   "value": 45761,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "2000",
+   "value": 45248,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1999",
+   "value": 44601,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1998",
+   "value": 43998,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1997",
+   "value": 43428,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1996",
+   "value": 42877,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1995",
+   "value": 42326,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1994",
+   "value": 41776,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1993",
+   "value": 41242,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1992",
+   "value": 40715,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1991",
+   "value": 40358,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1990",
+   "value": 40432,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1989",
+   "value": 40758,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1988",
+   "value": 41062,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1987",
+   "value": 41348,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1986",
+   "value": 41618,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1985",
+   "value": 41874,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1984",
+   "value": 42113,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1983",
+   "value": 42334,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1982",
+   "value": 42532,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1981",
+   "value": 42698,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1980",
+   "value": 42850,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1979",
+   "value": 43033,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1978",
+   "value": 43217,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1977",
+   "value": 43358,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1976",
+   "value": 43482,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1975",
+   "value": 43606,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1974",
+   "value": 43738,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1973",
+   "value": 43880,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1972",
+   "value": 44033,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1971",
+   "value": 44206,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1970",
+   "value": 44606,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1969",
+   "value": 45731,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1968",
+   "value": 47245,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1967",
+   "value": 48605,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1966",
+   "value": 49898,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1965",
+   "value": 51139,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1964",
+   "value": 52326,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1963",
+   "value": 53441,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1962",
+   "value": 54461,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1961",
+   "value": 55334,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KN",
+    "value": "St. Kitts and Nevis"
+   },
+   "countryiso3code": "KNA",
+   "date": "1960",
+   "value": 55810,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2025",
+   "value": 180149,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2024",
+   "value": 179744,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2023",
+   "value": 179285,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2022",
+   "value": 178781,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2021",
+   "value": 178522,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2020",
+   "value": 178250,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2019",
+   "value": 177661,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2018",
+   "value": 177017,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2017",
+   "value": 176342,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2016",
+   "value": 175646,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2015",
+   "value": 174905,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2014",
+   "value": 174138,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2013",
+   "value": 173369,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2012",
+   "value": 172587,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2011",
+   "value": 171801,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2010",
+   "value": 170906,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2009",
+   "value": 169869,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2008",
+   "value": 168808,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2007",
+   "value": 167758,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2006",
+   "value": 166639,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2005",
+   "value": 165450,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2004",
+   "value": 164239,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2003",
+   "value": 162976,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2002",
+   "value": 161641,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2001",
+   "value": 160237,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "2000",
+   "value": 158616,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1999",
+   "value": 156702,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1998",
+   "value": 154677,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1997",
+   "value": 152569,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1996",
+   "value": 150436,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1995",
+   "value": 148208,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1994",
+   "value": 145890,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1993",
+   "value": 143726,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1992",
+   "value": 141617,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1991",
+   "value": 139520,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1990",
+   "value": 137857,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1989",
+   "value": 136512,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1988",
+   "value": 135000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1987",
+   "value": 133227,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1986",
+   "value": 131239,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1985",
+   "value": 129159,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1984",
+   "value": 127067,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1983",
+   "value": 125044,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1982",
+   "value": 123087,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1981",
+   "value": 121166,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1980",
+   "value": 119290,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1979",
+   "value": 117528,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1978",
+   "value": 115834,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1977",
+   "value": 114135,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1976",
+   "value": 112425,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1975",
+   "value": 110725,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1974",
+   "value": 109076,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1973",
+   "value": 107498,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1972",
+   "value": 106002,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

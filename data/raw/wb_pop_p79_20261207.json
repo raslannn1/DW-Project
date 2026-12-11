@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 79,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "2013",
+   "value": 274728,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "2012",
+   "value": 273084,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "2011",
+   "value": 271727,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "2010",
+   "value": 270580,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "2009",
+   "value": 269481,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "2008",
+   "value": 268379,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "2007",
+   "value": 266438,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "2006",
+   "value": 263223,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "2005",
+   "value": 259507,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "2004",
+   "value": 255654,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "2003",
+   "value": 251637,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "2002",
+   "value": 247775,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "2001",
+   "value": 244097,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "2000",
+   "value": 240337,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1999",
+   "value": 236595,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1998",
+   "value": 232891,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1997",
+   "value": 229121,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1996",
+   "value": 225489,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1995",
+   "value": 222118,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1994",
+   "value": 218738,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1993",
+   "value": 215219,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1992",
+   "value": 211559,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1991",
+   "value": 207744,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1990",
+   "value": 203776,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1989",
+   "value": 199643,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1988",
+   "value": 195193,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1987",
+   "value": 190449,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1986",
+   "value": 185669,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1985",
+   "value": 180988,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1984",
+   "value": 176469,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1983",
+   "value": 171750,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1982",
+   "value": 166646,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1981",
+   "value": 161506,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1980",
+   "value": 156471,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1979",
+   "value": 151569,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1978",
+   "value": 146821,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1977",
+   "value": 142313,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1976",
+   "value": 138114,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1975",
+   "value": 134045,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1974",
+   "value": 129960,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1973",
+   "value": 125897,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1972",
+   "value": 121886,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1971",
+   "value": 117945,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1970",
+   "value": 114010,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1969",
+   "value": 110111,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1968",
+   "value": 106353,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1967",
+   "value": 102754,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1966",
+   "value": 99320,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1965",
+   "value": 96017,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1964",
+   "value": 92823,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1963",
+   "value": 89737,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1962",
+   "value": 87261,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1961",
+   "value": 85434,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "PF",
+    "value": "French Polynesia"
+   },
+   "countryiso3code": "PYF",
+   "date": "1960",
+   "value": 83671,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2025",
+   "value": 2593130,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2024",
+   "value": 2538952,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2023",
+   "value": 2484789,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2022",
+   "value": 2430747,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2021",
+   "value": 2376722,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2020",
+   "value": 2322539,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2019",
+   "value": 2267706,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2018",
+   "value": 2212318,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2017",
+   "value": 2156900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2016",
+   "value": 2100306,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2015",
+   "value": 2040989,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2014",
+   "value": 1978399,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2013",
+   "value": 1913059,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2012",
+   "value": 1846889,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2011",
+   "value": 1781985,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2010",
+   "value": 1719879,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2009",
+   "value": 1661556,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2008",
+   "value": 1607175,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2007",
+   "value": 1556237,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2006",
+   "value": 1508337,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2005",
+   "value": 1463495,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2004",
+   "value": 1421609,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2003",
+   "value": 1382350,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2002",
+   "value": 1345135,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2001",
+   "value": 1309589,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "2000",
+   "value": 1275572,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "1999",
+   "value": 1243016,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "1998",
+   "value": 1211736,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "1997",
+   "value": 1181439,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "1996",
+   "value": 1152015,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "1995",
+   "value": 1123213,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "1994",
+   "value": 1094720,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "1993",
+   "value": 1066405,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "1992",
+   "value": 1038380,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "1991",
+   "value": 1010818,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "1990",
+   "value": 983734,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "1989",
+   "value": 957138,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "1988",
+   "value": 931020,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "1987",
+   "value": 905479,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "1986",
+   "value": 880705,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "1985",
+   "value": 856726,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "1984",
+   "value": 833501,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "1983",
+   "value": 811005,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "1982",
+   "value": 789286,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "1981",
+   "value": 768385,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GA",
+    "value": "Gabon"
+   },
+   "countryiso3code": "GAB",
+   "date": "1980",
+   "value": 748389,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

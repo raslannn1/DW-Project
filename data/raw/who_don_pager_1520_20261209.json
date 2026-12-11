@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2010DON040",
+   "PublicationDateAndTime": "2010-04-01T10:00:00Z",
+   "Title": "Influenza A(H1N1) virus - Global"
+  },
+  {
+   "UrlName": "2010_04_01a-en",
+   "PublicationDateAndTime": "2010-04-01T00:00:00Z",
+   "Title": "Meningococcal disease in Chad"
+  },
+  {
+   "UrlName": "2010_03_30a-en",
+   "PublicationDateAndTime": "2010-03-30T00:00:00Z",
+   "Title": "Rift Valley fever in South Africa"
+  },
+  {
+   "UrlName": "_2010_03_30-en",
+   "PublicationDateAndTime": "2010-03-30T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 33"
+  },
+  {
+   "UrlName": "2010_03_29a-en",
+   "PublicationDateAndTime": "2010-03-29T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update 10"
+  },
+  {
+   "UrlName": "2010_03_26-en",
+   "PublicationDateAndTime": "2010-03-26T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 93"
+  },
+  {
+   "UrlName": "2010_03_19-en",
+   "PublicationDateAndTime": "2010-03-19T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 92"
+  },
+  {
+   "UrlName": "2010_03_16a-en",
+   "PublicationDateAndTime": "2010-03-16T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update 9"
+  },
+  {
+   "UrlName": "_2010_03_12-en",
+   "PublicationDateAndTime": "2010-03-12T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 32"
+  },
+  {
+   "UrlName": "2010_03_12-en",
+   "PublicationDateAndTime": "2010-03-12T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 91"
+  },
+  {
+   "UrlName": "2010_03_05-en",
+   "PublicationDateAndTime": "2010-03-05T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 90"
+  },
+  {
+   "UrlName": "2010DON039",
+   "PublicationDateAndTime": "2010-03-04T11:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Egypt"
+  },
+  {
+   "UrlName": "2010_03_04a-en",
+   "PublicationDateAndTime": "2010-03-04T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update 8"
+  },
+  {
+   "UrlName": "2010_02_26-en",
+   "PublicationDateAndTime": "2010-02-26T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 89"
+  },
+  {
+   "UrlName": "2010_02_24-en",
+   "PublicationDateAndTime": "2010-02-24T00:00:00Z",
+   "Title": "Yellow fever in Cameroon"
+  },
+  {
+   "UrlName": "2010_02_19-en",
+   "PublicationDateAndTime": "2010-02-19T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 88"
+  },
+  {
+   "UrlName": "2010_02_17-en",
+   "PublicationDateAndTime": "2010-02-17T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 30"
+  },
+  {
+   "UrlName": "2010DON038",
+   "PublicationDateAndTime": "2010-02-12T11:00:00Z",
+   "Title": "Influenza A (H1N1) virus - Multiple Regions"
+  },
+  {
+   "UrlName": "2010_02_12a-en",
+   "PublicationDateAndTime": "2010-02-12T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia"
+  },
+  {
+   "UrlName": "2010_02_10-en",
+   "PublicationDateAndTime": "2010-02-10T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 29"
+  },
+  {
+   "UrlName": "2010_02_08-en",
+   "PublicationDateAndTime": "2010-02-08T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 28"
+  },
+  {
+   "UrlName": "2010_02_5-en",
+   "PublicationDateAndTime": "2010-02-05T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 86"
+  },
+  {
+   "UrlName": "2010_01_29-en",
+   "PublicationDateAndTime": "2010-01-29T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 85"
+  },
+  {
+   "UrlName": "2010_01_28-en",
+   "PublicationDateAndTime": "2010-01-28T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 27"
+  },
+  {
+   "UrlName": "2010_01_22-en",
+   "PublicationDateAndTime": "2010-01-22T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 84"
+  },
+  {
+   "UrlName": "2010_01_15-en",
+   "PublicationDateAndTime": "2010-01-15T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 83"
+  },
+  {
+   "UrlName": "2010_01_12-en",
+   "PublicationDateAndTime": "2010-01-12T00:00:00Z",
+   "Title": "Yellow fever in Guinea"
+  },
+  {
+   "UrlName": "2010DON037",
+   "PublicationDateAndTime": "2010-01-08T11:00:00Z",
+   "Title": "Influenza A (H1N1) virus - Multiple regions"
+  },
+  {
+   "UrlName": "2010_01_08a-en",
+   "PublicationDateAndTime": "2010-01-08T00:00:00Z",
+   "Title": "Yellow fever - Côte d'Ivoire"
+  },
+  {
+   "UrlName": "2009_12_30-en",
+   "PublicationDateAndTime": "2009-12-30T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 81"
+  },
+  {
+   "UrlName": "2009_12_23-en",
+   "PublicationDateAndTime": "2009-12-23T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 80"
+  },
+  {
+   "UrlName": "2009_12_21-en",
+   "PublicationDateAndTime": "2009-12-21T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 26"
+  },
+  {
+   "UrlName": "2009_12_18a-en",
+   "PublicationDateAndTime": "2009-12-18T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 79"
+  },
+  {
+   "UrlName": "2009_12_18-en",
+   "PublicationDateAndTime": "2009-12-18T00:00:00Z",
+   "Title": "Avian influenza – situation in Cambodia"
+  },
+  {
+   "UrlName": "2009_12_11a-en",
+   "PublicationDateAndTime": "2009-12-11T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 78"
+  },
+  {
+   "UrlName": "2009_12_11-en",
+   "PublicationDateAndTime": "2009-12-11T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update 7"
+  },
+  {
+   "UrlName": "2009_12_04-en",
+   "PublicationDateAndTime": "2009-12-04T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 77"
+  },
+  {
+   "UrlName": "2009_12_01-en",
+   "PublicationDateAndTime": "2009-12-01T00:00:00Z",
+   "Title": "Yellow Fever in the Central African Republic"
+  },
+  {
+   "UrlName": "2009_11_27a-en",
+   "PublicationDateAndTime": "2009-11-27T00:00:00Z",
+   "Title": "Pandemic (H1N1) 2009 - update 76"
+  },
+  {
+   "UrlName": "2009_11_27-en",
+   "PublicationDateAndTime": "2009-11-27T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 25"
+  }
+ ]
+}

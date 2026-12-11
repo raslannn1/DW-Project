@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 115,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1977",
+   "value": 306970,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1976",
+   "value": 305774,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1975",
+   "value": 304222,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1974",
+   "value": 301996,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1973",
+   "value": 302200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1972",
+   "value": 302450,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1971",
+   "value": 302700,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1970",
+   "value": 302650,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1969",
+   "value": 304300,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1968",
+   "value": 307900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1967",
+   "value": 311550,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1966",
+   "value": 315200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1965",
+   "value": 318800,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1964",
+   "value": 321250,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1963",
+   "value": 322550,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1962",
+   "value": 323900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1961",
+   "value": 325250,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1960",
+   "value": 326550,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2025",
+   "value": 36282,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2024",
+   "value": 37548,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2023",
+   "value": 38827,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2022",
+   "value": 40077,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2021",
+   "value": 41367,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2020",
+   "value": 42706,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2019",
+   "value": 44007,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2018",
+   "value": 45285,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2017",
+   "value": 46529,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2016",
+   "value": 47709,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2015",
+   "value": 48800,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2014",
+   "value": 49796,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2013",
+   "value": 50681,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2012",
+   "value": 51419,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2011",
+   "value": 51907,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2010",
+   "value": 52044,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2009",
+   "value": 52019,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2008",
+   "value": 52030,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2007",
+   "value": 52035,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2006",
+   "value": 51992,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2005",
+   "value": 51906,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2004",
+   "value": 51791,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2003",
+   "value": 51639,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2002",
+   "value": 51425,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2001",
+   "value": 51123,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "2000",
+   "value": 50706,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1999",
+   "value": 50202,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1998",
+   "value": 49717,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1997",
+   "value": 49259,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1996",
+   "value": 48775,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1995",
+   "value": 48266,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1994",
+   "value": 47712,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1993",
+   "value": 47093,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1992",
+   "value": 46388,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1991",
+   "value": 45568,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1990",
+   "value": 44629,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1989",
+   "value": 43586,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1988",
+   "value": 42321,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1987",
+   "value": 40828,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1986",
+   "value": 39286,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1985",
+   "value": 37761,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1984",
+   "value": 36264,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1983",
+   "value": 34811,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1982",
+   "value": 33397,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1981",
+   "value": 32017,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1980",
+   "value": 30774,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1979",
+   "value": 29738,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1978",
+   "value": 28809,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1977",
+   "value": 27906,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1976",
+   "value": 27021,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1975",
+   "value": 26154,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1974",
+   "value": 25296,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1973",
+   "value": 24581,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1972",
+   "value": 23992,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1971",
+   "value": 23366,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1970",
+   "value": 22530,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1969",
+   "value": 21305,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1968",
+   "value": 19862,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1967",
+   "value": 18655,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1966",
+   "value": 17927,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1965",
+   "value": 17402,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1964",
+   "value": 16852,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1963",
+   "value": 16302,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1962",
+   "value": 15755,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1961",
+   "value": 15219,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MH",
+    "value": "Marshall Islands"
+   },
+   "countryiso3code": "MHL",
+   "date": "1960",
+   "value": 14703,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MR",
+    "value": "Mauritania"
+   },
+   "countryiso3code": "MRT",
+   "date": "2025",
+   "value": 5315065,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MR",
+    "value": "Mauritania"
+   },
+   "countryiso3code": "MRT",
+   "date": "2024",
+   "value": 5169395,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MR",
+    "value": "Mauritania"
+   },
+   "countryiso3code": "MRT",
+   "date": "2023",
+   "value": 5022441,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MR",
+    "value": "Mauritania"
+   },
+   "countryiso3code": "MRT",
+   "date": "2022",
+   "value": 4875637,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MR",
+    "value": "Mauritania"
+   },
+   "countryiso3code": "MRT",
+   "date": "2021",
+   "value": 4734874,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MR",
+    "value": "Mauritania"
+   },
+   "countryiso3code": "MRT",
+   "date": "2020",
+   "value": 4600131,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MR",
+    "value": "Mauritania"
+   },
+   "countryiso3code": "MRT",
+   "date": "2019",
+   "value": 4467708,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MR",
+    "value": "Mauritania"
+   },
+   "countryiso3code": "MRT",
+   "date": "2018",
+   "value": 4337685,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MR",
+    "value": "Mauritania"
+   },
+   "countryiso3code": "MRT",
+   "date": "2017",
+   "value": 4210600,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MR",
+    "value": "Mauritania"
+   },
+   "countryiso3code": "MRT",
+   "date": "2016",
+   "value": 4086657,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MR",
+    "value": "Mauritania"
+   },
+   "countryiso3code": "MRT",
+   "date": "2015",
+   "value": 3965959,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MR",
+    "value": "Mauritania"
+   },
+   "countryiso3code": "MRT",
+   "date": "2014",
+   "value": 3848514,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MR",
+    "value": "Mauritania"
+   },
+   "countryiso3code": "MRT",
+   "date": "2013",
+   "value": 3734318,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MR",
+    "value": "Mauritania"
+   },
+   "countryiso3code": "MRT",
+   "date": "2012",
+   "value": 3619034,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MR",
+    "value": "Mauritania"
+   },
+   "countryiso3code": "MRT",
+   "date": "2011",
+   "value": 3502811,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MR",
+    "value": "Mauritania"
+   },
+   "countryiso3code": "MRT",
+   "date": "2010",
+   "value": 3390965,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

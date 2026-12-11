@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 154,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1971",
+   "value": 104564,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1970",
+   "value": 103165,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1969",
+   "value": 101879,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1968",
+   "value": 100675,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1967",
+   "value": 99504,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1966",
+   "value": 98463,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1965",
+   "value": 97493,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1964",
+   "value": 96505,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1963",
+   "value": 95519,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1962",
+   "value": 94505,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1961",
+   "value": 93490,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LC",
+    "value": "St. Lucia"
+   },
+   "countryiso3code": "LCA",
+   "date": "1960",
+   "value": 92585,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2025",
+   "value": 24941,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2024",
+   "value": 26129,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2023",
+   "value": 27515,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2022",
+   "value": 28870,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2021",
+   "value": 29961,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2020",
+   "value": 31786,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2019",
+   "value": 34267,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2018",
+   "value": 36012,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2017",
+   "value": 36837,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2016",
+   "value": 37175,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2015",
+   "value": 37369,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2014",
+   "value": 37450,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2013",
+   "value": 37419,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2012",
+   "value": 37276,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2011",
+   "value": 37069,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2010",
+   "value": 36856,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2009",
+   "value": 36502,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2008",
+   "value": 35958,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2007",
+   "value": 35337,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2006",
+   "value": 34658,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2005",
+   "value": 33928,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2004",
+   "value": 33171,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2003",
+   "value": 32395,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2002",
+   "value": 31604,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2001",
+   "value": 30803,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "2000",
+   "value": 29996,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1999",
+   "value": 29284,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1998",
+   "value": 29107,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1997",
+   "value": 29323,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1996",
+   "value": 29443,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1995",
+   "value": 29470,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1994",
+   "value": 29413,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1993",
+   "value": 29282,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1992",
+   "value": 29081,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1991",
+   "value": 28800,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1990",
+   "value": 28224,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1989",
+   "value": 26453,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1988",
+   "value": 23749,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1987",
+   "value": 21108,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1986",
+   "value": 18558,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1985",
+   "value": 16095,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1984",
+   "value": 13733,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1983",
+   "value": 11485,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1982",
+   "value": 9494,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1981",
+   "value": 8498,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1980",
+   "value": 8288,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1979",
+   "value": 8063,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1978",
+   "value": 7822,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1977",
+   "value": 7569,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1976",
+   "value": 7303,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1975",
+   "value": 7038,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1974",
+   "value": 6801,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1973",
+   "value": 6596,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1972",
+   "value": 6409,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1971",
+   "value": 6228,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1970",
+   "value": 6047,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1969",
+   "value": 5868,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1968",
+   "value": 5693,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1967",
+   "value": 5472,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1966",
+   "value": 5213,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1965",
+   "value": 4996,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1964",
+   "value": 4827,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1963",
+   "value": 4673,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1962",
+   "value": 4527,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1961",
+   "value": 4386,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MF",
+    "value": "St. Martin (French part)"
+   },
+   "countryiso3code": "MAF",
+   "date": "1960",
+   "value": 4250,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2025",
+   "value": 99924,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2024",
+   "value": 100616,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2023",
+   "value": 101323,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2022",
+   "value": 102046,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2021",
+   "value": 102841,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2020",
+   "value": 103526,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2019",
+   "value": 104167,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2018",
+   "value": 104926,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2017",
+   "value": 105663,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2016",
+   "value": 106349,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2015",
+   "value": 106960,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2014",
+   "value": 107535,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2013",
+   "value": 108135,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2012",
+   "value": 108736,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2011",
+   "value": 109349,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2010",
+   "value": 109959,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2009",
+   "value": 110508,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2008",
+   "value": 111028,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2007",
+   "value": 111531,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2006",
+   "value": 112014,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2005",
+   "value": 112450,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VC",
+    "value": "St. Vincent and the Grenadines"
+   },
+   "countryiso3code": "VCT",
+   "date": "2004",
+   "value": 112835,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

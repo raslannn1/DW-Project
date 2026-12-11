@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 39,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1987",
+   "value": 3328520,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1986",
+   "value": 3294847,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1985",
+   "value": 3260432,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1984",
+   "value": 3224547,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1983",
+   "value": 3191539,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1982",
+   "value": 3163144,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1981",
+   "value": 3135349,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1980",
+   "value": 3107415,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1979",
+   "value": 3078501,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1978",
+   "value": 3012807,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1977",
+   "value": 2912827,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1976",
+   "value": 2818165,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1975",
+   "value": 2743660,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1974",
+   "value": 2686445,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1973",
+   "value": 2630860,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1972",
+   "value": 2577079,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1971",
+   "value": 2525345,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1970",
+   "value": 2475633,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1969",
+   "value": 2424030,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1968",
+   "value": 2367319,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1967",
+   "value": 2307492,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1966",
+   "value": 2246159,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1965",
+   "value": 2183635,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1964",
+   "value": 2120135,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1963",
+   "value": 2056023,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1962",
+   "value": 1991689,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1961",
+   "value": 1927484,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AM",
+    "value": "Armenia"
+   },
+   "countryiso3code": "ARM",
+   "date": "1960",
+   "value": 1863705,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2025",
+   "value": 108785,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2024",
+   "value": 107995,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2023",
+   "value": 107359,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2022",
+   "value": 107310,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2021",
+   "value": 107700,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2020",
+   "value": 108587,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2019",
+   "value": 109203,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2018",
+   "value": 108908,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2017",
+   "value": 108735,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2016",
+   "value": 108727,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2015",
+   "value": 107906,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2014",
+   "value": 106807,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2013",
+   "value": 105675,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2012",
+   "value": 104110,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2011",
+   "value": 102591,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2010",
+   "value": 101838,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2009",
+   "value": 101604,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2008",
+   "value": 100917,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2007",
+   "value": 100150,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2006",
+   "value": 99405,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2005",
+   "value": 97635,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2004",
+   "value": 95138,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2003",
+   "value": 93128,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2002",
+   "value": 92074,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2001",
+   "value": 91439,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "2000",
+   "value": 90588,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1999",
+   "value": 89659,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1998",
+   "value": 88451,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1997",
+   "value": 86301,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1996",
+   "value": 83021,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1995",
+   "value": 79805,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1994",
+   "value": 77595,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1993",
+   "value": 73685,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1992",
+   "value": 69005,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1991",
+   "value": 65896,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1990",
+   "value": 62753,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1989",
+   "value": 60443,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1988",
+   "value": 59331,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1987",
+   "value": 59159,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1986",
+   "value": 59931,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1985",
+   "value": 61728,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1984",
+   "value": 62901,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1983",
+   "value": 62228,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1982",
+   "value": 61276,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1981",
+   "value": 60563,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1980",
+   "value": 59909,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1979",
+   "value": 59191,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1978",
+   "value": 58776,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1977",
+   "value": 58580,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1976",
+   "value": 58368,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1975",
+   "value": 58295,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1974",
+   "value": 58349,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1973",
+   "value": 58299,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1972",
+   "value": 58047,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1971",
+   "value": 58781,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1970",
+   "value": 58950,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1969",
+   "value": 59052,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1968",
+   "value": 59069,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1967",
+   "value": 58990,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1966",
+   "value": 58694,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1965",
+   "value": 58190,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1964",
+   "value": 57619,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1963",
+   "value": 57002,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1962",
+   "value": 56320,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1961",
+   "value": 55578,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AW",
+    "value": "Aruba"
+   },
+   "countryiso3code": "ABW",
+   "date": "1960",
+   "value": 54922,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AU",
+    "value": "Australia"
+   },
+   "countryiso3code": "AUS",
+   "date": "2025",
+   "value": 27614411,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AU",
+    "value": "Australia"
+   },
+   "countryiso3code": "AUS",
+   "date": "2024",
+   "value": 27194286,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AU",
+    "value": "Australia"
+   },
+   "countryiso3code": "AUS",
+   "date": "2023",
+   "value": 26659922,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AU",
+    "value": "Australia"
+   },
+   "countryiso3code": "AUS",
+   "date": "2022",
+   "value": 26018721,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AU",
+    "value": "Australia"
+   },
+   "countryiso3code": "AUS",
+   "date": "2021",
+   "value": 25685412,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AU",
+    "value": "Australia"
+   },
+   "countryiso3code": "AUS",
+   "date": "2020",
+   "value": 25649248,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

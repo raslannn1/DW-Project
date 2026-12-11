@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 70,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1989",
+   "value": 70153,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1988",
+   "value": 70608,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1987",
+   "value": 71023,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1986",
+   "value": 71406,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1985",
+   "value": 71744,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1984",
+   "value": 72056,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1983",
+   "value": 72365,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1982",
+   "value": 72688,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1981",
+   "value": 72986,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1980",
+   "value": 73083,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1979",
+   "value": 72959,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1978",
+   "value": 72724,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1977",
+   "value": 72406,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1976",
+   "value": 72017,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1975",
+   "value": 71570,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1974",
+   "value": 71091,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1973",
+   "value": 70585,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1972",
+   "value": 70060,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1971",
+   "value": 69532,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1970",
+   "value": 68908,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1969",
+   "value": 67934,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1968",
+   "value": 66732,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1967",
+   "value": 65585,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1966",
+   "value": 64507,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1965",
+   "value": 63505,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1964",
+   "value": 62587,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1963",
+   "value": 61739,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1962",
+   "value": 60948,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1961",
+   "value": 60209,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DM",
+    "value": "Dominica"
+   },
+   "countryiso3code": "DMA",
+   "date": "1960",
+   "value": 59372,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2025",
+   "value": 11520487,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2024",
+   "value": 11427557,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2023",
+   "value": 11331265,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2022",
+   "value": 11230734,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2021",
+   "value": 11123476,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2020",
+   "value": 11008300,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2019",
+   "value": 10894043,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2018",
+   "value": 10782053,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2017",
+   "value": 10666843,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2016",
+   "value": 10551430,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2015",
+   "value": 10434829,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2014",
+   "value": 10315528,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2013",
+   "value": 10193833,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2012",
+   "value": 10070411,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2011",
+   "value": 9945621,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2010",
+   "value": 9820175,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2009",
+   "value": 9695265,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2008",
+   "value": 9573130,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2007",
+   "value": 9455658,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2006",
+   "value": 9341183,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2005",
+   "value": 9225034,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2004",
+   "value": 9104892,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2003",
+   "value": 8980620,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2002",
+   "value": 8852235,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2001",
+   "value": 8720283,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "2000",
+   "value": 8584190,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1999",
+   "value": 8446208,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1998",
+   "value": 8310362,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1997",
+   "value": 8174078,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1996",
+   "value": 8032894,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1995",
+   "value": 7888115,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1994",
+   "value": 7741694,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1993",
+   "value": 7594572,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1992",
+   "value": 7447474,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1991",
+   "value": 7299853,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1990",
+   "value": 7151166,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1989",
+   "value": 7002295,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1988",
+   "value": 6855734,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1987",
+   "value": 6712515,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1986",
+   "value": 6571208,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1985",
+   "value": 6430404,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1984",
+   "value": 6289040,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1983",
+   "value": 6147248,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1982",
+   "value": 6007114,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1981",
+   "value": 5868453,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1980",
+   "value": 5729037,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1979",
+   "value": 5589690,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1978",
+   "value": 5451882,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1977",
+   "value": 5315443,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1976",
+   "value": 5180404,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1975",
+   "value": 5046776,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1974",
+   "value": 4914197,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1973",
+   "value": 4782227,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1972",
+   "value": 4651883,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1971",
+   "value": 4524234,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1970",
+   "value": 4399290,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1969",
+   "value": 4277035,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1968",
+   "value": 4157189,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1967",
+   "value": 4038928,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1966",
+   "value": 3921847,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1965",
+   "value": 3808963,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1964",
+   "value": 3698559,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1963",
+   "value": 3588287,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1962",
+   "value": 3479936,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1961",
+   "value": 3373233,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DO",
+    "value": "Dominican Republic"
+   },
+   "countryiso3code": "DOM",
+   "date": "1960",
+   "value": 3268336,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EC",
+    "value": "Ecuador"
+   },
+   "countryiso3code": "ECU",
+   "date": "2025",
+   "value": 18289896,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EC",
+    "value": "Ecuador"
+   },
+   "countryiso3code": "ECU",
+   "date": "2024",
+   "value": 18135478,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EC",
+    "value": "Ecuador"
+   },
+   "countryiso3code": "ECU",
+   "date": "2023",
+   "value": 17980083,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "EC",
+    "value": "Ecuador"
+   },
+   "countryiso3code": "ECU",
+   "date": "2022",
+   "value": 17823897,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 73,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "2019",
+   "value": 1670177,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "2018",
+   "value": 1616422,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "2017",
+   "value": 1562396,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "2016",
+   "value": 1508186,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "2015",
+   "value": 1453923,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "2014",
+   "value": 1399828,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "2013",
+   "value": 1346218,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "2012",
+   "value": 1293483,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "2011",
+   "value": 1241835,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "2010",
+   "value": 1189085,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "2009",
+   "value": 1135673,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "2008",
+   "value": 1084530,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "2007",
+   "value": 1036044,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "2006",
+   "value": 990343,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "2005",
+   "value": 947367,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "2004",
+   "value": 899917,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "2003",
+   "value": 847862,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "2002",
+   "value": 797957,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "2001",
+   "value": 749836,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "2000",
+   "value": 703279,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1999",
+   "value": 667214,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1998",
+   "value": 641474,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1997",
+   "value": 616893,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1996",
+   "value": 593492,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1995",
+   "value": 571264,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1994",
+   "value": 550138,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1993",
+   "value": 530023,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1992",
+   "value": 510770,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1991",
+   "value": 492217,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1990",
+   "value": 474274,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1989",
+   "value": 456808,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1988",
+   "value": 439651,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1987",
+   "value": 422522,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1986",
+   "value": 404728,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1985",
+   "value": 385547,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1984",
+   "value": 364899,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1983",
+   "value": 343421,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1982",
+   "value": 322216,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1981",
+   "value": 303252,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1980",
+   "value": 288644,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1979",
+   "value": 279846,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1978",
+   "value": 276531,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1977",
+   "value": 276779,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1976",
+   "value": 281031,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1975",
+   "value": 287901,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1974",
+   "value": 294953,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1973",
+   "value": 302281,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1972",
+   "value": 309468,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1971",
+   "value": 315940,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1970",
+   "value": 320803,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1969",
+   "value": 322517,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1968",
+   "value": 318849,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1967",
+   "value": 311805,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1966",
+   "value": 304859,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1965",
+   "value": 298238,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1964",
+   "value": 291942,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1963",
+   "value": 285965,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1962",
+   "value": 280286,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1961",
+   "value": 274896,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GQ",
+    "value": "Equatorial Guinea"
+   },
+   "countryiso3code": "GNQ",
+   "date": "1960",
+   "value": 269807,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2025",
+   "value": 3607003,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2024",
+   "value": 3535603,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2023",
+   "value": 3470390,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2022",
+   "value": 3409447,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2021",
+   "value": 3350183,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2020",
+   "value": 3291271,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2019",
+   "value": 3240194,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2018",
+   "value": 3192760,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2017",
+   "value": 3150347,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2016",
+   "value": 3124698,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2015",
+   "value": 3105546,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2014",
+   "value": 3095173,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2013",
+   "value": 3074360,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2012",
+   "value": 3036988,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2011",
+   "value": 2998485,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2010",
+   "value": 2945186,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2009",
+   "value": 2887885,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2008",
+   "value": 2816327,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2007",
+   "value": 2743222,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2006",
+   "value": 2703502,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2005",
+   "value": 2661215,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2004",
+   "value": 2598284,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2003",
+   "value": 2493903,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2002",
+   "value": 2392978,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2001",
+   "value": 2312079,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "2000",
+   "value": 2247031,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "1999",
+   "value": 2212780,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "1998",
+   "value": 2180419,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "1997",
+   "value": 2152135,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "1996",
+   "value": 2128464,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "1995",
+   "value": 2025267,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "1994",
+   "value": 1913915,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "1993",
+   "value": 1856006,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "1992",
+   "value": 1798748,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "1991",
+   "value": 1919571,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "1990",
+   "value": 2032737,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "1989",
+   "value": 1987017,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "1988",
+   "value": 1938255,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "1987",
+   "value": 1888669,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ER",
+    "value": "Eritrea"
+   },
+   "countryiso3code": "ERI",
+   "date": "1986",
+   "value": 1845164,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

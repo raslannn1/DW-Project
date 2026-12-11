@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2025-DON550",
+   "PublicationDateAndTime": "2025-01-07T19:00:00Z",
+   "Title": "Trends of acute respiratory infection, including human metapneumovirus, in the Northern Hemisphere"
+  },
+  {
+   "UrlName": "2024-DON547",
+   "PublicationDateAndTime": "2024-12-27T19:00:00Z",
+   "Title": "Acute respiratory infections complicated by malaria (previously undiagnosed disease) - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2024-DON548",
+   "PublicationDateAndTime": "2024-12-20T19:00:00Z",
+   "Title": "Marburg virus disease - Rwanda"
+  },
+  {
+   "UrlName": "2024-DON546",
+   "PublicationDateAndTime": "2024-12-08T18:10:24Z",
+   "Title": "Undiagnosed disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2024-DON545",
+   "PublicationDateAndTime": "2024-12-05T19:00:00Z",
+   "Title": "Oropouche virus disease - Region of the Americas"
+  },
+  {
+   "UrlName": "2024-DON544",
+   "PublicationDateAndTime": "2024-11-13T19:00:00Z",
+   "Title": "Marburg virus disease - Rwanda"
+  },
+  {
+   "UrlName": "2024-DON543",
+   "PublicationDateAndTime": "2024-11-01T19:00:00Z",
+   "Title": "Marburg virus disease – Rwanda"
+  },
+  {
+   "UrlName": "2024-DON542",
+   "PublicationDateAndTime": "2024-10-31T15:41:37Z",
+   "Title": "Malaria - Ethiopia"
+  },
+  {
+   "UrlName": "2024-DON541",
+   "PublicationDateAndTime": "2024-10-25T18:00:00Z",
+   "Title": "Marburg virus disease – Rwanda"
+  },
+  {
+   "UrlName": "2024-DON540",
+   "PublicationDateAndTime": "2024-10-18T18:00:00Z",
+   "Title": "Marburg virus disease – Rwanda"
+  },
+  {
+   "UrlName": "2024-DON539",
+   "PublicationDateAndTime": "2024-10-11T18:00:00Z",
+   "Title": "Marburg virus disease – Rwanda"
+  },
+  {
+   "UrlName": "2024-DON538",
+   "PublicationDateAndTime": "2024-10-03T15:35:45Z",
+   "Title": "West Nile virus- Barbados"
+  },
+  {
+   "UrlName": "2024-DON536",
+   "PublicationDateAndTime": "2024-10-02T18:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus - Kingdom of Saudi Arabia"
+  },
+  {
+   "UrlName": "2024-DON537",
+   "PublicationDateAndTime": "2024-09-30T18:00:00Z",
+   "Title": "Marburg virus disease– The Republic of Rwanda"
+  },
+  {
+   "UrlName": "2024-DON534",
+   "PublicationDateAndTime": "2024-09-20T18:00:00Z",
+   "Title": "Avian Influenza A(H9N2)"
+  },
+  {
+   "UrlName": "2024-DON532",
+   "PublicationDateAndTime": "2024-09-04T12:39:30Z",
+   "Title": "Influenza A(H1N1) variant virus – Viet Nam"
+  },
+  {
+   "UrlName": "2024-DON533",
+   "PublicationDateAndTime": "2024-09-02T18:00:00Z",
+   "Title": "Avian Influenza A(H5N1)- Cambodia"
+  },
+  {
+   "UrlName": "2024-DON531",
+   "PublicationDateAndTime": "2024-08-30T13:42:46Z",
+   "Title": "Mpox - Sweden"
+  },
+  {
+   "UrlName": "2024-DON530",
+   "PublicationDateAndTime": "2024-08-23T18:00:00Z",
+   "Title": "Oropouche virus disease - Region of the Americas"
+  },
+  {
+   "UrlName": "2024-DON529",
+   "PublicationDateAndTime": "2024-08-23T10:29:03Z",
+   "Title": "Acute encephalitis syndrome due to Chandipura virus – India"
+  },
+  {
+   "UrlName": "2024-DON528",
+   "PublicationDateAndTime": "2024-08-22T18:00:00Z",
+   "Title": "Mpox – African Region"
+  },
+  {
+   "UrlName": "2024-DON527",
+   "PublicationDateAndTime": "2024-07-31T18:00:00Z",
+   "Title": "Antimicrobial Resistance, Hypervirulent Klebsiella pneumoniae - Global situation"
+  },
+  {
+   "UrlName": "2024-DON526",
+   "PublicationDateAndTime": "2024-07-22T18:00:00Z",
+   "Title": "Dengue – Iran (Islamic Republic of)"
+  },
+  {
+   "UrlName": "2024-DON525",
+   "PublicationDateAndTime": "2024-07-09T18:00:00Z",
+   "Title": "Mpox – South Africa"
+  },
+  {
+   "UrlName": "2024-DON524",
+   "PublicationDateAndTime": "2024-06-14T18:00:00Z",
+   "Title": "Human infection caused by avian Influenza A(H5N2)-Mexico"
+  },
+  {
+   "UrlName": "2024-DON522",
+   "PublicationDateAndTime": "2024-06-14T18:00:00Z",
+   "Title": "Mpox - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2024-DON523",
+   "PublicationDateAndTime": "2024-06-11T18:00:00Z",
+   "Title": "Avian Influenza A (H9N2)- India"
+  },
+  {
+   "UrlName": "2024-DON521",
+   "PublicationDateAndTime": "2024-06-11T08:45:54Z",
+   "Title": "Oropouche virus disease - Cuba"
+  },
+  {
+   "UrlName": "2024-DON519",
+   "PublicationDateAndTime": "2024-06-07T15:22:04Z",
+   "Title": "Avian Influenza A (H5N1) - Australia"
+  },
+  {
+   "UrlName": "2024-DON520",
+   "PublicationDateAndTime": "2024-06-05T18:00:00Z",
+   "Title": "Human infection caused by avian Influenza A(H5N2)- Mexico"
+  },
+  {
+   "UrlName": "2024-DON518",
+   "PublicationDateAndTime": "2024-05-30T18:00:00Z",
+   "Title": "Dengue - Global situation"
+  },
+  {
+   "UrlName": "2024-DON517",
+   "PublicationDateAndTime": "2024-05-08T18:00:00Z",
+   "Title": "Hepatitis E - Chad"
+  },
+  {
+   "UrlName": "2024-DON516",
+   "PublicationDateAndTime": "2024-05-08T16:24:14Z",
+   "Title": "Middle East respiratory syndrome coronavirus-Kingdom of Saudi Arabia"
+  },
+  {
+   "UrlName": "2024-DON514",
+   "PublicationDateAndTime": "2024-04-19T18:00:00Z",
+   "Title": "Avian Influenza A(H9N2)- Viet Nam"
+  },
+  {
+   "UrlName": "2024-DON513",
+   "PublicationDateAndTime": "2024-04-10T18:00:00Z",
+   "Title": "Rabies"
+  },
+  {
+   "UrlName": "2024-DON512",
+   "PublicationDateAndTime": "2024-04-09T06:27:43Z",
+   "Title": "Avian Influenza A(H5N1) – United States of America"
+  },
+  {
+   "UrlName": "2024-DON511",
+   "PublicationDateAndTime": "2024-04-02T18:00:00Z",
+   "Title": "Avian Influenza A(H5N1) – Viet Nam"
+  },
+  {
+   "UrlName": "2024-DON510",
+   "PublicationDateAndTime": "2024-03-20T19:00:00Z",
+   "Title": "Yellow fever – African Region (AFRO)"
+  },
+  {
+   "UrlName": "2024-DON509",
+   "PublicationDateAndTime": "2024-03-05T19:00:00Z",
+   "Title": "Psittacosis – European region"
+  },
+  {
+   "UrlName": "2024-DON508",
+   "PublicationDateAndTime": "2024-02-27T19:00:22Z",
+   "Title": "Nipah virus infection - Bangladesh"
+  }
+ ]
+}

@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 142,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1983",
+   "value": 22229,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1982",
+   "value": 22055,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1981",
+   "value": 21840,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1980",
+   "value": 21585,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1979",
+   "value": 21320,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1978",
+   "value": 21026,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1977",
+   "value": 20017,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1976",
+   "value": 19110,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1975",
+   "value": 19046,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1974",
+   "value": 19030,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1973",
+   "value": 18992,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1972",
+   "value": 18787,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1971",
+   "value": 18419,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1970",
+   "value": 18168,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1969",
+   "value": 18026,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1968",
+   "value": 17861,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1967",
+   "value": 17688,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1966",
+   "value": 17523,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1965",
+   "value": 17305,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1964",
+   "value": 16977,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1963",
+   "value": 16580,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1962",
+   "value": 16183,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1961",
+   "value": 15799,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1960",
+   "value": 15428,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2025",
+   "value": 240254,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2024",
+   "value": 235536,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2023",
+   "value": 230871,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2022",
+   "value": 226305,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2021",
+   "value": 221961,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2020",
+   "value": 217435,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2019",
+   "value": 213392,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2018",
+   "value": 210187,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2017",
+   "value": 206970,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2016",
+   "value": 203689,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2015",
+   "value": 200291,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2014",
+   "value": 196767,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2013",
+   "value": 193148,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2012",
+   "value": 189439,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2011",
+   "value": 185649,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2010",
+   "value": 181802,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2009",
+   "value": 177853,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2008",
+   "value": 173793,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2007",
+   "value": 169700,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2006",
+   "value": 165638,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2005",
+   "value": 161639,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2004",
+   "value": 157705,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2003",
+   "value": 153814,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2002",
+   "value": 149922,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2001",
+   "value": 146375,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "2000",
+   "value": 144018,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1999",
+   "value": 142442,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1998",
+   "value": 140751,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1997",
+   "value": 138922,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1996",
+   "value": 136962,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1995",
+   "value": 134895,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1994",
+   "value": 132732,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1993",
+   "value": 130467,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1992",
+   "value": 128110,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1991",
+   "value": 125697,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1990",
+   "value": 122980,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1989",
+   "value": 119979,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1988",
+   "value": 116939,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1987",
+   "value": 113919,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1986",
+   "value": 111150,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1985",
+   "value": 108658,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1984",
+   "value": 106394,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1983",
+   "value": 104380,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1982",
+   "value": 102508,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1981",
+   "value": 100615,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1980",
+   "value": 98544,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1979",
+   "value": 96252,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1978",
+   "value": 93794,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1977",
+   "value": 91301,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1976",
+   "value": 88922,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1975",
+   "value": 86708,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1974",
+   "value": 84672,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1973",
+   "value": 82798,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1972",
+   "value": 81041,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1971",
+   "value": 79330,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1970",
+   "value": 77626,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1969",
+   "value": 76083,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1968",
+   "value": 74765,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1967",
+   "value": 73596,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1966",
+   "value": 72576,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1965",
+   "value": 71680,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1964",
+   "value": 70865,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1963",
+   "value": 70112,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1962",
+   "value": 69403,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1961",
+   "value": 68707,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ST",
+    "value": "Sao Tome and Principe"
+   },
+   "countryiso3code": "STP",
+   "date": "1960",
+   "value": 68012,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SA",
+    "value": "Saudi Arabia"
+   },
+   "countryiso3code": "SAU",
+   "date": "2025",
+   "value": 36973555,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SA",
+    "value": "Saudi Arabia"
+   },
+   "countryiso3code": "SAU",
+   "date": "2024",
+   "value": 35300280,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SA",
+    "value": "Saudi Arabia"
+   },
+   "countryiso3code": "SAU",
+   "date": "2023",
+   "value": 33702731,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SA",
+    "value": "Saudi Arabia"
+   },
+   "countryiso3code": "SAU",
+   "date": "2022",
+   "value": 32175224,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SA",
+    "value": "Saudi Arabia"
+   },
+   "countryiso3code": "SAU",
+   "date": "2021",
+   "value": 30784383,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SA",
+    "value": "Saudi Arabia"
+   },
+   "countryiso3code": "SAU",
+   "date": "2020",
+   "value": 31552510,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SA",
+    "value": "Saudi Arabia"
+   },
+   "countryiso3code": "SAU",
+   "date": "2019",
+   "value": 30063799,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SA",
+    "value": "Saudi Arabia"
+   },
+   "countryiso3code": "SAU",
+   "date": "2018",
+   "value": 30196281,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SA",
+    "value": "Saudi Arabia"
+   },
+   "countryiso3code": "SAU",
+   "date": "2017",
+   "value": 30977355,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SA",
+    "value": "Saudi Arabia"
+   },
+   "countryiso3code": "SAU",
+   "date": "2016",
+   "value": 30954198,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

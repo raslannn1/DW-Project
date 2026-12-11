@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 141,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "2017",
+   "value": 205415,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "2016",
+   "value": 203499,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "2015",
+   "value": 201782,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "2014",
+   "value": 200037,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "2013",
+   "value": 198268,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "2012",
+   "value": 196498,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "2011",
+   "value": 194713,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "2010",
+   "value": 193023,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "2009",
+   "value": 191513,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "2008",
+   "value": 190107,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "2007",
+   "value": 188753,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "2006",
+   "value": 187709,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "2005",
+   "value": 186978,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "2004",
+   "value": 186249,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "2003",
+   "value": 185430,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "2002",
+   "value": 184471,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "2001",
+   "value": 183166,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "2000",
+   "value": 181685,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1999",
+   "value": 180275,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1998",
+   "value": 178905,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1997",
+   "value": 177547,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1996",
+   "value": 176071,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1995",
+   "value": 174571,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1994",
+   "value": 173159,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1993",
+   "value": 171774,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1992",
+   "value": 170331,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1991",
+   "value": 169368,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1990",
+   "value": 169042,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1989",
+   "value": 168768,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1988",
+   "value": 168346,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1987",
+   "value": 167661,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1986",
+   "value": 167061,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1985",
+   "value": 166849,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1984",
+   "value": 166796,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1983",
+   "value": 166714,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1982",
+   "value": 166484,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1981",
+   "value": 165678,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1980",
+   "value": 164322,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1979",
+   "value": 162882,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1978",
+   "value": 161375,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1977",
+   "value": 159753,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1976",
+   "value": 157113,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1975",
+   "value": 153344,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1974",
+   "value": 149431,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1973",
+   "value": 146516,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1972",
+   "value": 144538,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1971",
+   "value": 142503,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1970",
+   "value": 140400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1969",
+   "value": 138233,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1968",
+   "value": 136020,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1967",
+   "value": 133764,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1966",
+   "value": 131073,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1965",
+   "value": 127978,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1964",
+   "value": 124894,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1963",
+   "value": 121764,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1962",
+   "value": 118597,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1961",
+   "value": 115496,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "WS",
+    "value": "Samoa"
+   },
+   "countryiso3code": "WSM",
+   "date": "1960",
+   "value": 112490,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2025",
+   "value": 34109,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2024",
+   "value": 33977,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2023",
+   "value": 33860,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2022",
+   "value": 33755,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2021",
+   "value": 34252,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2020",
+   "value": 34770,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2019",
+   "value": 34663,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2018",
+   "value": 34522,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2017",
+   "value": 33825,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2016",
+   "value": 33101,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2015",
+   "value": 32897,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2014",
+   "value": 32655,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2013",
+   "value": 33041,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2012",
+   "value": 33469,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2011",
+   "value": 32620,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2010",
+   "value": 33270,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2009",
+   "value": 33066,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2008",
+   "value": 31662,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2007",
+   "value": 31211,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2006",
+   "value": 30184,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2005",
+   "value": 29836,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2004",
+   "value": 29457,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2003",
+   "value": 27843,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2002",
+   "value": 27491,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2001",
+   "value": 27143,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "2000",
+   "value": 26799,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1999",
+   "value": 26459,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1998",
+   "value": 26125,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1997",
+   "value": 25800,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1996",
+   "value": 25482,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1995",
+   "value": 25158,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1994",
+   "value": 24823,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1993",
+   "value": 24472,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1992",
+   "value": 24125,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1991",
+   "value": 23797,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1990",
+   "value": 23475,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1989",
+   "value": 23154,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1988",
+   "value": 22843,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1987",
+   "value": 22686,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1986",
+   "value": 22636,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1985",
+   "value": 22485,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SM",
+    "value": "San Marino"
+   },
+   "countryiso3code": "SMR",
+   "date": "1984",
+   "value": 22346,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

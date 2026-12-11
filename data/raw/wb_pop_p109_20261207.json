@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 109,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1983",
+   "value": 26446,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1982",
+   "value": 26255,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1981",
+   "value": 25673,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1980",
+   "value": 25512,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1979",
+   "value": 25575,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1978",
+   "value": 25028,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1977",
+   "value": 24442,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1976",
+   "value": 24058,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1975",
+   "value": 23846,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1974",
+   "value": 23451,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1973",
+   "value": 22785,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1972",
+   "value": 22132,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1971",
+   "value": 21600,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1970",
+   "value": 21140,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1969",
+   "value": 21084,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1968",
+   "value": 20835,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1967",
+   "value": 20175,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1966",
+   "value": 19610,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1965",
+   "value": 19195,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1964",
+   "value": 18755,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1963",
+   "value": 18093,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1962",
+   "value": 17443,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1961",
+   "value": 16877,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LI",
+    "value": "Liechtenstein"
+   },
+   "countryiso3code": "LIE",
+   "date": "1960",
+   "value": 16451,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2025",
+   "value": 2888774,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2024",
+   "value": 2888278,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2023",
+   "value": 2871585,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2022",
+   "value": 2831639,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2021",
+   "value": 2808380,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2020",
+   "value": 2810369,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2019",
+   "value": 2811089,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2018",
+   "value": 2819200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2017",
+   "value": 2842639,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2016",
+   "value": 2877325,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2015",
+   "value": 2911109,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2014",
+   "value": 2937253,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2013",
+   "value": 2961250,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2012",
+   "value": 2989139,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2011",
+   "value": 3028115,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2010",
+   "value": 3097282,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2009",
+   "value": 3162916,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2008",
+   "value": 3198231,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2007",
+   "value": 3231294,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2006",
+   "value": 3269909,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2005",
+   "value": 3322528,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2004",
+   "value": 3377075,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2003",
+   "value": 3415213,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2002",
+   "value": 3443067,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2001",
+   "value": 3470818,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "2000",
+   "value": 3499536,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1999",
+   "value": 3524238,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1998",
+   "value": 3549331,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1997",
+   "value": 3575137,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1996",
+   "value": 3601613,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1995",
+   "value": 3629102,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1994",
+   "value": 3657144,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1993",
+   "value": 3682613,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1992",
+   "value": 3700114,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1991",
+   "value": 3704134,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1990",
+   "value": 3697838,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1989",
+   "value": 3684255,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1988",
+   "value": 3655049,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1987",
+   "value": 3616367,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1986",
+   "value": 3578914,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1985",
+   "value": 3544543,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1984",
+   "value": 3514205,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1983",
+   "value": 3485192,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1982",
+   "value": 3457179,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1981",
+   "value": 3432947,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1980",
+   "value": 3413202,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1979",
+   "value": 3397842,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1978",
+   "value": 3379514,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1977",
+   "value": 3355036,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1976",
+   "value": 3328664,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1975",
+   "value": 3301652,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1974",
+   "value": 3273894,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1973",
+   "value": 3244438,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1972",
+   "value": 3213622,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1971",
+   "value": 3179041,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1970",
+   "value": 3139689,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1969",
+   "value": 3107321,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1968",
+   "value": 3078850,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1967",
+   "value": 3044400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1966",
+   "value": 3008050,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1965",
+   "value": 2971450,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1964",
+   "value": 2935200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1963",
+   "value": 2898950,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1962",
+   "value": 2863350,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1961",
+   "value": 2823550,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LT",
+    "value": "Lithuania"
+   },
+   "countryiso3code": "LTU",
+   "date": "1960",
+   "value": 2778550,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2025",
+   "value": 686970,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2024",
+   "value": 677012,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2023",
+   "value": 666430,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2022",
+   "value": 653103,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2021",
+   "value": 640064,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2020",
+   "value": 630419,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2019",
+   "value": 620001,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2018",
+   "value": 607950,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2017",
+   "value": 596336,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2016",
+   "value": 582014,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 3,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2023",
+   "value": 4519904,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2022",
+   "value": 4497310,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2021",
+   "value": 4479167,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2020",
+   "value": 4459302,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2019",
+   "value": 4443134,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2018",
+   "value": 4407658,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2017",
+   "value": 4366140,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2016",
+   "value": 4341333,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2015",
+   "value": 4314191,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2014",
+   "value": 4286546,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2013",
+   "value": 4257682,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2012",
+   "value": 4228445,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2011",
+   "value": 4201107,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2010",
+   "value": 4173335,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2009",
+   "value": 4146899,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2008",
+   "value": 4124966,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2007",
+   "value": 4098855,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2006",
+   "value": 4072929,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2005",
+   "value": 4049468,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2004",
+   "value": 4080569,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2003",
+   "value": 4050990,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2002",
+   "value": 4018796,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2001",
+   "value": 3987087,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "2000",
+   "value": 3956229,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1999",
+   "value": 3925229,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1998",
+   "value": 3893594,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1997",
+   "value": 3861673,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1996",
+   "value": 3829184,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1995",
+   "value": 3795917,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1994",
+   "value": 3763806,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1993",
+   "value": 3735156,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1992",
+   "value": 3706523,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1991",
+   "value": 3677765,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1990",
+   "value": 3654949,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1989",
+   "value": 3634409,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1988",
+   "value": 3610609,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1987",
+   "value": 3586018,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1986",
+   "value": 3559870,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1985",
+   "value": 3530570,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1984",
+   "value": 3502418,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1983",
+   "value": 3476621,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1982",
+   "value": 3450895,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1981",
+   "value": 3425354,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1980",
+   "value": 3399087,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1979",
+   "value": 3373242,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1978",
+   "value": 3348386,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1977",
+   "value": 3322722,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1976",
+   "value": 3296410,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1975",
+   "value": 3269733,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1974",
+   "value": 3242803,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1973",
+   "value": 3215024,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1972",
+   "value": 3185617,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1971",
+   "value": 3148560,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1970",
+   "value": 3104308,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1969",
+   "value": 3055925,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1968",
+   "value": 3002786,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1967",
+   "value": 2948759,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1966",
+   "value": 2894435,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1965",
+   "value": 2839698,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1964",
+   "value": 2784804,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1963",
+   "value": 2728278,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1962",
+   "value": 2670187,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1961",
+   "value": 2614258,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "S3",
+    "value": "Caribbean small states"
+   },
+   "countryiso3code": "CSS",
+   "date": "1960",
+   "value": 2558348,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2025",
+   "value": 99814596,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2024",
+   "value": 100061963,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2023",
+   "value": 100183707,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2022",
+   "value": 100071871,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2021",
+   "value": 100205732,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2020",
+   "value": 101215763,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2019",
+   "value": 101864274,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2018",
+   "value": 102074201,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2017",
+   "value": 102337501,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2016",
+   "value": 102647939,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2015",
+   "value": 102973167,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2014",
+   "value": 103280478,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2013",
+   "value": 103570062,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2012",
+   "value": 103929494,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2011",
+   "value": 104174038,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2010",
+   "value": 104421447,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2009",
+   "value": 104800475,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2008",
+   "value": 105001883,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2007",
+   "value": 105378748,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2006",
+   "value": 105772481,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2005",
+   "value": 106041911,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2004",
+   "value": 106331716,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2003",
+   "value": 106624167,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2002",
+   "value": 106959751,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2001",
+   "value": 107660041,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "2000",
+   "value": 108447824,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1999",
+   "value": 109060951,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1998",
+   "value": 109238340,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1997",
+   "value": 109422013,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1996",
+   "value": 109626194,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1995",
+   "value": 109864246,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1994",
+   "value": 110021594,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1993",
+   "value": 110041924,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1992",
+   "value": 110111454,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1991",
+   "value": 110469467,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "B8",
+    "value": "Central Europe and the Baltics"
+   },
+   "countryiso3code": "CEB",
+   "date": "1990",
+   "value": 110743128,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

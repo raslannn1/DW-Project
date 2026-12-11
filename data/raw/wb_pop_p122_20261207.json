@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 122,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "2003",
+   "value": 19392475,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "2002",
+   "value": 18958338,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "2001",
+   "value": 18537729,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "2000",
+   "value": 18129653,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1999",
+   "value": 17734506,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1998",
+   "value": 17340464,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1997",
+   "value": 16949982,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1996",
+   "value": 16492480,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1995",
+   "value": 15960530,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1994",
+   "value": 15033853,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1993",
+   "value": 14051192,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1992",
+   "value": 13613316,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1991",
+   "value": 13352090,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1990",
+   "value": 13094537,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1989",
+   "value": 12906842,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1988",
+   "value": 12800558,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1987",
+   "value": 12822574,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1986",
+   "value": 12770578,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1985",
+   "value": 12548949,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1984",
+   "value": 12315954,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1983",
+   "value": 12073822,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1982",
+   "value": 11824370,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1981",
+   "value": 11568127,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1980",
+   "value": 11336221,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1979",
+   "value": 11028809,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1978",
+   "value": 10618250,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1977",
+   "value": 10224975,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1976",
+   "value": 9867209,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1975",
+   "value": 9540817,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1974",
+   "value": 9236093,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1973",
+   "value": 8954242,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1972",
+   "value": 8692935,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1971",
+   "value": 8456317,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1970",
+   "value": 8250506,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1969",
+   "value": 8066951,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1968",
+   "value": 7892613,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1967",
+   "value": 7724550,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1966",
+   "value": 7562990,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1965",
+   "value": 7406421,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1964",
+   "value": 7255061,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1963",
+   "value": 7109828,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1962",
+   "value": 6969364,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1961",
+   "value": 6834936,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MZ",
+    "value": "Mozambique"
+   },
+   "countryiso3code": "MOZ",
+   "date": "1960",
+   "value": 6713695,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2025",
+   "value": 54850648,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2024",
+   "value": 54500091,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2023",
+   "value": 54133798,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2022",
+   "value": 53756787,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2021",
+   "value": 53387102,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2020",
+   "value": 53016522,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2019",
+   "value": 52640713,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2018",
+   "value": 52272247,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2017",
+   "value": 51894938,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2016",
+   "value": 51495696,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2015",
+   "value": 51089056,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2014",
+   "value": 50681634,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2013",
+   "value": 50262658,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2012",
+   "value": 49837446,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2011",
+   "value": 49419820,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2010",
+   "value": 49024382,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2009",
+   "value": 48660459,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2008",
+   "value": 48390793,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2007",
+   "value": 48125043,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2006",
+   "value": 47785135,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2005",
+   "value": 47438365,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2004",
+   "value": 47068772,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2003",
+   "value": 46667192,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2002",
+   "value": 46232653,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2001",
+   "value": 45771139,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "2000",
+   "value": 45290841,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1999",
+   "value": 44787724,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1998",
+   "value": 44257793,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1997",
+   "value": 43708798,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1996",
+   "value": 43154860,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1995",
+   "value": 42605338,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1994",
+   "value": 42055143,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1993",
+   "value": 41502429,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1992",
+   "value": 40950342,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1991",
+   "value": 40394154,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1990",
+   "value": 39817251,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1989",
+   "value": 39214618,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1988",
+   "value": 38600927,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1987",
+   "value": 37971594,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1986",
+   "value": 37314878,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1985",
+   "value": 36622827,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1984",
+   "value": 35899313,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1983",
+   "value": 35162715,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1982",
+   "value": 34482965,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1981",
+   "value": 33858783,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1980",
+   "value": 33227204,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1979",
+   "value": 32596550,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1978",
+   "value": 31972976,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1977",
+   "value": 31355966,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1976",
+   "value": 30758811,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1975",
+   "value": 30176565,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1974",
+   "value": 29598167,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1973",
+   "value": 29026388,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1972",
+   "value": 28428324,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1971",
+   "value": 27807219,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MM",
+    "value": "Myanmar"
+   },
+   "countryiso3code": "MMR",
+   "date": "1970",
+   "value": 27193016,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

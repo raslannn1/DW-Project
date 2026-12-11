@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 15,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "2011",
+   "value": 1473150474,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "2010",
+   "value": 1439523833,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "2009",
+   "value": 1406183959,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "2008",
+   "value": 1373399219,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "2007",
+   "value": 1340998472,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "2006",
+   "value": 1308968303,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "2005",
+   "value": 1277967408,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "2004",
+   "value": 1248036270,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "2003",
+   "value": 1218666073,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "2002",
+   "value": 1189530628,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "2001",
+   "value": 1160894927,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "2000",
+   "value": 1133038937,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1999",
+   "value": 1105789415,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1998",
+   "value": 1078865900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1997",
+   "value": 1052053842,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1996",
+   "value": 1025465846,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1995",
+   "value": 998975907,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1994",
+   "value": 973051440,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1993",
+   "value": 947533170,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1992",
+   "value": 922133163,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1991",
+   "value": 897904126,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1990",
+   "value": 874871160,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1989",
+   "value": 852198282,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1988",
+   "value": 829868621,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1987",
+   "value": 807940566,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1986",
+   "value": 786295572,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1985",
+   "value": 765174072,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1984",
+   "value": 744591939,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1983",
+   "value": 724666622,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1982",
+   "value": 704856753,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1981",
+   "value": 685700538,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1980",
+   "value": 667547684,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1979",
+   "value": 649528662,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1978",
+   "value": 631837063,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1977",
+   "value": 615254706,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1976",
+   "value": 599574276,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1975",
+   "value": 584189408,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1974",
+   "value": 568967074,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1973",
+   "value": 553791860,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1972",
+   "value": 539163552,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1971",
+   "value": 525845663,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1970",
+   "value": 512972020,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1969",
+   "value": 499663128,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1968",
+   "value": 486466456,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1967",
+   "value": 473641319,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1966",
+   "value": 461276474,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1965",
+   "value": 449336594,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1964",
+   "value": 437754580,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1963",
+   "value": 426595648,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1962",
+   "value": 415842864,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1961",
+   "value": 405466111,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XG",
+    "value": "IDA total"
+   },
+   "countryiso3code": "IDA",
+   "date": "1960",
+   "value": 395487385,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2025",
+   "value": 2330425681,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2024",
+   "value": 2328876323,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2023",
+   "value": 2326294294,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2022",
+   "value": 2323799602,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2021",
+   "value": 2320127658,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2020",
+   "value": 2316152452,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2019",
+   "value": 2308878047,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2018",
+   "value": 2298394042,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2017",
+   "value": 2285870134,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2016",
+   "value": 2270841806,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2015",
+   "value": 2256126712,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2014",
+   "value": 2241122152,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2013",
+   "value": 2225005187,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2012",
+   "value": 2209319631,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2011",
+   "value": 2193171336,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2010",
+   "value": 2179525352,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2009",
+   "value": 2167303374,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2008",
+   "value": 2153941306,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2007",
+   "value": 2139958608,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2006",
+   "value": 2126122277,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2005",
+   "value": 2112603351,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2004",
+   "value": 2099412663,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2003",
+   "value": 2086139068,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2002",
+   "value": 2072599555,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2001",
+   "value": 2058600486,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "2000",
+   "value": 2043581322,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1999",
+   "value": 2027628907,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1998",
+   "value": 2010169496,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1997",
+   "value": 1991505992,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1996",
+   "value": 1972254664,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1995",
+   "value": 1952702058,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1994",
+   "value": 1932650915,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1993",
+   "value": 1912010271,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1992",
+   "value": 1890820460,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1991",
+   "value": 1868272190,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1990",
+   "value": 1844718134,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1989",
+   "value": 1819952808,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1988",
+   "value": 1793220326,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1987",
+   "value": 1765799733,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1986",
+   "value": 1738504785,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1985",
+   "value": 1712585483,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1984",
+   "value": 1688121991,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1983",
+   "value": 1664394629,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1982",
+   "value": 1639793804,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1981",
+   "value": 1615106897,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1980",
+   "value": 1592439385,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1979",
+   "value": 1570272872,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "V3",
+    "value": "Late-demographic dividend"
+   },
+   "countryiso3code": "LTE",
+   "date": "1978",
+   "value": 1547677040,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

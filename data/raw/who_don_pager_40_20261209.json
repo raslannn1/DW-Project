@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2026-DON592",
+   "PublicationDateAndTime": "2026-01-26T19:00:00Z",
+   "Title": "Marburg virus disease- Ethiopia"
+  },
+  {
+   "UrlName": "2025-DON591",
+   "PublicationDateAndTime": "2025-12-24T05:38:07Z",
+   "Title": "Middle East respiratory syndrome coronavirus - Global update"
+  },
+  {
+   "UrlName": "2025-DON586",
+   "PublicationDateAndTime": "2025-12-10T19:00:00Z",
+   "Title": "Seasonal influenza - Global situation"
+  },
+  {
+   "UrlName": "2025-DON587",
+   "PublicationDateAndTime": "2025-12-05T19:00:00Z",
+   "Title": "Broader transmission of mpox due to clade Ib MPXV – Global situation"
+  },
+  {
+   "UrlName": "2025-DON590",
+   "PublicationDateAndTime": "2025-12-05T16:36:27Z",
+   "Title": "Avian Influenza A(H5N5)- United States of America"
+  },
+  {
+   "UrlName": "2025-DON589",
+   "PublicationDateAndTime": "2025-12-01T19:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "DON588",
+   "PublicationDateAndTime": "2025-11-21T19:00:00Z",
+   "Title": "Diphtheria - African Region (AFRO)"
+  },
+  {
+   "UrlName": "2025-DON585",
+   "PublicationDateAndTime": "2025-11-21T16:00:11Z",
+   "Title": "Marburg virus disease- Ethiopia"
+  },
+  {
+   "UrlName": "2025-DON584",
+   "PublicationDateAndTime": "2025-11-05T15:07:26Z",
+   "Title": "Rift Valley fever- Mauritania and Senegal"
+  },
+  {
+   "UrlName": "2025-DON581",
+   "PublicationDateAndTime": "2025-10-03T11:25:30Z",
+   "Title": "Chikungunya virus disease- Global situation"
+  },
+  {
+   "UrlName": "2025-DON582",
+   "PublicationDateAndTime": "2025-09-18T18:00:00Z",
+   "Title": "Nipah virus infection - Bangladesh"
+  },
+  {
+   "UrlName": "2025-DON580",
+   "PublicationDateAndTime": "2025-09-05T18:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2025-DON579",
+   "PublicationDateAndTime": "2025-08-29T18:00:00Z",
+   "Title": "Cholera – Multi-country with a focus on countries experiencing current surges"
+  },
+  {
+   "UrlName": "2025-DON578",
+   "PublicationDateAndTime": "2025-08-20T16:06:59Z",
+   "Title": "Circulating vaccine-derived poliovirus type 1- Israel"
+  },
+  {
+   "UrlName": "2025-DON577",
+   "PublicationDateAndTime": "2025-08-06T10:48:42Z",
+   "Title": "Nipah Virus Infection - India"
+  },
+  {
+   "UrlName": "2025-DON576",
+   "PublicationDateAndTime": "2025-07-24T18:00:00Z",
+   "Title": "Rabies - Timor-Leste"
+  },
+  {
+   "UrlName": "2025-DON575",
+   "PublicationDateAndTime": "2025-07-05T05:41:27Z",
+   "Title": "Avian Influenza A(H5N1) - Cambodia"
+  },
+  {
+   "UrlName": "2025-DON573",
+   "PublicationDateAndTime": "2025-05-29T16:05:07Z",
+   "Title": "Anthrax – Thailand"
+  },
+  {
+   "UrlName": "2025-DON572",
+   "PublicationDateAndTime": "2025-05-28T09:21:09Z",
+   "Title": "COVID-19 - Global Situation"
+  },
+  {
+   "UrlName": "2025-DON571",
+   "PublicationDateAndTime": "2025-05-20T13:26:10Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 (cVDPV2) - Papua New Guinea"
+  },
+  {
+   "UrlName": "2025-DON570",
+   "PublicationDateAndTime": "2025-05-16T18:00:00Z",
+   "Title": "Yellow fever - Region of the Americas"
+  },
+  {
+   "UrlName": "2025-DON568",
+   "PublicationDateAndTime": "2025-05-13T18:00:00Z",
+   "Title": "Measles - Morocco"
+  },
+  {
+   "UrlName": "2025-DON569",
+   "PublicationDateAndTime": "2025-05-12T16:48:46Z",
+   "Title": "Middle East respiratory syndrome coronavirus - Kingdom of Saudi Arabia"
+  },
+  {
+   "UrlName": "2025-DON567",
+   "PublicationDateAndTime": "2025-05-12T15:53:32Z",
+   "Title": "Chikungunya - La Réunion and Mayotte"
+  },
+  {
+   "UrlName": "2025-DON565",
+   "PublicationDateAndTime": "2025-04-28T18:00:00Z",
+   "Title": "Measles – Region of the Americas"
+  },
+  {
+   "UrlName": "2025-DON566",
+   "PublicationDateAndTime": "2025-04-26T18:00:00Z",
+   "Title": "Sudan virus disease – Uganda"
+  },
+  {
+   "UrlName": "2025-DON564",
+   "PublicationDateAndTime": "2025-04-17T18:08:00Z",
+   "Title": "Avian Influenza A(H5N1) - Mexico"
+  },
+  {
+   "UrlName": "2025-DON563",
+   "PublicationDateAndTime": "2025-04-11T10:58:47Z",
+   "Title": "Invasive meningococcal disease - Kingdom of Saudi Arabia"
+  },
+  {
+   "UrlName": "2025-DON562",
+   "PublicationDateAndTime": "2025-03-28T19:00:00Z",
+   "Title": "Cholera - Angola"
+  },
+  {
+   "UrlName": "2025-DON561",
+   "PublicationDateAndTime": "2025-03-27T19:00:00Z",
+   "Title": "Measles - United States of America"
+  },
+  {
+   "UrlName": "2025-DON559",
+   "PublicationDateAndTime": "2025-03-13T19:00:00Z",
+   "Title": "Marburg virus disease– United Republic of Tanzania"
+  },
+  {
+   "UrlName": "2025-DON560",
+   "PublicationDateAndTime": "2025-03-13T19:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus - Kingdom of Saudi Arabia"
+  },
+  {
+   "UrlName": "2025-DON558",
+   "PublicationDateAndTime": "2025-03-08T19:00:00Z",
+   "Title": "Sudan virus disease – Uganda"
+  },
+  {
+   "UrlName": "2025-DON557",
+   "PublicationDateAndTime": "2025-03-03T19:38:57Z",
+   "Title": "Cluster of community deaths in Basankusu, Equateur- Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2025-DON556",
+   "PublicationDateAndTime": "2025-02-21T17:09:42Z",
+   "Title": "Sudan virus disease - Uganda"
+  },
+  {
+   "UrlName": "2025-DON554",
+   "PublicationDateAndTime": "2025-02-14T19:00:00Z",
+   "Title": "Marburg Virus Disease–United Republic of Tanzania"
+  },
+  {
+   "UrlName": "2025-DON555",
+   "PublicationDateAndTime": "2025-02-01T07:00:00Z",
+   "Title": "Sudan virus disease – Uganda"
+  },
+  {
+   "UrlName": "2025-DON549",
+   "PublicationDateAndTime": "2025-01-29T19:00:00Z",
+   "Title": "Zika virus disease – India"
+  },
+  {
+   "UrlName": "2025-DON553",
+   "PublicationDateAndTime": "2025-01-20T14:09:04Z",
+   "Title": "Chapare haemorrhagic fever- the Plurinational State of Bolivia"
+  },
+  {
+   "UrlName": "2025-DON552",
+   "PublicationDateAndTime": "2025-01-14T19:00:00Z",
+   "Title": "Outbreak of suspected Marburg Virus Disease– United Republic of Tanzania"
+  }
+ ]
+}

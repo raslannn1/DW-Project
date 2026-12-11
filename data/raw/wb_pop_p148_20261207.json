@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 148,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1977",
+   "value": 4840501,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1976",
+   "value": 4789507,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1975",
+   "value": 4739105,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1974",
+   "value": 4689623,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1973",
+   "value": 4641445,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1972",
+   "value": 4596622,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1971",
+   "value": 4557449,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1970",
+   "value": 4538223,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1969",
+   "value": 4518607,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1968",
+   "value": 4483915,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1967",
+   "value": 4449367,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1966",
+   "value": 4411666,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1965",
+   "value": 4370983,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1964",
+   "value": 4327341,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1963",
+   "value": 4282017,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1962",
+   "value": 4238188,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1961",
+   "value": 4191667,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SK",
+    "value": "Slovak Republic"
+   },
+   "countryiso3code": "SVK",
+   "date": "1960",
+   "value": 4068095,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2025",
+   "value": 2130986,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2024",
+   "value": 2127400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2023",
+   "value": 2120461,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2022",
+   "value": 2112076,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2021",
+   "value": 2108079,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2020",
+   "value": 2102419,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2019",
+   "value": 2088385,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2018",
+   "value": 2073894,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2017",
+   "value": 2066388,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2016",
+   "value": 2065042,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2015",
+   "value": 2063531,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2014",
+   "value": 2061980,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2013",
+   "value": 2059953,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2012",
+   "value": 2057159,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2011",
+   "value": 2052843,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2010",
+   "value": 2048583,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2009",
+   "value": 2039669,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2008",
+   "value": 2021316,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2007",
+   "value": 2018122,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2006",
+   "value": 2006868,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2005",
+   "value": 2000474,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2004",
+   "value": 1997012,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2003",
+   "value": 1995733,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2002",
+   "value": 1994530,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2001",
+   "value": 1992060,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "2000",
+   "value": 1988925,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1999",
+   "value": 1983045,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1998",
+   "value": 1981629,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1997",
+   "value": 1985956,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1996",
+   "value": 1988628,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1995",
+   "value": 1989872,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1994",
+   "value": 1989443,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1993",
+   "value": 1991746,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1992",
+   "value": 1996498,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1991",
+   "value": 1999429,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1990",
+   "value": 1998161,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1989",
+   "value": 1996351,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1988",
+   "value": 1995196,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1987",
+   "value": 1989776,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1986",
+   "value": 1965964,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1985",
+   "value": 1941641,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1984",
+   "value": 1932154,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1983",
+   "value": 1922321,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1982",
+   "value": 1910334,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1981",
+   "value": 1906531,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1980",
+   "value": 1901315,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1979",
+   "value": 1882599,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1978",
+   "value": 1862548,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1977",
+   "value": 1842377,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1976",
+   "value": 1820249,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1975",
+   "value": 1793581,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1974",
+   "value": 1776132,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1973",
+   "value": 1766697,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1972",
+   "value": 1752233,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1971",
+   "value": 1738335,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1970",
+   "value": 1724891,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1969",
+   "value": 1713874,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1968",
+   "value": 1704546,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1967",
+   "value": 1689528,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1966",
+   "value": 1669905,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1965",
+   "value": 1649160,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1964",
+   "value": 1632114,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1963",
+   "value": 1616971,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1962",
+   "value": 1603649,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1961",
+   "value": 1594131,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SI",
+    "value": "Slovenia"
+   },
+   "countryiso3code": "SVN",
+   "date": "1960",
+   "value": 1584720,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SB",
+    "value": "Solomon Islands"
+   },
+   "countryiso3code": "SLB",
+   "date": "2025",
+   "value": 838645,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SB",
+    "value": "Solomon Islands"
+   },
+   "countryiso3code": "SLB",
+   "date": "2024",
+   "value": 819198,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SB",
+    "value": "Solomon Islands"
+   },
+   "countryiso3code": "SLB",
+   "date": "2023",
+   "value": 800005,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SB",
+    "value": "Solomon Islands"
+   },
+   "countryiso3code": "SLB",
+   "date": "2022",
+   "value": 781066,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SB",
+    "value": "Solomon Islands"
+   },
+   "countryiso3code": "SLB",
+   "date": "2021",
+   "value": 762591,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SB",
+    "value": "Solomon Islands"
+   },
+   "countryiso3code": "SLB",
+   "date": "2020",
+   "value": 744498,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SB",
+    "value": "Solomon Islands"
+   },
+   "countryiso3code": "SLB",
+   "date": "2019",
+   "value": 728147,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SB",
+    "value": "Solomon Islands"
+   },
+   "countryiso3code": "SLB",
+   "date": "2018",
+   "value": 709101,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SB",
+    "value": "Solomon Islands"
+   },
+   "countryiso3code": "SLB",
+   "date": "2017",
+   "value": 685672,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SB",
+    "value": "Solomon Islands"
+   },
+   "countryiso3code": "SLB",
+   "date": "2016",
+   "value": 662379,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SB",
+    "value": "Solomon Islands"
+   },
+   "countryiso3code": "SLB",
+   "date": "2015",
+   "value": 639415,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SB",
+    "value": "Solomon Islands"
+   },
+   "countryiso3code": "SLB",
+   "date": "2014",
+   "value": 616908,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SB",
+    "value": "Solomon Islands"
+   },
+   "countryiso3code": "SLB",
+   "date": "2013",
+   "value": 594945,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SB",
+    "value": "Solomon Islands"
+   },
+   "countryiso3code": "SLB",
+   "date": "2012",
+   "value": 573606,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SB",
+    "value": "Solomon Islands"
+   },
+   "countryiso3code": "SLB",
+   "date": "2011",
+   "value": 552945,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SB",
+    "value": "Solomon Islands"
+   },
+   "countryiso3code": "SLB",
+   "date": "2010",
+   "value": 532968,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

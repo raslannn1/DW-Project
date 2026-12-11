@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 18,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T2",
+    "value": "Latin America & the Caribbean (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TLA",
+   "date": "1975",
+   "value": 308171037,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T2",
+    "value": "Latin America & the Caribbean (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TLA",
+   "date": "1974",
+   "value": 300937685,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T2",
+    "value": "Latin America & the Caribbean (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TLA",
+   "date": "1973",
+   "value": 293783764,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T2",
+    "value": "Latin America & the Caribbean (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TLA",
+   "date": "1972",
+   "value": 286726529,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T2",
+    "value": "Latin America & the Caribbean (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TLA",
+   "date": "1971",
+   "value": 279784152,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T2",
+    "value": "Latin America & the Caribbean (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TLA",
+   "date": "1970",
+   "value": 272962813,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T2",
+    "value": "Latin America & the Caribbean (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TLA",
+   "date": "1969",
+   "value": 266211242,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T2",
+    "value": "Latin America & the Caribbean (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TLA",
+   "date": "1968",
+   "value": 259494716,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T2",
+    "value": "Latin America & the Caribbean (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TLA",
+   "date": "1967",
+   "value": 252838271,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T2",
+    "value": "Latin America & the Caribbean (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TLA",
+   "date": "1966",
+   "value": 246239963,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T2",
+    "value": "Latin America & the Caribbean (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TLA",
+   "date": "1965",
+   "value": 239708690,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T2",
+    "value": "Latin America & the Caribbean (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TLA",
+   "date": "1964",
+   "value": 233255631,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T2",
+    "value": "Latin America & the Caribbean (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TLA",
+   "date": "1963",
+   "value": 226899749,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T2",
+    "value": "Latin America & the Caribbean (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TLA",
+   "date": "1962",
+   "value": 220668336,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T2",
+    "value": "Latin America & the Caribbean (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TLA",
+   "date": "1961",
+   "value": 214582669,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T2",
+    "value": "Latin America & the Caribbean (IDA & IBRD countries)"
+   },
+   "countryiso3code": "TLA",
+   "date": "1960",
+   "value": 208671107,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2025",
+   "value": 1214167506,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2024",
+   "value": 1186668913,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2023",
+   "value": 1159744187,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2022",
+   "value": 1133564482,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2021",
+   "value": 1108233065,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2020",
+   "value": 1082754466,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2019",
+   "value": 1057170371,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2018",
+   "value": 1032309742,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2017",
+   "value": 1008260714,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2016",
+   "value": 984757534,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2015",
+   "value": 961916563,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2014",
+   "value": 939749332,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2013",
+   "value": 917783039,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2012",
+   "value": 896237933,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2011",
+   "value": 875269186,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2010",
+   "value": 854941316,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2009",
+   "value": 835266189,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2008",
+   "value": 815835455,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2007",
+   "value": 797076099,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2006",
+   "value": 778789026,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2005",
+   "value": 760310134,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2004",
+   "value": 742302769,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2003",
+   "value": 724713713,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2002",
+   "value": 706880665,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2001",
+   "value": 689505567,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "2000",
+   "value": 673273787,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1999",
+   "value": 657282408,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1998",
+   "value": 641091745,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1997",
+   "value": 624981579,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1996",
+   "value": 609120975,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1995",
+   "value": 593309261,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1994",
+   "value": 577710180,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1993",
+   "value": 562170402,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1992",
+   "value": 546604195,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1991",
+   "value": 532302593,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1990",
+   "value": 519409097,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1989",
+   "value": 506714983,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1988",
+   "value": 494131962,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1987",
+   "value": 481815896,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1986",
+   "value": 469592022,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1985",
+   "value": 457620394,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1984",
+   "value": 445720500,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1983",
+   "value": 433952303,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1982",
+   "value": 422407532,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1981",
+   "value": 411913184,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1980",
+   "value": 402878077,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1979",
+   "value": 393589836,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1978",
+   "value": 383545587,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1977",
+   "value": 374175288,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1976",
+   "value": 365443826,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1975",
+   "value": 356734849,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1974",
+   "value": 347937191,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1973",
+   "value": 338896597,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1972",
+   "value": 330143238,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1971",
+   "value": 322419248,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1970",
+   "value": 315007217,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1969",
+   "value": 307139167,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1968",
+   "value": 299247866,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1967",
+   "value": 291559688,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1966",
+   "value": 284176561,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1965",
+   "value": 277083785,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1964",
+   "value": 270190632,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1963",
+   "value": 263557766,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1962",
+   "value": 257173413,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1961",
+   "value": 250984924,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XL",
+    "value": "Least developed countries: UN classification"
+   },
+   "countryiso3code": "LDC",
+   "date": "1960",
+   "value": 245048596,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2025",
+   "value": 6791684991,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2024",
+   "value": 6722971301,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2023",
+   "value": 6654784822,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2022",
+   "value": 6590522389,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2021",
+   "value": 6527758150,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2020",
+   "value": 6460393883,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2019",
+   "value": 6387395177,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2018",
+   "value": 6311329885,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2017",
+   "value": 6233470764,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2016",
+   "value": 6153938165,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2015",
+   "value": 6075072158,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2014",
+   "value": 5996036961,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2013",
+   "value": 5915255859,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2012",
+   "value": 5834053766,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2011",
+   "value": 5752146479,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2010",
+   "value": 5672202320,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2009",
+   "value": 5593414145,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XO",
+    "value": "Low & middle income"
+   },
+   "countryiso3code": "LMY",
+   "date": "2008",
+   "value": 5515409827,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

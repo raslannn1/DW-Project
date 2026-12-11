@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2024-DON506",
+   "PublicationDateAndTime": "2024-02-16T19:00:00Z",
+   "Title": "Middle East Respiratory Syndrome Coronavirus"
+  },
+  {
+   "UrlName": "2024-DON504",
+   "PublicationDateAndTime": "2024-02-13T19:00:42Z",
+   "Title": "Avian Influenza A(H10N5) and Influenza A(H3N2) coinfection"
+  },
+  {
+   "UrlName": "2024-DON503",
+   "PublicationDateAndTime": "2024-02-09T14:25:42Z",
+   "Title": "Influenza A(H1N1) variant virus - Spain"
+  },
+  {
+   "UrlName": "2024-DON505",
+   "PublicationDateAndTime": "2024-02-08T19:00:00Z",
+   "Title": "Western Equine Encephalitis – Uruguay"
+  },
+  {
+   "UrlName": "2024-DON501",
+   "PublicationDateAndTime": "2024-02-08T07:39:22Z",
+   "Title": "Avian Influenza A (H5N1) - Cambodia"
+  },
+  {
+   "UrlName": "2024-DON502",
+   "PublicationDateAndTime": "2024-02-07T19:00:00Z",
+   "Title": "Influenza A (H1N1) variant virus"
+  },
+  {
+   "UrlName": "2024-DON500",
+   "PublicationDateAndTime": "2024-01-11T19:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 - Indonesia"
+  },
+  {
+   "UrlName": "2023-DON499",
+   "PublicationDateAndTime": "2023-12-28T15:12:01Z",
+   "Title": "Western equine encephalitis - Argentina"
+  },
+  {
+   "UrlName": "2023-DON498",
+   "PublicationDateAndTime": "2023-12-21T19:00:19Z",
+   "Title": "Dengue- Global situation"
+  },
+  {
+   "UrlName": "2023-DON497",
+   "PublicationDateAndTime": "2023-12-08T19:00:00Z",
+   "Title": "Anthrax - Zambia"
+  },
+  {
+   "UrlName": "2023-DON496",
+   "PublicationDateAndTime": "2023-12-01T19:00:00Z",
+   "Title": "Influenza A(H1N2) variant virus infection - United Kingdom of Great Britain and Northern Ireland"
+  },
+  {
+   "UrlName": "2023-DON495",
+   "PublicationDateAndTime": "2023-11-29T19:00:00Z",
+   "Title": "Avian Influenza A (H5N1) - Cambodia"
+  },
+  {
+   "UrlName": "2023-DON494",
+   "PublicationDateAndTime": "2023-11-23T19:00:00Z",
+   "Title": "Upsurge of respiratory illnesses among children-Northern China"
+  },
+  {
+   "UrlName": "2023-DON493",
+   "PublicationDateAndTime": "2023-11-23T14:55:24Z",
+   "Title": "Mpox (monkeypox) - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2023-DON492",
+   "PublicationDateAndTime": "2023-10-18T18:00:00Z",
+   "Title": "Diphtheria-Guinea"
+  },
+  {
+   "UrlName": "2023-DON491",
+   "PublicationDateAndTime": "2023-10-16T18:00:00Z",
+   "Title": "Dengue - Chad"
+  },
+  {
+   "UrlName": "2023-DON490",
+   "PublicationDateAndTime": "2023-10-03T18:00:00Z",
+   "Title": "Nipah virus infection - India"
+  },
+  {
+   "UrlName": "2023-DON488",
+   "PublicationDateAndTime": "2023-09-21T18:00:00Z",
+   "Title": "Suspected triple outbreak of typhoid fever, shigellosis and cholera – Congo"
+  },
+  {
+   "UrlName": "2023-DON489",
+   "PublicationDateAndTime": "2023-09-20T12:46:51Z",
+   "Title": "Botulism - France"
+  },
+  {
+   "UrlName": "2023-DON487",
+   "PublicationDateAndTime": "2023-09-14T11:06:13Z",
+   "Title": "Legionellosis - Poland"
+  },
+  {
+   "UrlName": "2023-DON485",
+   "PublicationDateAndTime": "2023-09-13T18:00:00Z",
+   "Title": "Diphtheria-Nigeria"
+  },
+  {
+   "UrlName": "2023-DON486",
+   "PublicationDateAndTime": "2023-09-13T16:34:07Z",
+   "Title": "Influenza A (H1N1) variant virus - the Netherlands"
+  },
+  {
+   "UrlName": "2023-DON484",
+   "PublicationDateAndTime": "2023-08-29T12:56:44Z",
+   "Title": "Middle East Respiratory Syndrome Coronavirus - Kingdom of Saudi Arabia"
+  },
+  {
+   "UrlName": "2023-DON483",
+   "PublicationDateAndTime": "2023-08-23T11:07:19Z",
+   "Title": "Measles - Chile"
+  },
+  {
+   "UrlName": "2023-DON482",
+   "PublicationDateAndTime": "2023-08-11T18:00:00Z",
+   "Title": "Influenza A (H1N2) variant virus-United States of America"
+  },
+  {
+   "UrlName": "2023-DON481",
+   "PublicationDateAndTime": "2023-08-11T11:52:45Z",
+   "Title": "Dengue - Bangladesh"
+  },
+  {
+   "UrlName": "2023-DON479",
+   "PublicationDateAndTime": "2023-07-28T18:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 – Kenya"
+  },
+  {
+   "UrlName": "2023-DON480",
+   "PublicationDateAndTime": "2023-07-28T18:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 – United Republic of Tanzania"
+  },
+  {
+   "UrlName": "2023-DON477",
+   "PublicationDateAndTime": "2023-07-25T18:00:00Z",
+   "Title": "Guillain-Barré Syndrome – Peru"
+  },
+  {
+   "UrlName": "2023-DON478",
+   "PublicationDateAndTime": "2023-07-24T18:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus –United Arab Emirates"
+  },
+  {
+   "UrlName": "2023-DON475",
+   "PublicationDateAndTime": "2023-07-19T17:00:00Z",
+   "Title": "Dengue – the Region of the Americas"
+  },
+  {
+   "UrlName": "2023-DON476",
+   "PublicationDateAndTime": "2023-07-16T19:49:41Z",
+   "Title": "Influenza A(H5N1) in cats – Poland"
+  },
+  {
+   "UrlName": "2023-DON474",
+   "PublicationDateAndTime": "2023-07-07T14:05:54Z",
+   "Title": "Enterovirus-Echovirus 11 Infection -  the European Region"
+  },
+  {
+   "UrlName": "2023-DON473",
+   "PublicationDateAndTime": "2023-06-16T06:00:00Z",
+   "Title": "Influenza A H1N1 variant virus - Brazil"
+  },
+  {
+   "UrlName": "2023-DON472",
+   "PublicationDateAndTime": "2023-06-09T18:00:00Z",
+   "Title": "Marburg virus disease - Equatorial Guinea"
+  },
+  {
+   "UrlName": "2023-DON471",
+   "PublicationDateAndTime": "2023-06-02T13:39:58Z",
+   "Title": "Marburg virus disease - United Republic of Tanzania"
+  },
+  {
+   "UrlName": "2023-DON470",
+   "PublicationDateAndTime": "2023-06-01T18:00:01Z",
+   "Title": "Outbreak of suspected fungal meningitis associated with surgical procedures performed under spinal anaesthesia – the United States of America and Mexico"
+  },
+  {
+   "UrlName": "2023-DON469",
+   "PublicationDateAndTime": "2023-05-31T18:00:27Z",
+   "Title": "Enterovirus Infection – France"
+  },
+  {
+   "UrlName": "2023-DON468",
+   "PublicationDateAndTime": "2023-05-30T18:00:00Z",
+   "Title": "Avian Influenza A H5N1 - United Kingdom of Great Britain and Northern Ireland"
+  },
+  {
+   "UrlName": "2023-DON465",
+   "PublicationDateAndTime": "2023-05-17T18:00:00Z",
+   "Title": "Myocarditis (acute infective) - United Kingdom"
+  }
+ ]
+}

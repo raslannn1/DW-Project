@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2002_01_24-en",
+   "PublicationDateAndTime": "2002-01-24T00:00:00Z",
+   "Title": "2002 - Ebola haemorrhagic fever in Gabon/The Republic of the Congo - Update 15"
+  },
+  {
+   "UrlName": "2002_01_21-en",
+   "PublicationDateAndTime": "2002-01-21T00:00:00Z",
+   "Title": "2002 - Yellow fever in Senegal"
+  },
+  {
+   "UrlName": "2002_01_18-en",
+   "PublicationDateAndTime": "2002-01-18T00:00:00Z",
+   "Title": "2002 - Meningococcal disease in Somalia - Update"
+  },
+  {
+   "UrlName": "2002_01_17-en",
+   "PublicationDateAndTime": "2002-01-17T00:00:00Z",
+   "Title": "2002 - Tularemia in Kosovo"
+  },
+  {
+   "UrlName": "2002_01_16-en",
+   "PublicationDateAndTime": "2002-01-16T00:00:00Z",
+   "Title": "2002 - Leishmaniasis in Pakistan"
+  },
+  {
+   "UrlName": "2002_01_09-en",
+   "PublicationDateAndTime": "2002-01-09T00:00:00Z",
+   "Title": "2002 - Ebola haemorrhagic fever in Gabon/The Republic of the Congo - Update 14"
+  },
+  {
+   "UrlName": "2002_01_07-en",
+   "PublicationDateAndTime": "2002-01-07T00:00:00Z",
+   "Title": "2002 - Ebola haemorrhagic fever in Gabon/The Republic of the Congo Update 13"
+  },
+  {
+   "UrlName": "2002_01_04-en",
+   "PublicationDateAndTime": "2002-01-04T00:00:00Z",
+   "Title": "2002 -Ebola haemorrhagic fever in Gabon/ The Republic of the Congo - Update 12"
+  },
+  {
+   "UrlName": "2002_01_02-en",
+   "PublicationDateAndTime": "2002-01-02T00:00:00Z",
+   "Title": "2002 - Ebola haemorrhagic fever in Gabon - Update 11"
+  },
+  {
+   "UrlName": "2001_12_28-en",
+   "PublicationDateAndTime": "2001-12-28T00:00:00Z",
+   "Title": "2001 - Ebola haemorrhagic fever in Gabon/The Republic of Congo - Update 9"
+  },
+  {
+   "UrlName": "2001_12_24-en",
+   "PublicationDateAndTime": "2001-12-24T00:00:00Z",
+   "Title": "2001 - Ebola haemorrhagic fever in Gabon - update 8"
+  },
+  {
+   "UrlName": "2001_12_20-en",
+   "PublicationDateAndTime": "2001-12-20T00:00:00Z",
+   "Title": "2001 - Ebola haemorrhagic fever in Gabon - Update 7"
+  },
+  {
+   "UrlName": "2001DON211",
+   "PublicationDateAndTime": "2001-12-18T11:00:00Z",
+   "Title": "Meningococcal meningitis - Ethiopia"
+  },
+  {
+   "UrlName": "2001_12_18a-en",
+   "PublicationDateAndTime": "2001-12-18T00:00:00Z",
+   "Title": "2001 - Ebola haemorrhagic fever in Gabon - Update 6"
+  },
+  {
+   "UrlName": "2001_12_17-en",
+   "PublicationDateAndTime": "2001-12-17T00:00:00Z",
+   "Title": "2001 - Ebola haemorrhagic fever in Gabon - Update 5"
+  },
+  {
+   "UrlName": "2001_12_16-en",
+   "PublicationDateAndTime": "2001-12-16T00:00:00Z",
+   "Title": "2001 - Ebola haemorrhagic fever in Gabon - Update 4"
+  },
+  {
+   "UrlName": "2001_12_13-en",
+   "PublicationDateAndTime": "2001-12-13T00:00:00Z",
+   "Title": "2001 - Ebola haemorrhagic fever in Gabon - Update 3"
+  },
+  {
+   "UrlName": "2001DON210",
+   "PublicationDateAndTime": "2001-12-12T11:00:00Z",
+   "Title": "Ebola virus disease - Gabon"
+  },
+  {
+   "UrlName": "2001_12_12a-en",
+   "PublicationDateAndTime": "2001-12-12T00:00:00Z",
+   "Title": "2001 - Imported case of Coccidioidomycosis in the United Kingdom"
+  },
+  {
+   "UrlName": "2001_12_11-en",
+   "PublicationDateAndTime": "2001-12-11T00:00:00Z",
+   "Title": "2001 - Ebola haemorrhagic fever in Gabon - Update"
+  },
+  {
+   "UrlName": "2001_12_07-en",
+   "PublicationDateAndTime": "2001-12-07T00:00:00Z",
+   "Title": "2001 - Meningococcal disease in Somalia"
+  },
+  {
+   "UrlName": "2001_12_05-en",
+   "PublicationDateAndTime": "2001-12-05T00:00:00Z",
+   "Title": "2001 - Suspected viral haemorrhagic fever in Gabon"
+  },
+  {
+   "UrlName": "2001_12_03-en",
+   "PublicationDateAndTime": "2001-12-03T00:00:00Z",
+   "Title": "2001 - Cholera in Nigeria - Update"
+  },
+  {
+   "UrlName": "2001_11_27-en",
+   "PublicationDateAndTime": "2001-11-27T00:00:00Z",
+   "Title": "2001 - Cholera in Nigeria"
+  },
+  {
+   "UrlName": "2001_11_23-en",
+   "PublicationDateAndTime": "2001-11-23T00:00:00Z",
+   "Title": "2001 - Anthrax in the United States - Update 15"
+  },
+  {
+   "UrlName": "2001_11_15-en",
+   "PublicationDateAndTime": "2001-11-15T00:00:00Z",
+   "Title": "2001 - Imported case of yellow fever in Belgium - Update"
+  },
+  {
+   "UrlName": "2001_11_12-en",
+   "PublicationDateAndTime": "2001-11-12T00:00:00Z",
+   "Title": "2001 - Imported case of yellow fever in Belgium"
+  },
+  {
+   "UrlName": "2001_11_05-en",
+   "PublicationDateAndTime": "2001-11-05T00:00:00Z",
+   "Title": "2001 - Anthrax in the United States - Update 14"
+  },
+  {
+   "UrlName": "2001_11_02-en",
+   "PublicationDateAndTime": "2001-11-02T00:00:00Z",
+   "Title": "2001 - Anthrax in the United States - Update 13"
+  },
+  {
+   "UrlName": "2001_10_31-en",
+   "PublicationDateAndTime": "2001-10-31T00:00:00Z",
+   "Title": "2001 - Anthrax in the United States - Update 12"
+  },
+  {
+   "UrlName": "2001_10_30-en",
+   "PublicationDateAndTime": "2001-10-30T00:00:00Z",
+   "Title": "2001 - Anthrax in the United States - Update 11"
+  },
+  {
+   "UrlName": "2001_10_29-en",
+   "PublicationDateAndTime": "2001-10-29T00:00:00Z",
+   "Title": "2001 - Anthrax in the United States - Update 10"
+  },
+  {
+   "UrlName": "2001_10_26-en",
+   "PublicationDateAndTime": "2001-10-26T00:00:00Z",
+   "Title": "2001 - Anthrax in the United States"
+  },
+  {
+   "UrlName": "2001_10_24-en",
+   "PublicationDateAndTime": "2001-10-24T00:00:00Z",
+   "Title": "2001 - Anthrax in the United States - Update 8"
+  },
+  {
+   "UrlName": "2001_10_23-en",
+   "PublicationDateAndTime": "2001-10-23T00:00:00Z",
+   "Title": "2001 - Anthrax in the United States - Update 7"
+  },
+  {
+   "UrlName": "2001DON209",
+   "PublicationDateAndTime": "2001-10-22T10:00:00Z",
+   "Title": "Anthrax - United States of America"
+  },
+  {
+   "UrlName": "2001_10_22a-en",
+   "PublicationDateAndTime": "2001-10-22T00:00:00Z",
+   "Title": "2001- Meningococcal disease in Democratic Republic of the Congo - Update"
+  },
+  {
+   "UrlName": "2001_10_19-en",
+   "PublicationDateAndTime": "2001-10-19T00:00:00Z",
+   "Title": "2001 - Anthrax in the United States - Update 5"
+  },
+  {
+   "UrlName": "2001_10_18-en",
+   "PublicationDateAndTime": "2001-10-18T00:00:00Z",
+   "Title": "2001 - Anthrax in the United States - Update 4"
+  },
+  {
+   "UrlName": "2001_10_17-en",
+   "PublicationDateAndTime": "2001-10-17T00:00:00Z",
+   "Title": "2001 - Anthrax in the United States - Update 3"
+  }
+ ]
+}

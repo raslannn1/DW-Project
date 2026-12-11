@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "05-june-2015-mers-korea-en",
+   "PublicationDateAndTime": "2015-06-05T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Republic of Korea"
+  },
+  {
+   "UrlName": "04-june-2015-mers-korea-en",
+   "PublicationDateAndTime": "2015-06-04T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Republic of Korea"
+  },
+  {
+   "UrlName": "04-june-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-06-04T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "04-june-2015-mers-oman-en",
+   "PublicationDateAndTime": "2015-06-04T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Oman"
+  },
+  {
+   "UrlName": "01-june-2015-mers-korea-en",
+   "PublicationDateAndTime": "2015-06-01T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Republic of Korea"
+  },
+  {
+   "UrlName": "01-june-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-06-01T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "31-may-2015-mers-qatar-en",
+   "PublicationDateAndTime": "2015-05-31T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Qatar"
+  },
+  {
+   "UrlName": "31-may-2015-mers-korea-en",
+   "PublicationDateAndTime": "2015-05-31T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Republic of Korea"
+  },
+  {
+   "UrlName": "30-may-2015-mers-china-en",
+   "PublicationDateAndTime": "2015-05-30T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – China"
+  },
+  {
+   "UrlName": "30-may-2015-mers-korea-en",
+   "PublicationDateAndTime": "2015-05-30T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Republic of Korea"
+  },
+  {
+   "UrlName": "28-may-2015-lassa-fever-usa-en",
+   "PublicationDateAndTime": "2015-05-28T00:00:00Z",
+   "Title": "Lassa Fever – United States of America"
+  },
+  {
+   "UrlName": "25-may-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-05-25T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "24-may-2015-mers-korea-en",
+   "PublicationDateAndTime": "2015-05-24T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Republic of Korea"
+  },
+  {
+   "UrlName": "24-may-2015-mers-qatar-en",
+   "PublicationDateAndTime": "2015-05-24T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Qatar"
+  },
+  {
+   "UrlName": "24-may-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-05-24T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "24-may-2015-mers-are-en",
+   "PublicationDateAndTime": "2015-05-24T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – United Arab Emirates"
+  },
+  {
+   "UrlName": "18-may-2015-mers-are-en",
+   "PublicationDateAndTime": "2015-05-18T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – United Arab Emirates"
+  },
+  {
+   "UrlName": "17-may-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-05-17T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "15-may-2015-niger-en",
+   "PublicationDateAndTime": "2015-05-15T00:00:00Z",
+   "Title": "Meningococcal meningitis - Niger"
+  },
+  {
+   "UrlName": "14-May-2015-avian-influenza-china-en",
+   "PublicationDateAndTime": "2015-05-14T00:00:00Z",
+   "Title": "Influenza A H7N9 virus – China"
+  },
+  {
+   "UrlName": "13-may-2015-ebola-en",
+   "PublicationDateAndTime": "2015-05-13T00:00:00Z",
+   "Title": "Ebola virus disease – Italy"
+  },
+  {
+   "UrlName": "8-may-2015-mers-iran-en",
+   "PublicationDateAndTime": "2015-05-08T00:00:00Z",
+   "Title": "Middle East Respiratory Syndrome coronavirus - The Islamic Republic of Iran"
+  },
+  {
+   "UrlName": "8-may-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-05-08T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "29-april-2015-niger-en",
+   "PublicationDateAndTime": "2015-04-29T00:00:00Z",
+   "Title": "Meningococcal meningitis - Niger"
+  },
+  {
+   "UrlName": "29-april-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-04-29T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "16-april-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-04-16T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "14-April-2015-avian-influenza-china-en",
+   "PublicationDateAndTime": "2015-04-15T00:00:00Z",
+   "Title": "Influenza A H7N9 virus – China"
+  },
+  {
+   "UrlName": "9-april-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-04-09T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "26-march-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-03-26T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "20-march-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-03-20T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "17-march-2015-uganda-en",
+   "PublicationDateAndTime": "2015-03-17T00:00:00Z",
+   "Title": "Typhoid fever – Uganda"
+  },
+  {
+   "UrlName": "13-march-2015-nigeria-en",
+   "PublicationDateAndTime": "2015-03-13T00:00:00Z",
+   "Title": "Meningococcal meningitis - Nigeria"
+  },
+  {
+   "UrlName": "11-march-2015-mers-qatar-en",
+   "PublicationDateAndTime": "2015-03-11T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Qatar"
+  },
+  {
+   "UrlName": "11-march-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-03-11T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "11-march-2015-avian-influenza-china-en",
+   "PublicationDateAndTime": "2015-03-11T00:00:00Z",
+   "Title": "Influenza A H7N9 virus – China"
+  },
+  {
+   "UrlName": "9-march-2015-mers-germany-en",
+   "PublicationDateAndTime": "2015-03-09T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Germany"
+  },
+  {
+   "UrlName": "6-march-2015-measles-en",
+   "PublicationDateAndTime": "2015-03-06T00:00:00Z",
+   "Title": "Measles – European Region"
+  },
+  {
+   "UrlName": "6-march-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-03-06T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  },
+  {
+   "UrlName": "26-february-2015-avian-influenza-en",
+   "PublicationDateAndTime": "2015-02-26T00:00:00Z",
+   "Title": "Influenza A H7N9 virus – China"
+  },
+  {
+   "UrlName": "26-february-2015-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2015-02-26T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Saudi Arabia"
+  }
+ ]
+}

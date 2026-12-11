@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 55,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1971",
+   "value": 294046,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1970",
+   "value": 287885,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1969",
+   "value": 279248,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1968",
+   "value": 270164,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1967",
+   "value": 261404,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1966",
+   "value": 252976,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1965",
+   "value": 244856,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1964",
+   "value": 237006,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1963",
+   "value": 229373,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1962",
+   "value": 221919,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1961",
+   "value": 215087,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1960",
+   "value": 210024,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2025",
+   "value": 17847982,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2024",
+   "value": 17638801,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2023",
+   "value": 17423880,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2022",
+   "value": 17201724,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2021",
+   "value": 16974305,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2020",
+   "value": 16725474,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2019",
+   "value": 16481304,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2018",
+   "value": 16274522,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2017",
+   "value": 16073372,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2016",
+   "value": 15852803,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2015",
+   "value": 15623251,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2014",
+   "value": 15396772,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2013",
+   "value": 15170208,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2012",
+   "value": 14945085,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2011",
+   "value": 14722584,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2010",
+   "value": 14500726,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2009",
+   "value": 14276810,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2008",
+   "value": 14053479,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2007",
+   "value": 13841770,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2006",
+   "value": 13639028,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2005",
+   "value": 13439202,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2004",
+   "value": 13244731,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2003",
+   "value": 13050968,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2002",
+   "value": 12855241,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2001",
+   "value": 12658484,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "2000",
+   "value": 12462336,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1999",
+   "value": 12265731,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1998",
+   "value": 12058173,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1997",
+   "value": 11570982,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1996",
+   "value": 10801270,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1995",
+   "value": 10018497,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1994",
+   "value": 9239162,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1993",
+   "value": 8616381,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1992",
+   "value": 8113083,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1991",
+   "value": 7686850,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1990",
+   "value": 7374752,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1989",
+   "value": 7073473,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1988",
+   "value": 6812014,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1987",
+   "value": 6557970,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1986",
+   "value": 6285693,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1985",
+   "value": 6043783,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1984",
+   "value": 5845117,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1983",
+   "value": 5636203,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1982",
+   "value": 5436432,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1981",
+   "value": 5284495,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1980",
+   "value": 5199872,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1979",
+   "value": 5088808,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1978",
+   "value": 5211653,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1977",
+   "value": 5668551,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1976",
+   "value": 6134991,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1975",
+   "value": 6581371,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1974",
+   "value": 6783240,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1973",
+   "value": 6739726,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1972",
+   "value": 6673886,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1971",
+   "value": 6620880,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1970",
+   "value": 6639182,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1969",
+   "value": 6604725,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1968",
+   "value": 6467324,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1967",
+   "value": 6332944,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1966",
+   "value": 6201232,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1965",
+   "value": 6072289,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1964",
+   "value": 5946178,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1963",
+   "value": 5823010,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1962",
+   "value": 5697558,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1961",
+   "value": 5571168,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "KH",
+    "value": "Cambodia"
+   },
+   "countryiso3code": "KHM",
+   "date": "1960",
+   "value": 5449966,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2025",
+   "value": 29879337,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2024",
+   "value": 29123744,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2023",
+   "value": 28372687,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2022",
+   "value": 27632771,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2021",
+   "value": 26915758,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2020",
+   "value": 26210558,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2019",
+   "value": 25506095,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2018",
+   "value": 24806383,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2017",
+   "value": 24128601,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2016",
+   "value": 23454161,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2015",
+   "value": 22763414,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2014",
+   "value": 22059893,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2013",
+   "value": 21402376,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2012",
+   "value": 20809529,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2011",
+   "value": 20232304,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2010",
+   "value": 19668066,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2009",
+   "value": 19113974,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2008",
+   "value": 18574056,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2007",
+   "value": 18049896,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2006",
+   "value": 17550407,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2005",
+   "value": 17074594,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CM",
+    "value": "Cameroon"
+   },
+   "countryiso3code": "CMR",
+   "date": "2004",
+   "value": 16610487,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

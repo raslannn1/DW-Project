@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 51,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BR",
+    "value": "Brazil"
+   },
+   "countryiso3code": "BRA",
+   "date": "1975",
+   "value": 107619565,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BR",
+    "value": "Brazil"
+   },
+   "countryiso3code": "BRA",
+   "date": "1974",
+   "value": 105089675,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BR",
+    "value": "Brazil"
+   },
+   "countryiso3code": "BRA",
+   "date": "1973",
+   "value": 102600976,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BR",
+    "value": "Brazil"
+   },
+   "countryiso3code": "BRA",
+   "date": "1972",
+   "value": 100146797,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BR",
+    "value": "Brazil"
+   },
+   "countryiso3code": "BRA",
+   "date": "1971",
+   "value": 97739273,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BR",
+    "value": "Brazil"
+   },
+   "countryiso3code": "BRA",
+   "date": "1970",
+   "value": 95375651,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BR",
+    "value": "Brazil"
+   },
+   "countryiso3code": "BRA",
+   "date": "1969",
+   "value": 93045777,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BR",
+    "value": "Brazil"
+   },
+   "countryiso3code": "BRA",
+   "date": "1968",
+   "value": 90741240,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BR",
+    "value": "Brazil"
+   },
+   "countryiso3code": "BRA",
+   "date": "1967",
+   "value": 88446124,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BR",
+    "value": "Brazil"
+   },
+   "countryiso3code": "BRA",
+   "date": "1966",
+   "value": 86139359,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BR",
+    "value": "Brazil"
+   },
+   "countryiso3code": "BRA",
+   "date": "1965",
+   "value": 83817583,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BR",
+    "value": "Brazil"
+   },
+   "countryiso3code": "BRA",
+   "date": "1964",
+   "value": 81488595,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BR",
+    "value": "Brazil"
+   },
+   "countryiso3code": "BRA",
+   "date": "1963",
+   "value": 79164235,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BR",
+    "value": "Brazil"
+   },
+   "countryiso3code": "BRA",
+   "date": "1962",
+   "value": 76865323,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BR",
+    "value": "Brazil"
+   },
+   "countryiso3code": "BRA",
+   "date": "1961",
+   "value": 74605447,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BR",
+    "value": "Brazil"
+   },
+   "countryiso3code": "BRA",
+   "date": "1960",
+   "value": 72388126,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2025",
+   "value": 39732,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2024",
+   "value": 39471,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2023",
+   "value": 38985,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2022",
+   "value": 38319,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2021",
+   "value": 37809,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2020",
+   "value": 37135,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2019",
+   "value": 36395,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2018",
+   "value": 34657,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2017",
+   "value": 32699,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2016",
+   "value": 33878,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2015",
+   "value": 34498,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2014",
+   "value": 32962,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2013",
+   "value": 31703,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2012",
+   "value": 30345,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2011",
+   "value": 28710,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2010",
+   "value": 27675,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2009",
+   "value": 27218,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2008",
+   "value": 26288,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2007",
+   "value": 25366,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2006",
+   "value": 24493,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2005",
+   "value": 23665,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2004",
+   "value": 22881,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2003",
+   "value": 22134,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2002",
+   "value": 21430,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2001",
+   "value": 20796,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "2000",
+   "value": 20241,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1999",
+   "value": 19730,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1998",
+   "value": 19238,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1997",
+   "value": 18756,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1996",
+   "value": 18287,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1995",
+   "value": 17840,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1994",
+   "value": 17406,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1993",
+   "value": 16989,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1992",
+   "value": 16593,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1991",
+   "value": 16187,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1990",
+   "value": 15704,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1989",
+   "value": 15180,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1988",
+   "value": 14680,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1987",
+   "value": 14194,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1986",
+   "value": 13726,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1985",
+   "value": 13269,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1984",
+   "value": 12820,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1983",
+   "value": 12370,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1982",
+   "value": 11921,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1981",
+   "value": 11479,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1980",
+   "value": 11130,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1979",
+   "value": 10965,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1978",
+   "value": 10886,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1977",
+   "value": 10800,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1976",
+   "value": 10709,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1975",
+   "value": 10606,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1974",
+   "value": 10494,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1973",
+   "value": 10367,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1972",
+   "value": 10235,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1971",
+   "value": 10095,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1970",
+   "value": 9933,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1969",
+   "value": 9533,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1968",
+   "value": 9000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1967",
+   "value": 8646,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1966",
+   "value": 8413,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1965",
+   "value": 8257,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1964",
+   "value": 8168,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1963",
+   "value": 8114,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1962",
+   "value": 8070,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1961",
+   "value": 8034,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "VG",
+    "value": "British Virgin Islands"
+   },
+   "countryiso3code": "VGB",
+   "date": "1960",
+   "value": 7950,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2025",
+   "value": 466330,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2024",
+   "value": 462721,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2023",
+   "value": 458949,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2022",
+   "value": 455370,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2021",
+   "value": 451721,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2020",
+   "value": 447404,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2019",
+   "value": 442680,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2018",
+   "value": 437810,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2017",
+   "value": 432772,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2016",
+   "value": 427564,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2015",
+   "value": 422212,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2014",
+   "value": 416750,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2013",
+   "value": 411202,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2012",
+   "value": 405557,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2011",
+   "value": 399389,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2010",
+   "value": 392332,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2009",
+   "value": 384952,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2008",
+   "value": 377793,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

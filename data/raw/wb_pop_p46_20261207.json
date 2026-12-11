@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 46,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "2013",
+   "value": 341627,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "2012",
+   "value": 334414,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "2011",
+   "value": 327298,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "2010",
+   "value": 320245,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "2009",
+   "value": 312614,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "2008",
+   "value": 304361,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "2007",
+   "value": 296100,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "2006",
+   "value": 287878,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "2005",
+   "value": 279731,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "2004",
+   "value": 271688,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "2003",
+   "value": 263780,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "2002",
+   "value": 256009,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "2001",
+   "value": 248379,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "2000",
+   "value": 240799,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1999",
+   "value": 233059,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1998",
+   "value": 225173,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1997",
+   "value": 217446,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1996",
+   "value": 210310,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1995",
+   "value": 204146,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1994",
+   "value": 199097,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1993",
+   "value": 194902,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1992",
+   "value": 190983,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1991",
+   "value": 187040,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1990",
+   "value": 183076,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1989",
+   "value": 179107,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1988",
+   "value": 175180,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1987",
+   "value": 171338,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1986",
+   "value": 167554,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1985",
+   "value": 163796,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1984",
+   "value": 160044,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1983",
+   "value": 156297,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1982",
+   "value": 152548,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1981",
+   "value": 148786,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1980",
+   "value": 145062,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1979",
+   "value": 141678,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1978",
+   "value": 138713,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1977",
+   "value": 135887,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1976",
+   "value": 133099,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1975",
+   "value": 130387,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1974",
+   "value": 128185,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1973",
+   "value": 126445,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1972",
+   "value": 124676,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1971",
+   "value": 122805,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1970",
+   "value": 120736,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1969",
+   "value": 118040,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1968",
+   "value": 114713,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1967",
+   "value": 111272,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1966",
+   "value": 107906,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1965",
+   "value": 104675,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1964",
+   "value": 101603,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1963",
+   "value": 98704,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1962",
+   "value": 96042,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1961",
+   "value": 93632,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BZ",
+    "value": "Belize"
+   },
+   "countryiso3code": "BLZ",
+   "date": "1960",
+   "value": 91318,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2025",
+   "value": 14814460,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2024",
+   "value": 14462724,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2023",
+   "value": 14111034,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2022",
+   "value": 13759501,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2021",
+   "value": 13413417,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2020",
+   "value": 13070169,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2019",
+   "value": 12726755,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2018",
+   "value": 12383347,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2017",
+   "value": 12039780,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2016",
+   "value": 11697842,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2015",
+   "value": 11360681,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2014",
+   "value": 11030004,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2013",
+   "value": 10708834,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2012",
+   "value": 10397657,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2011",
+   "value": 10093623,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2010",
+   "value": 9797484,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2009",
+   "value": 9509423,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2008",
+   "value": 9228466,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2007",
+   "value": 8953969,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2006",
+   "value": 8693242,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2005",
+   "value": 8426144,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2004",
+   "value": 8159094,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2003",
+   "value": 7913070,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2002",
+   "value": 7675426,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2001",
+   "value": 7445596,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "2000",
+   "value": 7221619,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1999",
+   "value": 7002818,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1998",
+   "value": 6789489,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1997",
+   "value": 6583365,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1996",
+   "value": 6391858,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1995",
+   "value": 6226773,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1994",
+   "value": 6096506,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1993",
+   "value": 5872706,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1992",
+   "value": 5617844,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1991",
+   "value": 5446932,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1990",
+   "value": 5281479,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1989",
+   "value": 5121657,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1988",
+   "value": 4967341,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1987",
+   "value": 4818486,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1986",
+   "value": 4675420,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1985",
+   "value": 4538012,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1984",
+   "value": 4405895,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1983",
+   "value": 4278978,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1982",
+   "value": 4156596,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1981",
+   "value": 4038307,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BJ",
+    "value": "Benin"
+   },
+   "countryiso3code": "BEN",
+   "date": "1980",
+   "value": 3925251,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

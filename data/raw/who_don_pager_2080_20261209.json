@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2005_07_29a-en",
+   "PublicationDateAndTime": "2005-07-29T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola – update 24"
+  },
+  {
+   "UrlName": "2005DON124",
+   "PublicationDateAndTime": "2005-07-21T10:00:00Z",
+   "Title": "Poliomyelitis - Indonesia"
+  },
+  {
+   "UrlName": "2005_07_21a-en",
+   "PublicationDateAndTime": "2005-07-21T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 25"
+  },
+  {
+   "UrlName": "2005_07_15-en",
+   "PublicationDateAndTime": "2005-07-15T00:00:00Z",
+   "Title": "Cholera in Senegal- update 7"
+  },
+  {
+   "UrlName": "2005_07_13-en",
+   "PublicationDateAndTime": "2005-07-13T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola – update 23"
+  },
+  {
+   "UrlName": "2005DON123",
+   "PublicationDateAndTime": "2005-07-08T10:00:00Z",
+   "Title": "Poliomyelitis - Indonesia"
+  },
+  {
+   "UrlName": "2005_07_08a-en",
+   "PublicationDateAndTime": "2005-07-08T00:00:00Z",
+   "Title": "Cholera in Senegal- update 6"
+  },
+  {
+   "UrlName": "2005_07_05-en",
+   "PublicationDateAndTime": "2005-07-05T00:00:00Z",
+   "Title": "Poliomyelitis in Indonesia - update 9"
+  },
+  {
+   "UrlName": "2005_07_04-en",
+   "PublicationDateAndTime": "2005-07-04T00:00:00Z",
+   "Title": "Poliomyelitis in Indonesia - update 8"
+  },
+  {
+   "UrlName": "2005DON122",
+   "PublicationDateAndTime": "2005-07-01T10:00:00Z",
+   "Title": "Poliomyelitis - Indonesia"
+  },
+  {
+   "UrlName": "2005_07_01a-en",
+   "PublicationDateAndTime": "2005-07-01T00:00:00Z",
+   "Title": "Poliomyelitis in Angola"
+  },
+  {
+   "UrlName": "2005_06_30-en",
+   "PublicationDateAndTime": "2005-06-30T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam – update 24"
+  },
+  {
+   "UrlName": "2005_06_28-en",
+   "PublicationDateAndTime": "2005-06-28T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam – update 23"
+  },
+  {
+   "UrlName": "2005_06_27-en",
+   "PublicationDateAndTime": "2005-06-27T00:00:00Z",
+   "Title": "Poliomyelitis in Indonesia - update 6"
+  },
+  {
+   "UrlName": "2005_06_21-en",
+   "PublicationDateAndTime": "2005-06-21T00:00:00Z",
+   "Title": "Cholera in Afghanistan"
+  },
+  {
+   "UrlName": "2005_06_20-en",
+   "PublicationDateAndTime": "2005-06-20T00:00:00Z",
+   "Title": "Poliomyelitis in Indonesia - update 5"
+  },
+  {
+   "UrlName": "2005DON121",
+   "PublicationDateAndTime": "2005-06-17T10:00:00Z",
+   "Title": "Marburg haemorrhagic fever - Angola"
+  },
+  {
+   "UrlName": "2005_06_17a-en",
+   "PublicationDateAndTime": "2005-06-17T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam – update 22"
+  },
+  {
+   "UrlName": "2005DON120",
+   "PublicationDateAndTime": "2005-06-16T10:00:00Z",
+   "Title": "Ebola virus disease - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2005_06_16a-en",
+   "PublicationDateAndTime": "2005-06-16T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam – update 21"
+  },
+  {
+   "UrlName": "2005_06_15-en",
+   "PublicationDateAndTime": "2005-06-15T00:00:00Z",
+   "Title": "Poliomyelitis in Indonesia - update 4"
+  },
+  {
+   "UrlName": "2005DON119",
+   "PublicationDateAndTime": "2005-06-14T10:00:00Z",
+   "Title": "Meningococcal disease - India"
+  },
+  {
+   "UrlName": "2005_06_14b-en",
+   "PublicationDateAndTime": "2005-06-14T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam – update 20"
+  },
+  {
+   "UrlName": "2005_06_14a-en",
+   "PublicationDateAndTime": "2005-06-14T00:00:00Z",
+   "Title": "Poliomyelitis in Indonesia - update 3"
+  },
+  {
+   "UrlName": "2005_06_09-en",
+   "PublicationDateAndTime": "2005-06-09T00:00:00Z",
+   "Title": "Poliomyelitis in Indonesia - update 2"
+  },
+  {
+   "UrlName": "2005DON118",
+   "PublicationDateAndTime": "2005-06-08T10:00:00Z",
+   "Title": "Poliomyelitis - Indonesia"
+  },
+  {
+   "UrlName": "2005_06_08a-en",
+   "PublicationDateAndTime": "2005-06-08T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam – update 19"
+  },
+  {
+   "UrlName": "2005_06_07-en",
+   "PublicationDateAndTime": "2005-06-07T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola – update 21"
+  },
+  {
+   "UrlName": "2005_06_06-en",
+   "PublicationDateAndTime": "2005-06-06T00:00:00Z",
+   "Title": "Poliomyelitis in Indonesia"
+  },
+  {
+   "UrlName": "2005DON117",
+   "PublicationDateAndTime": "2005-05-30T10:00:00Z",
+   "Title": "Poliomyelitis - Yemen"
+  },
+  {
+   "UrlName": "2005_05_30a-en",
+   "PublicationDateAndTime": "2005-05-30T00:00:00Z",
+   "Title": "Meningococcal disease in India - update 3"
+  },
+  {
+   "UrlName": "2005DON116",
+   "PublicationDateAndTime": "2005-05-27T10:00:00Z",
+   "Title": "Cholera - Senegal"
+  },
+  {
+   "UrlName": "2005_05_27a-en",
+   "PublicationDateAndTime": "2005-05-27T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola – update 20"
+  },
+  {
+   "UrlName": "2005_05_25-en",
+   "PublicationDateAndTime": "2005-05-25T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in the Republic of the Congo - update"
+  },
+  {
+   "UrlName": "2005_05_19-en",
+   "PublicationDateAndTime": "2005-05-19T00:00:00Z",
+   "Title": "Avian influenza – cumulative number of cases – update 18"
+  },
+  {
+   "UrlName": "2005DON115",
+   "PublicationDateAndTime": "2005-05-18T10:00:00Z",
+   "Title": "Ebola virus disease - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2005_05_18a-en",
+   "PublicationDateAndTime": "2005-05-18T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola – update 19"
+  },
+  {
+   "UrlName": "2005_05_17-en",
+   "PublicationDateAndTime": "2005-05-17T00:00:00Z",
+   "Title": "Meningococcal disease in India - update 2"
+  },
+  {
+   "UrlName": "2005DON114",
+   "PublicationDateAndTime": "2005-05-13T10:00:00Z",
+   "Title": "Suspected Acute Haemorrhagic Fever - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2005_05_13a-en",
+   "PublicationDateAndTime": "2005-05-13T00:00:00Z",
+   "Title": "Cholera in Senegal- update 4"
+  }
+ ]
+}

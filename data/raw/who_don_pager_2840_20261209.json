@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "1999_12_09-en",
+   "PublicationDateAndTime": "1999-12-09T00:00:00Z",
+   "Title": "1999 - Cholera, Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "1999_11_23-en",
+   "PublicationDateAndTime": "1999-11-23T00:00:00Z",
+   "Title": "1999 - Yellow fever, United States of America"
+  },
+  {
+   "UrlName": "1999_11_19-en",
+   "PublicationDateAndTime": "1999-11-19T00:00:00Z",
+   "Title": "1999 - Cholera in Fiji"
+  },
+  {
+   "UrlName": "1999_11_18b-en",
+   "PublicationDateAndTime": "1999-11-18T00:00:00Z",
+   "Title": "1999 - Legionnaires' disease, Belgium"
+  },
+  {
+   "UrlName": "1999_11_18-en",
+   "PublicationDateAndTime": "1999-11-18T00:00:00Z",
+   "Title": "1999 - Cholera in Rwanda"
+  },
+  {
+   "UrlName": "1999_10_27-en",
+   "PublicationDateAndTime": "1999-10-27T00:00:00Z",
+   "Title": "1999 - Cholera in Zambia"
+  },
+  {
+   "UrlName": "1999_10_21-en",
+   "PublicationDateAndTime": "1999-10-21T00:00:00Z",
+   "Title": "1999 - Meningococcal disease in Angola"
+  },
+  {
+   "UrlName": "1999_10_20-en",
+   "PublicationDateAndTime": "1999-10-20T00:00:00Z",
+   "Title": "1999 - Meningitis in Rwanda"
+  },
+  {
+   "UrlName": "1999_10_06-en",
+   "PublicationDateAndTime": "1999-10-06T00:00:00Z",
+   "Title": "1999 - West Nile fever in the United States of America (update on St. Louis encephalitis)"
+  },
+  {
+   "UrlName": "1999_09_24-en",
+   "PublicationDateAndTime": "1999-09-24T00:00:00Z",
+   "Title": "1999 - Polio in Iraq"
+  },
+  {
+   "UrlName": "1999DON232",
+   "PublicationDateAndTime": "1999-09-14T10:00:00Z",
+   "Title": "Cholera - Sierra Leone"
+  },
+  {
+   "UrlName": "1999_09_14a-en",
+   "PublicationDateAndTime": "1999-09-14T00:00:00Z",
+   "Title": "1999 - St. Louis encephalitis in the United States of America . Update"
+  },
+  {
+   "UrlName": "1999_09_10-en",
+   "PublicationDateAndTime": "1999-09-10T00:00:00Z",
+   "Title": "1999 - St. Louis Encephalitis in the United States"
+  },
+  {
+   "UrlName": "1999_09_08-en",
+   "PublicationDateAndTime": "1999-09-08T00:00:00Z",
+   "Title": "1999 - Cholera in Somalia - Update 2"
+  },
+  {
+   "UrlName": "1999_09_07-en",
+   "PublicationDateAndTime": "1999-09-07T00:00:00Z",
+   "Title": "1999 - Cholera in Afghanistan - Update"
+  },
+  {
+   "UrlName": "1999_09_02-en",
+   "PublicationDateAndTime": "1999-09-02T00:00:00Z",
+   "Title": "1999 - Cholera in Ghana"
+  },
+  {
+   "UrlName": "1999_08_30-en",
+   "PublicationDateAndTime": "1999-08-30T00:00:00Z",
+   "Title": "1999 - Haemorrhagic fever in Kosovo"
+  },
+  {
+   "UrlName": "1999_08_25-en",
+   "PublicationDateAndTime": "1999-08-25T00:00:00Z",
+   "Title": "1999 - Polio in Afghanistan"
+  },
+  {
+   "UrlName": "1999_08_09-en",
+   "PublicationDateAndTime": "1999-08-09T00:00:00Z",
+   "Title": "1999 - Cholera, in Madagascar"
+  },
+  {
+   "UrlName": "1999_08_06-en",
+   "PublicationDateAndTime": "1999-08-06T00:00:00Z",
+   "Title": "1999 - Cholera in Niger"
+  },
+  {
+   "UrlName": "1999_08_04-en",
+   "PublicationDateAndTime": "1999-08-04T00:00:00Z",
+   "Title": "1999 - Suspected haemorrhagic fever in Germany"
+  },
+  {
+   "UrlName": "1999_08_03-en",
+   "PublicationDateAndTime": "1999-08-03T00:00:00Z",
+   "Title": "1999 - Cholera in Niger"
+  },
+  {
+   "UrlName": "1999_07_27-en",
+   "PublicationDateAndTime": "1999-07-27T00:00:00Z",
+   "Title": "1999 - Plague in Malawi"
+  },
+  {
+   "UrlName": "1999_07_26-en",
+   "PublicationDateAndTime": "1999-07-26T00:00:00Z",
+   "Title": "1999 - Crimean-Congo haemorrhagic fever, Russian Federation (update)"
+  },
+  {
+   "UrlName": "1999_07_20-en",
+   "PublicationDateAndTime": "1999-07-20T00:00:00Z",
+   "Title": "1999 - Cholera in Afghanistan"
+  },
+  {
+   "UrlName": "1999DON231",
+   "PublicationDateAndTime": "1999-07-14T10:00:00Z",
+   "Title": "Shigellosis - Guinea"
+  },
+  {
+   "UrlName": "1999_07_14a-en",
+   "PublicationDateAndTime": "1999-07-14T00:00:00Z",
+   "Title": "1999 - Malaria in Kenya"
+  },
+  {
+   "UrlName": "1999_06_25-en",
+   "PublicationDateAndTime": "1999-06-25T00:00:00Z",
+   "Title": "1999 - Malaria in Burundi"
+  },
+  {
+   "UrlName": "1999_06_23-en",
+   "PublicationDateAndTime": "1999-06-23T00:00:00Z",
+   "Title": "1999 - Cholera outbreaks"
+  },
+  {
+   "UrlName": "1999_06_16-en",
+   "PublicationDateAndTime": "1999-06-16T00:00:00Z",
+   "Title": "1999- Cholera in Zambia"
+  },
+  {
+   "UrlName": "1999_05_28-en",
+   "PublicationDateAndTime": "1999-05-28T00:00:00Z",
+   "Title": "1999 - Viral haemorrhagic fever/Marburg in the Democratic Republic of the Congo - Update 8"
+  },
+  {
+   "UrlName": "1999_05_21-en",
+   "PublicationDateAndTime": "1999-05-21T00:00:00Z",
+   "Title": "1999 - Cholera in Cambodia"
+  },
+  {
+   "UrlName": "1999_05_20-en",
+   "PublicationDateAndTime": "1999-05-20T00:00:00Z",
+   "Title": "1999 - Viral haemorrhagic fever/Marburg in the Democratic Republic of the Congo - Update 7"
+  },
+  {
+   "UrlName": "1999DON230",
+   "PublicationDateAndTime": "1999-05-18T10:00:00Z",
+   "Title": "Viral haemorrhagic fever and Marburg haemorrhagic fever - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "1999_05_18a-en",
+   "PublicationDateAndTime": "1999-05-18T00:00:00Z",
+   "Title": "1999 - Sylvatic yellow fever in South America"
+  },
+  {
+   "UrlName": "1999_05_17-en",
+   "PublicationDateAndTime": "1999-05-17T00:00:00Z",
+   "Title": "1999 - Suspected viral haemorrhagic fever in the Democratic Republic of the Congo - Update 5"
+  },
+  {
+   "UrlName": "1999_05_14-en",
+   "PublicationDateAndTime": "1999-05-14T00:00:00Z",
+   "Title": "1999 - Suspected viral haemorrhagic fever in Zimbabwe"
+  },
+  {
+   "UrlName": "1999DON229",
+   "PublicationDateAndTime": "1999-05-12T10:00:00Z",
+   "Title": "Cholera - Nigeria"
+  },
+  {
+   "UrlName": "1999_05_12b-en",
+   "PublicationDateAndTime": "1999-05-12T00:00:00Z",
+   "Title": "1999 - Suspected viral haemorrhagic fever in Democratic Republic of Congo - Update 4"
+  },
+  {
+   "UrlName": "1999_05_12a-en",
+   "PublicationDateAndTime": "1999-05-12T00:00:00Z",
+   "Title": "1999 - Meningococcal disease in Sudan - Update 4"
+  }
+ ]
+}

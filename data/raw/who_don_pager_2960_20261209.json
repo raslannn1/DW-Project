@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "1998_08_26-en",
+   "PublicationDateAndTime": "1998-08-26T00:00:00Z",
+   "Title": "1998 - Yellow fever in Brazil"
+  },
+  {
+   "UrlName": "1998_08_24-en",
+   "PublicationDateAndTime": "1998-08-24T00:00:00Z",
+   "Title": "1998 - Meningococcal meningitis in Angola, Update"
+  },
+  {
+   "UrlName": "1998_08_21-en",
+   "PublicationDateAndTime": "1998-08-21T00:00:00Z",
+   "Title": "1998 - Cholera in Afghanistan, update"
+  },
+  {
+   "UrlName": "1998_08_19b-en",
+   "PublicationDateAndTime": "1998-08-19T00:00:00Z",
+   "Title": "1998 - Cholera in Afghanistan"
+  },
+  {
+   "UrlName": "1998_08_19-en",
+   "PublicationDateAndTime": "1998-08-19T00:00:00Z",
+   "Title": "1998 - Cholera in Asia."
+  },
+  {
+   "UrlName": "1998_08_18-en",
+   "PublicationDateAndTime": "1998-08-18T00:00:00Z",
+   "Title": "1998 - Dengue in Asia"
+  },
+  {
+   "UrlName": "1998_08_14-en",
+   "PublicationDateAndTime": "1998-08-14T00:00:00Z",
+   "Title": "1998 - Cholera in Mozambique, Update"
+  },
+  {
+   "UrlName": "1998_08_13-en",
+   "PublicationDateAndTime": "1998-08-13T00:00:00Z",
+   "Title": "1998 - Legionellosis in Paris, France"
+  },
+  {
+   "UrlName": "1998_08_11-en",
+   "PublicationDateAndTime": "1998-08-11T00:00:00Z",
+   "Title": "1998 - Anthrax, Russian Federation"
+  },
+  {
+   "UrlName": "1998_08_06-en",
+   "PublicationDateAndTime": "1998-08-06T00:00:00Z",
+   "Title": "1998 - Meningococcal Meningitis in Angola"
+  },
+  {
+   "UrlName": "1998_08_03-en",
+   "PublicationDateAndTime": "1998-08-03T00:00:00Z",
+   "Title": "1998 - Cholera/diarrhoea outbreak in Liberia"
+  },
+  {
+   "UrlName": "1998_07_20-en",
+   "PublicationDateAndTime": "1998-07-20T00:00:00Z",
+   "Title": "1998 - Cholera in Uganda"
+  },
+  {
+   "UrlName": "1998_07_15-en",
+   "PublicationDateAndTime": "1998-07-15T00:00:00Z",
+   "Title": "1998 - Cholera in Cambodia"
+  },
+  {
+   "UrlName": "1998_07_04-en",
+   "PublicationDateAndTime": "1998-07-04T00:00:00Z",
+   "Title": "1998 - Enterovirus Outbreak in Taiwan, China - update no. 2"
+  },
+  {
+   "UrlName": "1998_07_03-en",
+   "PublicationDateAndTime": "1998-07-03T00:00:00Z",
+   "Title": "1998 -cholera - European Commision lifts ban on East African fresh fish imports"
+  },
+  {
+   "UrlName": "1998_06_17e-en",
+   "PublicationDateAndTime": "1998-06-17T00:00:00Z",
+   "Title": "1998 - Enterovirus Outbreak in Taiwan, China - Update No.1"
+  },
+  {
+   "UrlName": "1998_06_08e-en",
+   "PublicationDateAndTime": "1998-06-08T00:00:00Z",
+   "Title": "1998 - Dengue"
+  },
+  {
+   "UrlName": "1998_05_28-en",
+   "PublicationDateAndTime": "1998-05-28T00:00:00Z",
+   "Title": "1998 - Malaria in the United Republic of Tanzania."
+  },
+  {
+   "UrlName": "1998_05_19c-en",
+   "PublicationDateAndTime": "1998-05-19T00:00:00Z",
+   "Title": "1998 - Cholera in Rwanda"
+  },
+  {
+   "UrlName": "1998_05_19-en",
+   "PublicationDateAndTime": "1998-05-19T00:00:00Z",
+   "Title": "1998 - Malaria in the United Republic of Tanzania."
+  },
+  {
+   "UrlName": "1998_05_19b-en",
+   "PublicationDateAndTime": "1998-05-19T00:00:00Z",
+   "Title": "1998 - Cholera in the Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "1998_05_08b-en",
+   "PublicationDateAndTime": "1998-05-08T00:00:00Z",
+   "Title": "1998 - Crimean-Congo haemorrhagic fever in Pakistan"
+  },
+  {
+   "UrlName": "1998_05_08a-en",
+   "PublicationDateAndTime": "1998-05-08T00:00:00Z",
+   "Title": "1998 - Crimean-Congo haemorrhagic fever in Afghanistan"
+  },
+  {
+   "UrlName": "1998_04_29-en",
+   "PublicationDateAndTime": "1998-04-29T00:00:00Z",
+   "Title": "1998 - Bloody diarrhoea in Cameroon"
+  },
+  {
+   "UrlName": "1998_04_22-en",
+   "PublicationDateAndTime": "1998-04-22T00:00:00Z",
+   "Title": "1998 - Meningitis in Chad"
+  },
+  {
+   "UrlName": "1998_04_15-en",
+   "PublicationDateAndTime": "1998-04-15T00:00:00Z",
+   "Title": "1998 - Dengue and Dengue Haemorrhagic Fever in Malaysia"
+  },
+  {
+   "UrlName": "1998_04_07b-en",
+   "PublicationDateAndTime": "1998-04-07T00:00:00Z",
+   "Title": "1998 - Cholera in Zimbabwe"
+  },
+  {
+   "UrlName": "1998_04_07-en",
+   "PublicationDateAndTime": "1998-04-07T00:00:00Z",
+   "Title": "1998 - Cholera in Uganda"
+  },
+  {
+   "UrlName": "1998_03_31-en",
+   "PublicationDateAndTime": "1998-03-31T00:00:00Z",
+   "Title": "1998 - Cholera in Latin America and El Niño"
+  },
+  {
+   "UrlName": "1998_03_16-en",
+   "PublicationDateAndTime": "1998-03-16T00:00:00Z",
+   "Title": "1998 - Cholera in the Comoros Islands - Update 2"
+  },
+  {
+   "UrlName": "1998_03_12-en",
+   "PublicationDateAndTime": "1998-03-12T00:00:00Z",
+   "Title": "1998 - Influenza A(H5N1) in Hong Kong - Update 9"
+  },
+  {
+   "UrlName": "1998_02_10b-en",
+   "PublicationDateAndTime": "1998-03-10T00:00:00Z",
+   "Title": "1998 - Cholera in the Comoros Islands"
+  },
+  {
+   "UrlName": "1998_02_25-en",
+   "PublicationDateAndTime": "1998-02-25T00:00:00Z",
+   "Title": "1998 - Cholera in Peru"
+  },
+  {
+   "UrlName": "1998_02_20a-en",
+   "PublicationDateAndTime": "1998-02-20T00:00:00Z",
+   "Title": "1998 - Cholera in the Comoros Islands - Update"
+  },
+  {
+   "UrlName": "1998_02_20b-en",
+   "PublicationDateAndTime": "1998-02-20T00:00:00Z",
+   "Title": "1998 - Cholera in Mozambique - Update 2"
+  },
+  {
+   "UrlName": "1998_02_19-en",
+   "PublicationDateAndTime": "1998-02-19T00:00:00Z",
+   "Title": "1998 - Influenza"
+  },
+  {
+   "UrlName": "1998_02_13-en",
+   "PublicationDateAndTime": "1998-02-13T00:00:00Z",
+   "Title": "1998 - Dengue haemorrhagic fever in Cambodia"
+  },
+  {
+   "UrlName": "1998_02_10c-en",
+   "PublicationDateAndTime": "1998-02-10T00:00:00Z",
+   "Title": "1998 - Cholera in the Congo"
+  },
+  {
+   "UrlName": "1998_02_10a-en",
+   "PublicationDateAndTime": "1998-02-10T00:00:00Z",
+   "Title": "1998 - Cholera in Mozambique - Update"
+  },
+  {
+   "UrlName": "1998_02_03a-en",
+   "PublicationDateAndTime": "1998-02-03T00:00:00Z",
+   "Title": "1998 - Cholera-like diarrhoeal disease in the Congo"
+  }
+ ]
+}

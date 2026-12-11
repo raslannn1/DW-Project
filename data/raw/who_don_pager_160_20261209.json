@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2023-DON467",
+   "PublicationDateAndTime": "2023-05-08T12:50:19Z",
+   "Title": "Marburg virus disease - Equatorial Guinea and the United Republic of Tanzania"
+  },
+  {
+   "UrlName": "2023-DON466",
+   "PublicationDateAndTime": "2023-05-05T11:49:15Z",
+   "Title": "Acute hepatitis E – South Sudan"
+  },
+  {
+   "UrlName": "2023-DON460",
+   "PublicationDateAndTime": "2023-05-04T18:00:00Z",
+   "Title": "Measles - Ethiopia"
+  },
+  {
+   "UrlName": "2023-DON463",
+   "PublicationDateAndTime": "2023-05-01T18:00:00Z",
+   "Title": "Lassa fever - Nigeria"
+  },
+  {
+   "UrlName": "2023-DON462",
+   "PublicationDateAndTime": "2023-04-28T18:00:00Z",
+   "Title": "Measles-Indonesia"
+  },
+  {
+   "UrlName": "2023-DON452",
+   "PublicationDateAndTime": "2023-04-27T18:00:00Z",
+   "Title": "Diphtheria-Nigeria"
+  },
+  {
+   "UrlName": "2023-DON454",
+   "PublicationDateAndTime": "2023-04-27T18:00:00Z",
+   "Title": "Meningitis - Nigeria"
+  },
+  {
+   "UrlName": "2023-DON461",
+   "PublicationDateAndTime": "2023-04-21T18:00:21Z",
+   "Title": "Human Infection caused by Avian Influenza A (H5N1) - Chile"
+  },
+  {
+   "UrlName": "2023-DON457",
+   "PublicationDateAndTime": "2023-04-20T07:10:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 – Burundi"
+  },
+  {
+   "UrlName": "2023-DON458",
+   "PublicationDateAndTime": "2023-04-17T14:16:14Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 (cVDPV2) - Indonesia"
+  },
+  {
+   "UrlName": "2023-DON459",
+   "PublicationDateAndTime": "2023-04-15T18:00:00Z",
+   "Title": "Marburg virus disease - Equatorial Guinea"
+  },
+  {
+   "UrlName": "2023-DON456",
+   "PublicationDateAndTime": "2023-04-11T18:00:00Z",
+   "Title": "Avian Influenza A(H3N8)"
+  },
+  {
+   "UrlName": "2023-DON455",
+   "PublicationDateAndTime": "2023-04-11T18:00:00Z",
+   "Title": "Pneumococcal meningitis – Togo"
+  },
+  {
+   "UrlName": "2023-DON453",
+   "PublicationDateAndTime": "2023-04-06T10:06:15Z",
+   "Title": "Human infection caused by Avian Influenza A (H5) - Chile"
+  },
+  {
+   "UrlName": "2023-DON450",
+   "PublicationDateAndTime": "2023-03-24T19:00:00Z",
+   "Title": "Iatrogenic Botulism- European Region"
+  },
+  {
+   "UrlName": "2023-DON451",
+   "PublicationDateAndTime": "2023-03-24T19:00:00Z",
+   "Title": "Marburg virus disease – United Republic of Tanzania"
+  },
+  {
+   "UrlName": "2023-DON448",
+   "PublicationDateAndTime": "2023-03-23T19:00:00Z",
+   "Title": "Geographical expansion of cases of dengue and chikungunya beyond the historical areas of transmission in the Region of the Americas"
+  },
+  {
+   "UrlName": "2023-DON449",
+   "PublicationDateAndTime": "2023-03-22T19:00:00Z",
+   "Title": "Marburg virus disease - Equatorial Guinea"
+  },
+  {
+   "UrlName": "2023-DON447",
+   "PublicationDateAndTime": "2023-03-21T19:00:00Z",
+   "Title": "Measles - South Africa"
+  },
+  {
+   "UrlName": "2023-DON446",
+   "PublicationDateAndTime": "2023-03-14T15:16:27Z",
+   "Title": "Measles – Nepal"
+  },
+  {
+   "UrlName": "2023-DON445",
+   "PublicationDateAndTime": "2023-02-26T19:00:29Z",
+   "Title": "Avian Influenza A (H5N1) - Cambodia"
+  },
+  {
+   "UrlName": "2023-DON444",
+   "PublicationDateAndTime": "2023-02-25T19:00:54Z",
+   "Title": "Marburg virus disease - Equatorial Guinea"
+  },
+  {
+   "UrlName": "2023-DON443",
+   "PublicationDateAndTime": "2023-02-24T19:00:00Z",
+   "Title": "Cholera – Mozambique"
+  },
+  {
+   "UrlName": "2023-DON442",
+   "PublicationDateAndTime": "2023-02-17T19:00:00Z",
+   "Title": "Nipah virus infection - Bangladesh"
+  },
+  {
+   "UrlName": "2023-DON437",
+   "PublicationDateAndTime": "2023-02-11T19:00:00Z",
+   "Title": "Cholera – Global situation"
+  },
+  {
+   "UrlName": "2023-DON440",
+   "PublicationDateAndTime": "2023-02-10T19:00:12Z",
+   "Title": "Measles – South Sudan"
+  },
+  {
+   "UrlName": "2023-DON441",
+   "PublicationDateAndTime": "2023-02-10T19:00:00Z",
+   "Title": "Cholera - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2022-DON435",
+   "PublicationDateAndTime": "2023-02-09T19:00:52Z",
+   "Title": "Cholera - Malawi"
+  },
+  {
+   "UrlName": "2023-DON436",
+   "PublicationDateAndTime": "2023-02-08T19:00:00Z",
+   "Title": "Middle East Respiratory Syndrome Coronavirus –Oman"
+  },
+  {
+   "UrlName": "2023-DON439",
+   "PublicationDateAndTime": "2023-02-08T19:00:00Z",
+   "Title": "Meningitis"
+  },
+  {
+   "UrlName": "2023-DON438",
+   "PublicationDateAndTime": "2023-02-02T19:00:37Z",
+   "Title": "Measles – Paraguay"
+  },
+  {
+   "UrlName": "2023-DON434",
+   "PublicationDateAndTime": "2023-01-18T14:52:46Z",
+   "Title": "Human infection caused by avian influenza A(H5) -  Ecuador"
+  },
+  {
+   "UrlName": "2023-DON433",
+   "PublicationDateAndTime": "2023-01-14T19:00:00Z",
+   "Title": "Ebola disease caused by Sudan ebolavirus – Uganda"
+  },
+  {
+   "UrlName": "2023-DON362",
+   "PublicationDateAndTime": "2023-01-12T19:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 (cVDPV2) – Sudan"
+  },
+  {
+   "UrlName": "2022-DON431",
+   "PublicationDateAndTime": "2023-01-03T19:00:00Z",
+   "Title": "Yellow fever- East, West and Central Africa region"
+  },
+  {
+   "UrlName": "2022-DON430",
+   "PublicationDateAndTime": "2022-12-19T19:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 (cVDPV2)-Indonesia"
+  },
+  {
+   "UrlName": "2022-DON426",
+   "PublicationDateAndTime": "2022-12-16T19:00:00Z",
+   "Title": "Cholera – Global situation"
+  },
+  {
+   "UrlName": "2022-DON429",
+   "PublicationDateAndTime": "2022-12-15T19:00:15Z",
+   "Title": "Increased incidence of scarlet fever and invasive Group A Streptococcus infection - multi-country"
+  },
+  {
+   "UrlName": "2022-DON427",
+   "PublicationDateAndTime": "2022-12-13T12:15:35Z",
+   "Title": "Cholera- Haiti"
+  },
+  {
+   "UrlName": "2022-DON428",
+   "PublicationDateAndTime": "2022-12-08T16:25:25Z",
+   "Title": "Ebola disease caused by Sudan ebolavirus – Uganda"
+  }
+ ]
+}

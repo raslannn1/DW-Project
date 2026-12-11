@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2001_06_05e-en",
+   "PublicationDateAndTime": "2001-06-05T00:00:00Z",
+   "Title": "2001 - Acute neurological syndrome in Bangladesh - Update 2"
+  },
+  {
+   "UrlName": "2001_05_31-en",
+   "PublicationDateAndTime": "2001-05-31T00:00:00Z",
+   "Title": "2001 - Yellow fever in Côte d'Ivoire"
+  },
+  {
+   "UrlName": "2001_05_30-en",
+   "PublicationDateAndTime": "2001-05-30T00:00:00Z",
+   "Title": "2001 - Acute neurological syndrome in Bangladesh - Update"
+  },
+  {
+   "UrlName": "2001DON201",
+   "PublicationDateAndTime": "2001-05-25T10:00:00Z",
+   "Title": "Meningococcal meningitis - Ethiopia"
+  },
+  {
+   "UrlName": "2001_05_25a-en",
+   "PublicationDateAndTime": "2001-05-25T00:00:00Z",
+   "Title": "2001 - Acute neurological syndrome in Bangladesh"
+  },
+  {
+   "UrlName": "2001_05_18-en",
+   "PublicationDateAndTime": "2001-05-18T00:00:00Z",
+   "Title": "2001 - Isolation of influenza A(H5N1) virus in poultry in Hong Kong Special Administrative Region of China"
+  },
+  {
+   "UrlName": "2001_05_17-en",
+   "PublicationDateAndTime": "2001-05-17T00:00:00Z",
+   "Title": "2001 - Isolation of influenza A(H5N1) virus in poultry in Hong Kong Special Administrative Region of China"
+  },
+  {
+   "UrlName": "2001_05_16-en",
+   "PublicationDateAndTime": "2001-05-16T00:00:00Z",
+   "Title": "2001 - Meningococcal disease, serogroup W135 - Update"
+  },
+  {
+   "UrlName": "2001_04_27-en",
+   "PublicationDateAndTime": "2001-04-27T00:00:00Z",
+   "Title": "2001 - Meningococcal disease, serogroup W135"
+  },
+  {
+   "UrlName": "2001_04_23-en",
+   "PublicationDateAndTime": "2001-04-23T00:00:00Z",
+   "Title": "2001- Meningococcal disease in the African Meningitis Belt - Update 7"
+  },
+  {
+   "UrlName": "2001_04_17-en",
+   "PublicationDateAndTime": "2001-04-17T00:00:00Z",
+   "Title": "2001 - Cholera in South Africa"
+  },
+  {
+   "UrlName": "2001_04_09-en",
+   "PublicationDateAndTime": "2001-04-09T00:00:00Z",
+   "Title": "2001 - Meningococcal disease in Ethiopia - Update"
+  },
+  {
+   "UrlName": "2001_04_05-en",
+   "PublicationDateAndTime": "2001-04-05T00:00:00Z",
+   "Title": "2001 - Meningococcal disease in the African Meningitis Belt - Update 5"
+  },
+  {
+   "UrlName": "2001_03_28-en",
+   "PublicationDateAndTime": "2001-03-28T00:00:00Z",
+   "Title": "2001 - Cholera in South Africa - Update 19"
+  },
+  {
+   "UrlName": "2001_03_27-en",
+   "PublicationDateAndTime": "2001-03-27T00:00:00Z",
+   "Title": "2001 - Meningococcal disease in the African Meningitis Belt - Update 4"
+  },
+  {
+   "UrlName": "2001_03_26-en",
+   "PublicationDateAndTime": "2001-03-26T00:00:00Z",
+   "Title": "2001 - Plague in Zambia"
+  },
+  {
+   "UrlName": "2001DON200",
+   "PublicationDateAndTime": "2001-03-20T11:00:00Z",
+   "Title": "Yellow fever - Brazil"
+  },
+  {
+   "UrlName": "2001_03_20a-en",
+   "PublicationDateAndTime": "2001-03-20T00:00:00Z",
+   "Title": "2001- Plague in Zambia"
+  },
+  {
+   "UrlName": "2001_03_19a-en",
+   "PublicationDateAndTime": "2001-03-19T00:00:00Z",
+   "Title": "2001 - Meningococcal disease in the African Meningitis Belt - Update 3"
+  },
+  {
+   "UrlName": "2001_03_16-en",
+   "PublicationDateAndTime": "2001-03-16T00:00:00Z",
+   "Title": "2001 - Cholera in South Africa"
+  },
+  {
+   "UrlName": "2001_03_08-en",
+   "PublicationDateAndTime": "2001-03-08T00:00:00Z",
+   "Title": "2001- Meningococcal disease in the African Meningitis Belt - Update 2"
+  },
+  {
+   "UrlName": "2001_03_07-en",
+   "PublicationDateAndTime": "2001-03-07T00:00:00Z",
+   "Title": "2001 - Yellow fever in Brazil"
+  },
+  {
+   "UrlName": "2001_03_05-en",
+   "PublicationDateAndTime": "2001-03-05T00:00:00Z",
+   "Title": "2001 - Cholera in South Africa - Update 17"
+  },
+  {
+   "UrlName": "2001DON199",
+   "PublicationDateAndTime": "2001-02-28T11:00:00Z",
+   "Title": "Meningococcal meningitis - African Region"
+  },
+  {
+   "UrlName": "2001_02_28a-en",
+   "PublicationDateAndTime": "2001-02-28T00:00:00Z",
+   "Title": "2001 - Yellow fever in Brazil"
+  },
+  {
+   "UrlName": "2001_02_28b-en",
+   "PublicationDateAndTime": "2001-02-28T00:00:00Z",
+   "Title": "2001- Ebola haemorrhagic fever in Uganda - The Outbreak is Officially Over"
+  },
+  {
+   "UrlName": "2001_02_23-en",
+   "PublicationDateAndTime": "2001-02-23T00:00:00Z",
+   "Title": "2001 - Cholera in South Africa- Update 16"
+  },
+  {
+   "UrlName": "2001_02_20-en",
+   "PublicationDateAndTime": "2001-02-20T00:00:00Z",
+   "Title": "2001 - Meningococcal disease in the African Meningitis Belt"
+  },
+  {
+   "UrlName": "2001_02_16-en",
+   "PublicationDateAndTime": "2001-02-16T00:00:00Z",
+   "Title": "2001 - Cholera in South Africa- Update 15"
+  },
+  {
+   "UrlName": "2001DON198",
+   "PublicationDateAndTime": "2001-02-09T11:00:00Z",
+   "Title": "Measles - Republic of Korea"
+  },
+  {
+   "UrlName": "2001_02_09a-en",
+   "PublicationDateAndTime": "2001-02-09T00:00:00Z",
+   "Title": "2001 - Ebola haemorrhagic fever in Uganda- Report"
+  },
+  {
+   "UrlName": "2001_02_05-en",
+   "PublicationDateAndTime": "2001-02-05T00:00:00Z",
+   "Title": "2001 - Cholera in south Africa - Update 14"
+  },
+  {
+   "UrlName": "2001_01_26-en",
+   "PublicationDateAndTime": "2001-01-26T00:00:00Z",
+   "Title": "2001 - Cholera in South Africa - Update 13"
+  },
+  {
+   "UrlName": "2001_01_24-en",
+   "PublicationDateAndTime": "2001-01-24T00:00:00Z",
+   "Title": "2001 - Ebola haemorrhagic fever in Uganda - Update 40"
+  },
+  {
+   "UrlName": "2001_01_17-en",
+   "PublicationDateAndTime": "2001-01-17T00:00:00Z",
+   "Title": "2001 - Ebola haemorrhagic fever in Uganda - Update 39"
+  },
+  {
+   "UrlName": "2001_01_16-en",
+   "PublicationDateAndTime": "2001-01-16T00:00:00Z",
+   "Title": "2001- Cholera in South Africa - Update 12"
+  },
+  {
+   "UrlName": "2001DON197",
+   "PublicationDateAndTime": "2001-01-09T11:00:00Z",
+   "Title": "Cholera - South Africa"
+  },
+  {
+   "UrlName": "2001_01_09a-en",
+   "PublicationDateAndTime": "2001-01-09T00:00:00Z",
+   "Title": "2001 - Ebola haemorrhagic fever in Uganda - Update 38"
+  },
+  {
+   "UrlName": "2001_01_05-en",
+   "PublicationDateAndTime": "2001-01-05T00:00:00Z",
+   "Title": "2001 - Unverified rumours of viral haemorrhagic fever in Democratic Republic of Congo"
+  },
+  {
+   "UrlName": "2001_01_03-en",
+   "PublicationDateAndTime": "2001-01-03T00:00:00Z",
+   "Title": "2001 - Ebola haemorrhagic fever in Uganda - Update 37"
+  }
+ ]
+}

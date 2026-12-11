@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2008_06_23-en",
+   "PublicationDateAndTime": "2008-06-23T00:00:00Z",
+   "Title": "Lead intoxication in Senegal"
+  },
+  {
+   "UrlName": "2008_06_19-en",
+   "PublicationDateAndTime": "2008-06-19T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 43"
+  },
+  {
+   "UrlName": "2008_06_18-en",
+   "PublicationDateAndTime": "2008-06-18T00:00:00Z",
+   "Title": "Poliomyelitis in Nigeria and West/Central Africa"
+  },
+  {
+   "UrlName": "2008_05_28-en",
+   "PublicationDateAndTime": "2008-05-28T00:00:00Z",
+   "Title": "Avian influenza - situation in Bangladesh"
+  },
+  {
+   "UrlName": "2008_05_21-en",
+   "PublicationDateAndTime": "2008-05-21T00:00:00Z",
+   "Title": "Enterovirus in China – update 2"
+  },
+  {
+   "UrlName": "2008_05_20-en",
+   "PublicationDateAndTime": "2008-05-20T00:00:00Z",
+   "Title": "Yellow fever in the Central African Republic"
+  },
+  {
+   "UrlName": "2008_05_07-en",
+   "PublicationDateAndTime": "2008-05-07T00:00:00Z",
+   "Title": "Enterovirus in China – update"
+  },
+  {
+   "UrlName": "2008_05_01-en",
+   "PublicationDateAndTime": "2008-05-01T00:00:00Z",
+   "Title": "Enterovirus in China"
+  },
+  {
+   "UrlName": "2008_04_30-en",
+   "PublicationDateAndTime": "2008-04-30T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 42"
+  },
+  {
+   "UrlName": "2008_04_25-en",
+   "PublicationDateAndTime": "2008-04-25T00:00:00Z",
+   "Title": "Yellow fever in Liberia - update"
+  },
+  {
+   "UrlName": "2008_04_22-en",
+   "PublicationDateAndTime": "2008-04-22T00:00:00Z",
+   "Title": "Severe Acute Watery Diarrhoea with V. cholerae positive cases in Viet Nam"
+  },
+  {
+   "UrlName": "2008DON066",
+   "PublicationDateAndTime": "2008-04-18T10:00:00Z",
+   "Title": "Yellow fever - Liberia"
+  },
+  {
+   "UrlName": "2008_04_18a-en",
+   "PublicationDateAndTime": "2008-04-18T00:00:00Z",
+   "Title": "Rift Valley fever in Madagascar"
+  },
+  {
+   "UrlName": "2008_04_17-en",
+   "PublicationDateAndTime": "2008-04-17T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 10"
+  },
+  {
+   "UrlName": "2008_04_15-en",
+   "PublicationDateAndTime": "2008-04-15T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 9"
+  },
+  {
+   "UrlName": "2008_04_10-en",
+   "PublicationDateAndTime": "2008-04-10T00:00:00Z",
+   "Title": "Dengue/dengue haemorrhagic fever in Brazil"
+  },
+  {
+   "UrlName": "2008_04_08-en",
+   "PublicationDateAndTime": "2008-04-08T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 8"
+  },
+  {
+   "UrlName": "2008_04_03-en",
+   "PublicationDateAndTime": "2008-04-03T00:00:00Z",
+   "Title": "Avian influenza – situation in Pakistan - update 2"
+  },
+  {
+   "UrlName": "2008_04_02-en",
+   "PublicationDateAndTime": "2008-04-02T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 41"
+  },
+  {
+   "UrlName": "2008_03_18-en",
+   "PublicationDateAndTime": "2008-03-18T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update 5"
+  },
+  {
+   "UrlName": "2008_03_11-en",
+   "PublicationDateAndTime": "2008-03-11T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 7"
+  },
+  {
+   "UrlName": "2008_03_07-en",
+   "PublicationDateAndTime": "2008-03-07T00:00:00Z",
+   "Title": "Yellow fever in Paraguay - update 2"
+  },
+  {
+   "UrlName": "2008_03_05-en",
+   "PublicationDateAndTime": "2008-03-05T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 6"
+  },
+  {
+   "UrlName": "2008_03_04-en",
+   "PublicationDateAndTime": "2008-03-04T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 5"
+  },
+  {
+   "UrlName": "2008_02_28-en",
+   "PublicationDateAndTime": "2008-02-28T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 4"
+  },
+  {
+   "UrlName": "2008_02_28a-en",
+   "PublicationDateAndTime": "2008-02-28T00:00:00Z",
+   "Title": "Yellow fever in Paraguay - update"
+  },
+  {
+   "UrlName": "2008DON065",
+   "PublicationDateAndTime": "2008-02-26T11:00:00Z",
+   "Title": "Influenza A (H5N1) virus - China"
+  },
+  {
+   "UrlName": "2008_02_26b-en",
+   "PublicationDateAndTime": "2008-02-26T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update 4"
+  },
+  {
+   "UrlName": "2008DON064",
+   "PublicationDateAndTime": "2008-02-22T11:00:00Z",
+   "Title": "Influenza A (H5N1) virus - China"
+  },
+  {
+   "UrlName": "2008_02_22a-en",
+   "PublicationDateAndTime": "2008-02-22T00:00:00Z",
+   "Title": "Meningococcal disease in the African Meningitis Belt"
+  },
+  {
+   "UrlName": "2008DON063",
+   "PublicationDateAndTime": "2008-02-21T11:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Viet Nam"
+  },
+  {
+   "UrlName": "2008_02_21a-en",
+   "PublicationDateAndTime": "2008-02-21T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 40"
+  },
+  {
+   "UrlName": "2007_02_20b-en",
+   "PublicationDateAndTime": "2008-02-20T00:00:00Z",
+   "Title": "End of Ebola outbreak in Uganda"
+  },
+  {
+   "UrlName": "2008_02_20-en",
+   "PublicationDateAndTime": "2008-02-20T00:00:00Z",
+   "Title": "Avian influenza – situation in China"
+  },
+  {
+   "UrlName": "2008_02_20a-en",
+   "PublicationDateAndTime": "2008-02-20T00:00:00Z",
+   "Title": "Yellow fever in Paraguay"
+  },
+  {
+   "UrlName": "2008_02_15-en",
+   "PublicationDateAndTime": "2008-02-15T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update 2"
+  },
+  {
+   "UrlName": "2008_02_12-en",
+   "PublicationDateAndTime": "2008-02-12T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 39"
+  },
+  {
+   "UrlName": "2008_02_07-en",
+   "PublicationDateAndTime": "2008-02-07T00:00:00Z",
+   "Title": "Yellow fever in Brazil"
+  },
+  {
+   "UrlName": "2008_02_05-en",
+   "PublicationDateAndTime": "2008-02-05T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 38"
+  },
+  {
+   "UrlName": "2008_02_01-en",
+   "PublicationDateAndTime": "2008-02-01T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 37"
+  }
+ ]
+}

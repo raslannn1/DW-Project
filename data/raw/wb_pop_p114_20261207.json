@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 114,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "2011",
+   "value": 16469049,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "2010",
+   "value": 15945198,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "2009",
+   "value": 15435539,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "2008",
+   "value": 14940782,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "2007",
+   "value": 14457775,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "2006",
+   "value": 13990139,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "2005",
+   "value": 13538647,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "2004",
+   "value": 13102409,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "2003",
+   "value": 12684955,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "2002",
+   "value": 12288050,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "2001",
+   "value": 11912158,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "2000",
+   "value": 11559290,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1999",
+   "value": 11227415,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1998",
+   "value": 10919573,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1997",
+   "value": 10646495,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1996",
+   "value": 10407278,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1995",
+   "value": 10185365,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1994",
+   "value": 9967031,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1993",
+   "value": 9754786,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1992",
+   "value": 9553540,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1991",
+   "value": 9362888,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1990",
+   "value": 9178830,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1989",
+   "value": 8999938,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1988",
+   "value": 8833996,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1987",
+   "value": 8681164,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1986",
+   "value": 8531277,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1985",
+   "value": 8374663,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1984",
+   "value": 8208599,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1983",
+   "value": 8034400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1982",
+   "value": 7860194,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1981",
+   "value": 7692766,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1980",
+   "value": 7530515,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1979",
+   "value": 7375266,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1978",
+   "value": 7229651,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1977",
+   "value": 7090979,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1976",
+   "value": 6960979,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1975",
+   "value": 6837261,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1974",
+   "value": 6715436,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1973",
+   "value": 6597106,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1972",
+   "value": 6483726,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1971",
+   "value": 6377944,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1970",
+   "value": 6276472,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1969",
+   "value": 6177704,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1968",
+   "value": 6082979,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1967",
+   "value": 5990906,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1966",
+   "value": 5902204,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1965",
+   "value": 5815487,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1964",
+   "value": 5730125,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1963",
+   "value": 5646605,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1962",
+   "value": 5563917,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1961",
+   "value": 5482283,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ML",
+    "value": "Mali"
+   },
+   "countryiso3code": "MLI",
+   "date": "1960",
+   "value": 5402550,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2025",
+   "value": 579704,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2024",
+   "value": 568847,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2023",
+   "value": 552747,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2022",
+   "value": 531113,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2021",
+   "value": 518150,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2020",
+   "value": 515490,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2019",
+   "value": 503912,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2018",
+   "value": 483903,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2017",
+   "value": 467106,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2016",
+   "value": 454505,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2015",
+   "value": 444220,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2014",
+   "value": 433481,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2013",
+   "value": 424810,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2012",
+   "value": 420028,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2011",
+   "value": 416268,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2010",
+   "value": 414508,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2009",
+   "value": 412477,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2008",
+   "value": 409379,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2007",
+   "value": 406724,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2006",
+   "value": 405308,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2005",
+   "value": 403834,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2004",
+   "value": 401268,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2003",
+   "value": 398582,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2002",
+   "value": 395969,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2001",
+   "value": 393028,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "2000",
+   "value": 390087,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1999",
+   "value": 387578,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1998",
+   "value": 385287,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1997",
+   "value": 382791,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1996",
+   "value": 379905,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1995",
+   "value": 377419,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1994",
+   "value": 374797,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1993",
+   "value": 371308,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1992",
+   "value": 367618,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1991",
+   "value": 363845,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1990",
+   "value": 354170,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1989",
+   "value": 350722,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1988",
+   "value": 347325,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1987",
+   "value": 344485,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1986",
+   "value": 342121,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1985",
+   "value": 336452,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1984",
+   "value": 330593,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1983",
+   "value": 330524,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1982",
+   "value": 325898,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1981",
+   "value": 318982,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1980",
+   "value": 316645,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1979",
+   "value": 313342,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MT",
+    "value": "Malta"
+   },
+   "countryiso3code": "MLT",
+   "date": "1978",
+   "value": 310182,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

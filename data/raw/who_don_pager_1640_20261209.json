@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2009_05_06d-en",
+   "PublicationDateAndTime": "2009-05-06T00:00:00Z",
+   "Title": "Influenza A(H1N1) - update 18"
+  },
+  {
+   "UrlName": "2009DON054",
+   "PublicationDateAndTime": "2009-05-05T10:00:00Z",
+   "Title": "Influenza A (H1N1) virus - European Region and Region of the Americas"
+  },
+  {
+   "UrlName": "2009_05_05a-en",
+   "PublicationDateAndTime": "2009-05-05T00:00:00Z",
+   "Title": "Influenza A(H1N1) - update 16"
+  },
+  {
+   "UrlName": "2009DON053",
+   "PublicationDateAndTime": "2009-05-04T10:00:00Z",
+   "Title": "Influenza A (H1N1) virus - European Region and Region of the Americas"
+  },
+  {
+   "UrlName": "2009_05_04a-en",
+   "PublicationDateAndTime": "2009-05-04T00:00:00Z",
+   "Title": "Influenza A(H1N1) - update 14"
+  },
+  {
+   "UrlName": "2009DON052",
+   "PublicationDateAndTime": "2009-05-03T10:00:00Z",
+   "Title": "Influenza A (H1N1) virus - European Region and Region of the Americas"
+  },
+  {
+   "UrlName": "2009_05_03a-en",
+   "PublicationDateAndTime": "2009-05-03T00:00:00Z",
+   "Title": "Influenza A(H1N1) - update 12"
+  },
+  {
+   "UrlName": "influenza-a-(h1n1)-virus---european-region-and-region-of-the-americas",
+   "PublicationDateAndTime": "2009-05-02T10:00:00Z",
+   "Title": "Influenza A (H1N1) virus - European Region and Region of the Americas"
+  },
+  {
+   "UrlName": "2009_05_02a-en",
+   "PublicationDateAndTime": "2009-05-02T00:00:00Z",
+   "Title": "Influenza A(H1N1) - update 10"
+  },
+  {
+   "UrlName": "2009DON050",
+   "PublicationDateAndTime": "2009-05-01T10:00:00Z",
+   "Title": "Influenza A (H1N1) virus - European Region and Region of the Americas"
+  },
+  {
+   "UrlName": "2009_05_01a-en",
+   "PublicationDateAndTime": "2009-05-01T00:00:00Z",
+   "Title": "Influenza A(H1N1) - update 8.1"
+  },
+  {
+   "UrlName": "2009DON049",
+   "PublicationDateAndTime": "2009-04-30T10:00:00Z",
+   "Title": "Yellow fever - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2009_04_30_a-en",
+   "PublicationDateAndTime": "2009-04-30T00:00:00Z",
+   "Title": "Influenza A(H1N1) - update 6"
+  },
+  {
+   "UrlName": "2009_04_29-en",
+   "PublicationDateAndTime": "2009-04-29T00:00:00Z",
+   "Title": "Influenza A(H1N1) - update 5"
+  },
+  {
+   "UrlName": "2009_04_28-en",
+   "PublicationDateAndTime": "2009-04-28T00:00:00Z",
+   "Title": "Swine influenza - update 4"
+  },
+  {
+   "UrlName": "2009_04_27-en",
+   "PublicationDateAndTime": "2009-04-27T00:00:00Z",
+   "Title": "Swine influenza - update 3"
+  },
+  {
+   "UrlName": "2009_04_26-en",
+   "PublicationDateAndTime": "2009-04-26T00:00:00Z",
+   "Title": "Swine flu illness in the United States and Mexico - update 2"
+  },
+  {
+   "UrlName": "2009_04_25-en",
+   "PublicationDateAndTime": "2009-04-25T00:00:00Z",
+   "Title": "Swine influenza - Statement by WHO Director-General, Dr Margaret Chan"
+  },
+  {
+   "UrlName": "2009_04_24-en",
+   "PublicationDateAndTime": "2009-04-24T00:00:00Z",
+   "Title": "Influenza-like illness in the United States and Mexico"
+  },
+  {
+   "UrlName": "2009_04_23-en",
+   "PublicationDateAndTime": "2009-04-23T00:00:00Z",
+   "Title": "Meningococcal disease in Chad"
+  },
+  {
+   "UrlName": "2009_04_23a-en",
+   "PublicationDateAndTime": "2009-04-23T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 13"
+  },
+  {
+   "UrlName": "2009_04_21-en",
+   "PublicationDateAndTime": "2009-04-21T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 12"
+  },
+  {
+   "UrlName": "2009_04_17-en",
+   "PublicationDateAndTime": "2009-04-17T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 11"
+  },
+  {
+   "UrlName": "2009DON048",
+   "PublicationDateAndTime": "2009-04-08T10:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Viet Nam"
+  },
+  {
+   "UrlName": "2009_04_08a-en",
+   "PublicationDateAndTime": "2009-04-08T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 10"
+  },
+  {
+   "UrlName": "2009_03_31-en",
+   "PublicationDateAndTime": "2009-03-31T00:00:00Z",
+   "Title": "Ebola Reston in pigs and humans in the Philippines - update"
+  },
+  {
+   "UrlName": "2009_03_30-en",
+   "PublicationDateAndTime": "2009-03-30T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 9"
+  },
+  {
+   "UrlName": "2009_03_25-en",
+   "PublicationDateAndTime": "2009-03-25T00:00:00Z",
+   "Title": "Meningococcal Disease: situation in the African Meningitis Belt"
+  },
+  {
+   "UrlName": "2009DON047",
+   "PublicationDateAndTime": "2009-03-23T11:00:00Z",
+   "Title": "Cholera - Zimbabwe"
+  },
+  {
+   "UrlName": "2009_03_23a-en",
+   "PublicationDateAndTime": "2009-03-23T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 8"
+  },
+  {
+   "UrlName": "2009_03_11-en",
+   "PublicationDateAndTime": "2009-03-11T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 7"
+  },
+  {
+   "UrlName": "2009_03_10-en",
+   "PublicationDateAndTime": "2009-03-10T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 6"
+  },
+  {
+   "UrlName": "2009_03_04-en",
+   "PublicationDateAndTime": "2009-03-04T00:00:00Z",
+   "Title": "Meningococcal disease in Nigeria - update"
+  },
+  {
+   "UrlName": "2009_03_02-en",
+   "PublicationDateAndTime": "2009-03-02T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 5"
+  },
+  {
+   "UrlName": "2009_03_02a-en",
+   "PublicationDateAndTime": "2009-03-02T00:00:00Z",
+   "Title": "Polio in Sudan – high risk of international spread"
+  },
+  {
+   "UrlName": "2009_02_27-en",
+   "PublicationDateAndTime": "2009-02-27T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update 4"
+  },
+  {
+   "UrlName": "2009_02_24-en",
+   "PublicationDateAndTime": "2009-02-24T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update 3"
+  },
+  {
+   "UrlName": "2009_02_20-en",
+   "PublicationDateAndTime": "2009-02-20T00:00:00Z",
+   "Title": "Cholera in Zimbabwe - update 2"
+  },
+  {
+   "UrlName": "2009_02_19-en",
+   "PublicationDateAndTime": "2009-02-19T00:00:00Z",
+   "Title": "Meningococcal disease in Nigeria"
+  },
+  {
+   "UrlName": "2009_02_18-en",
+   "PublicationDateAndTime": "2009-02-18T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update 2"
+  }
+ ]
+}

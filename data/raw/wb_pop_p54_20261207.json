@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 54,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2005",
+   "value": 7587299,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2004",
+   "value": 7310656,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2003",
+   "value": 7043154,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2002",
+   "value": 6824132,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2001",
+   "value": 6634365,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "2000",
+   "value": 6470194,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1999",
+   "value": 6337155,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1998",
+   "value": 6187108,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1997",
+   "value": 6070042,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1996",
+   "value": 6070506,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1995",
+   "value": 6066316,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1994",
+   "value": 5713854,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1993",
+   "value": 5676843,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1992",
+   "value": 5858407,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1991",
+   "value": 5703857,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1990",
+   "value": 5587052,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1989",
+   "value": 5471706,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1988",
+   "value": 5365327,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1987",
+   "value": 5247787,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1986",
+   "value": 5129414,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1985",
+   "value": 5034042,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1984",
+   "value": 4926465,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1983",
+   "value": 4808528,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1982",
+   "value": 4681390,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1981",
+   "value": 4566014,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1980",
+   "value": 4383706,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1979",
+   "value": 4203530,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1978",
+   "value": 4100338,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1977",
+   "value": 3983582,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1976",
+   "value": 3882626,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1975",
+   "value": 3796612,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1974",
+   "value": 3703590,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1973",
+   "value": 3611991,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1972",
+   "value": 3617128,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1971",
+   "value": 3617289,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1970",
+   "value": 3530432,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1969",
+   "value": 3454590,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1968",
+   "value": 3380387,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1967",
+   "value": 3300690,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1966",
+   "value": 3217960,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1965",
+   "value": 3141367,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1964",
+   "value": 3055650,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1963",
+   "value": 2969841,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1962",
+   "value": 2907943,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1961",
+   "value": 2835119,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BI",
+    "value": "Burundi"
+   },
+   "countryiso3code": "BDI",
+   "date": "1960",
+   "value": 2764258,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2025",
+   "value": 527326,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2024",
+   "value": 524877,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2023",
+   "value": 522331,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2022",
+   "value": 519741,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2021",
+   "value": 516649,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2020",
+   "value": 514679,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2019",
+   "value": 514104,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2018",
+   "value": 513415,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2017",
+   "value": 512893,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2016",
+   "value": 512554,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2015",
+   "value": 512394,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2014",
+   "value": 512326,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2013",
+   "value": 512225,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2012",
+   "value": 511955,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2011",
+   "value": 511447,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2010",
+   "value": 509784,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2009",
+   "value": 506141,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2008",
+   "value": 501355,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2007",
+   "value": 496190,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2006",
+   "value": 490728,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2005",
+   "value": 485115,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2004",
+   "value": 479370,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2003",
+   "value": 473383,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2002",
+   "value": 467046,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2001",
+   "value": 460293,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "2000",
+   "value": 453317,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1999",
+   "value": 446519,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1998",
+   "value": 439784,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1997",
+   "value": 432798,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1996",
+   "value": 425581,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1995",
+   "value": 418104,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1994",
+   "value": 410228,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1993",
+   "value": 401965,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1992",
+   "value": 393415,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1991",
+   "value": 384586,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1990",
+   "value": 375428,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1989",
+   "value": 367803,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1988",
+   "value": 362329,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1987",
+   "value": 357302,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1986",
+   "value": 352312,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1985",
+   "value": 347365,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1984",
+   "value": 342505,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1983",
+   "value": 337654,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1982",
+   "value": 332724,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1981",
+   "value": 327846,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1980",
+   "value": 323301,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1979",
+   "value": 319480,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1978",
+   "value": 316147,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1977",
+   "value": 312834,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1976",
+   "value": 309455,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1975",
+   "value": 305847,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1974",
+   "value": 302570,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1973",
+   "value": 299881,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "CV",
+    "value": "Cabo Verde"
+   },
+   "countryiso3code": "CPV",
+   "date": "1972",
+   "value": 297386,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

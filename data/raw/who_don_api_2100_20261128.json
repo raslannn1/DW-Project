@@ -1,0 +1,505 @@
+{
+ "@odata.context": "http://www.who.int/api/news/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "value": [
+  {
+   "UrlName": "2005_06_14b-en",
+   "PublicationDateAndTime": "2005-06-14T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam – update 20"
+  },
+  {
+   "UrlName": "2005_06_14a-en",
+   "PublicationDateAndTime": "2005-06-14T00:00:00Z",
+   "Title": "Poliomyelitis in Indonesia - update 3"
+  },
+  {
+   "UrlName": "2005_06_09-en",
+   "PublicationDateAndTime": "2005-06-09T00:00:00Z",
+   "Title": "Poliomyelitis in Indonesia - update 2"
+  },
+  {
+   "UrlName": "2005DON118",
+   "PublicationDateAndTime": "2005-06-08T10:00:00Z",
+   "Title": "Poliomyelitis - Indonesia"
+  },
+  {
+   "UrlName": "2005_06_08a-en",
+   "PublicationDateAndTime": "2005-06-08T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam – update 19"
+  },
+  {
+   "UrlName": "2005_06_07-en",
+   "PublicationDateAndTime": "2005-06-07T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola – update 21"
+  },
+  {
+   "UrlName": "2005_06_06-en",
+   "PublicationDateAndTime": "2005-06-06T00:00:00Z",
+   "Title": "Poliomyelitis in Indonesia"
+  },
+  {
+   "UrlName": "2005DON117",
+   "PublicationDateAndTime": "2005-05-30T10:00:00Z",
+   "Title": "Poliomyelitis - Yemen"
+  },
+  {
+   "UrlName": "2005_05_30a-en",
+   "PublicationDateAndTime": "2005-05-30T00:00:00Z",
+   "Title": "Meningococcal disease in India - update 3"
+  },
+  {
+   "UrlName": "2005DON116",
+   "PublicationDateAndTime": "2005-05-27T10:00:00Z",
+   "Title": "Cholera - Senegal"
+  },
+  {
+   "UrlName": "2005_05_27a-en",
+   "PublicationDateAndTime": "2005-05-27T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola – update 20"
+  },
+  {
+   "UrlName": "2005_05_25-en",
+   "PublicationDateAndTime": "2005-05-25T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in the Republic of the Congo - update"
+  },
+  {
+   "UrlName": "2005_05_19-en",
+   "PublicationDateAndTime": "2005-05-19T00:00:00Z",
+   "Title": "Avian influenza – cumulative number of cases – update 18"
+  },
+  {
+   "UrlName": "2005DON115",
+   "PublicationDateAndTime": "2005-05-18T10:00:00Z",
+   "Title": "Ebola virus disease - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2005_05_18a-en",
+   "PublicationDateAndTime": "2005-05-18T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola – update 19"
+  },
+  {
+   "UrlName": "2005_05_17-en",
+   "PublicationDateAndTime": "2005-05-17T00:00:00Z",
+   "Title": "Meningococcal disease in India - update 2"
+  },
+  {
+   "UrlName": "2005DON114",
+   "PublicationDateAndTime": "2005-05-13T10:00:00Z",
+   "Title": "Suspected Acute Haemorrhagic Fever - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2005_05_13a-en",
+   "PublicationDateAndTime": "2005-05-13T00:00:00Z",
+   "Title": "Cholera in Senegal- update 4"
+  },
+  {
+   "UrlName": "2005_05_12-en",
+   "PublicationDateAndTime": "2005-05-12T00:00:00Z",
+   "Title": "Meningococcal disease in India - update"
+  },
+  {
+   "UrlName": "2005_05_11-en",
+   "PublicationDateAndTime": "2005-05-11T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola – update 18"
+  },
+  {
+   "UrlName": "2005_05_09-en",
+   "PublicationDateAndTime": "2005-05-09T00:00:00Z",
+   "Title": "Meningococcal disease in India"
+  },
+  {
+   "UrlName": "2005_05_06-en",
+   "PublicationDateAndTime": "2005-05-06T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola - update 17"
+  },
+  {
+   "UrlName": "2005_05_04-en",
+   "PublicationDateAndTime": "2005-05-04T00:00:00Z",
+   "Title": "Avian influenza – situation in Cambodia  - update 17"
+  },
+  {
+   "UrlName": "2005_04_29-en",
+   "PublicationDateAndTime": "2005-04-29T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola - update 16"
+  },
+  {
+   "UrlName": "2005_04_25-en",
+   "PublicationDateAndTime": "2005-04-25T00:00:00Z",
+   "Title": "Poliomyelitis in Yemen"
+  },
+  {
+   "UrlName": "2005_04_22-en",
+   "PublicationDateAndTime": "2005-04-22T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola - update 15"
+  },
+  {
+   "UrlName": "2005_04_21-en",
+   "PublicationDateAndTime": "2005-04-21T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola - update 14"
+  },
+  {
+   "UrlName": "2005_04_20-en",
+   "PublicationDateAndTime": "2005-04-20T00:00:00Z",
+   "Title": "Cholera in Senegal- update 3"
+  },
+  {
+   "UrlName": "2005_04_15-en",
+   "PublicationDateAndTime": "2005-04-15T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola - update 13"
+  },
+  {
+   "UrlName": "2005DON113",
+   "PublicationDateAndTime": "2005-04-14T10:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Viet Nam"
+  },
+  {
+   "UrlName": "2005_04_14a-en",
+   "PublicationDateAndTime": "2005-04-14T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola - update 12"
+  },
+  {
+   "UrlName": "2005_04_13-en",
+   "PublicationDateAndTime": "2005-04-13T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola - update 11"
+  },
+  {
+   "UrlName": "2005_04_12-en",
+   "PublicationDateAndTime": "2005-04-12T00:00:00Z",
+   "Title": "Avian influenza – situation in Cambodia  - update 15"
+  },
+  {
+   "UrlName": "2005_04_11-en",
+   "PublicationDateAndTime": "2005-04-11T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola - update 10"
+  },
+  {
+   "UrlName": "2005DON112",
+   "PublicationDateAndTime": "2005-04-08T10:00:00Z",
+   "Title": "Cholera - Senegal"
+  },
+  {
+   "UrlName": "2005_04_08a-en",
+   "PublicationDateAndTime": "2005-04-08T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola - update 9"
+  },
+  {
+   "UrlName": "2005_04_07-en",
+   "PublicationDateAndTime": "2005-04-07T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola - update 8"
+  },
+  {
+   "UrlName": "2005_04_06-en",
+   "PublicationDateAndTime": "2005-04-06T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola - update 7"
+  },
+  {
+   "UrlName": "2005_04_06a-en",
+   "PublicationDateAndTime": "2005-04-06T00:00:00Z",
+   "Title": "Meningococcal disease in Sudan - update"
+  },
+  {
+   "UrlName": "2005_04_05-en",
+   "PublicationDateAndTime": "2005-04-05T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola - update 7"
+  },
+  {
+   "UrlName": "2005DON111",
+   "PublicationDateAndTime": "2005-04-04T10:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Viet Nam"
+  },
+  {
+   "UrlName": "2005_04_04a-en",
+   "PublicationDateAndTime": "2005-04-04T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola - update 6"
+  },
+  {
+   "UrlName": "2005_04_01-en",
+   "PublicationDateAndTime": "2005-04-01T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola - update 5"
+  },
+  {
+   "UrlName": "2005DON110",
+   "PublicationDateAndTime": "2005-03-31T10:00:00Z",
+   "Title": "Cholera - Senegal"
+  },
+  {
+   "UrlName": "2005_03_31a-en",
+   "PublicationDateAndTime": "2005-03-31T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola - update 4"
+  },
+  {
+   "UrlName": "2005_03_30-en",
+   "PublicationDateAndTime": "2005-03-30T00:00:00Z",
+   "Title": "Avian influenza – outbreak in poultry in the Democratic People’s Republic of Korea – update 13"
+  },
+  {
+   "UrlName": "2005_03_29b-en",
+   "PublicationDateAndTime": "2005-03-29T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam and Cambodia – update 12"
+  },
+  {
+   "UrlName": "2005_03_29a-en",
+   "PublicationDateAndTime": "2005-03-29T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola - update 3"
+  },
+  {
+   "UrlName": "2005_03_29-en",
+   "PublicationDateAndTime": "2005-03-29T00:00:00Z",
+   "Title": "Cholera in Senegal"
+  },
+  {
+   "UrlName": "2005_03_24-en",
+   "PublicationDateAndTime": "2005-03-24T00:00:00Z",
+   "Title": "Meningococcal disease in Chad"
+  },
+  {
+   "UrlName": "2005_03_24a-en",
+   "PublicationDateAndTime": "2005-03-24T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola - update 2"
+  },
+  {
+   "UrlName": "2005DON109",
+   "PublicationDateAndTime": "2005-03-23T11:00:00Z",
+   "Title": "Marburg haemorrhagic fever - Angola"
+  },
+  {
+   "UrlName": "2005_03_23a-en",
+   "PublicationDateAndTime": "2005-03-23T00:00:00Z",
+   "Title": "Meningococcal disease in Sudan"
+  },
+  {
+   "UrlName": "2005DON108",
+   "PublicationDateAndTime": "2005-03-17T11:00:00Z",
+   "Title": "Acute fever and rash syndrome - Nigeria"
+  },
+  {
+   "UrlName": "2005_03_17a-en",
+   "PublicationDateAndTime": "2005-03-17T00:00:00Z",
+   "Title": "Suspected myocarditis in Sri Lanka"
+  },
+  {
+   "UrlName": "2005_03_17b-en",
+   "PublicationDateAndTime": "2005-03-17T00:00:00Z",
+   "Title": "Suspected Acute Haemorrhagic Fever Syndrome in Angola"
+  },
+  {
+   "UrlName": "2005_03_15-en",
+   "PublicationDateAndTime": "2005-03-15T00:00:00Z",
+   "Title": "Plague in the Democratic Republic of the Congo - update 4"
+  },
+  {
+   "UrlName": "2005_03_11-en",
+   "PublicationDateAndTime": "2005-03-11T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update 11"
+  },
+  {
+   "UrlName": "2005_03_09-en",
+   "PublicationDateAndTime": "2005-03-09T00:00:00Z",
+   "Title": "Plague in the Democratic Republic of the Congo - update 3"
+  },
+  {
+   "UrlName": "2005_03_07-en",
+   "PublicationDateAndTime": "2005-03-07T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update 10"
+  },
+  {
+   "UrlName": "2005_03_04-en",
+   "PublicationDateAndTime": "2005-03-04T00:00:00Z",
+   "Title": "Plague in the Democratic Republic of the Congo - update 2"
+  },
+  {
+   "UrlName": "2005DON107",
+   "PublicationDateAndTime": "2005-03-01T11:00:00Z",
+   "Title": "Plague - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2005_03_01a-en",
+   "PublicationDateAndTime": "2005-03-01T00:00:00Z",
+   "Title": "Dengue haemorrhagic fever in Timor-Leste - update 4"
+  },
+  {
+   "UrlName": "2005_02_18-en",
+   "PublicationDateAndTime": "2005-02-18T00:00:00Z",
+   "Title": "Plague in the Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2005_02_15-en",
+   "PublicationDateAndTime": "2005-02-15T00:00:00Z",
+   "Title": "Dengue haemorrhagic fever in Timor-Leste - update 3"
+  },
+  {
+   "UrlName": "2005_02_14-en",
+   "PublicationDateAndTime": "2005-02-14T00:00:00Z",
+   "Title": "Meningococcal disease in Sudan"
+  },
+  {
+   "UrlName": "2005_02_10-en",
+   "PublicationDateAndTime": "2005-02-10T00:00:00Z",
+   "Title": "Dengue haemorrhagic fever in Timor-Leste - update 2"
+  },
+  {
+   "UrlName": "2005_02_09-en",
+   "PublicationDateAndTime": "2005-02-09T00:00:00Z",
+   "Title": "Avian influenza – situation in Cambodia - update 9"
+  },
+  {
+   "UrlName": "2005_02_03-en",
+   "PublicationDateAndTime": "2005-02-03T00:00:00Z",
+   "Title": "Dengue haemorrhagic fever in Timor-Leste - update"
+  },
+  {
+   "UrlName": "2005_02_02-en",
+   "PublicationDateAndTime": "2005-02-02T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam and Cambodia - update 8"
+  },
+  {
+   "UrlName": "2005_01_31-en",
+   "PublicationDateAndTime": "2005-01-31T00:00:00Z",
+   "Title": "Acute haemorrhagic fever syndrome in Timor-Leste"
+  },
+  {
+   "UrlName": "2005_01_28b-en",
+   "PublicationDateAndTime": "2005-01-28T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam – update 7"
+  },
+  {
+   "UrlName": "2005_01_28-en",
+   "PublicationDateAndTime": "2005-01-28T00:00:00Z",
+   "Title": "Meningococcal disease in Chad - update 2"
+  },
+  {
+   "UrlName": "2005_01_28a-en",
+   "PublicationDateAndTime": "2005-01-28T00:00:00Z",
+   "Title": "Meningococcal disease in the Philippines - update 2"
+  },
+  {
+   "UrlName": "2005_01_26-en",
+   "PublicationDateAndTime": "2005-01-26T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam – update 6"
+  },
+  {
+   "UrlName": "2005_01_21-en",
+   "PublicationDateAndTime": "2005-01-21T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam – update 5"
+  },
+  {
+   "UrlName": "2005_01_20-en",
+   "PublicationDateAndTime": "2005-01-20T00:00:00Z",
+   "Title": "Meningococcal disease in Chad - update"
+  },
+  {
+   "UrlName": "2005DON106",
+   "PublicationDateAndTime": "2005-01-19T11:00:00Z",
+   "Title": "Typhoid fever - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2005_01_19a-en",
+   "PublicationDateAndTime": "2005-01-19T00:00:00Z",
+   "Title": "Meningococcal disease in the Philippines - update"
+  },
+  {
+   "UrlName": "2005_01_19b-en",
+   "PublicationDateAndTime": "2005-01-19T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam – update 4"
+  },
+  {
+   "UrlName": "2005_01_14-en",
+   "PublicationDateAndTime": "2005-01-14T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam – update 3"
+  },
+  {
+   "UrlName": "2005_01_13-en",
+   "PublicationDateAndTime": "2005-01-13T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update 2"
+  },
+  {
+   "UrlName": "2005_01_11a-en",
+   "PublicationDateAndTime": "2005-01-11T00:00:00Z",
+   "Title": "Meningococcal disease in Chad"
+  },
+  {
+   "UrlName": "2005_01_11-en",
+   "PublicationDateAndTime": "2005-01-11T00:00:00Z",
+   "Title": "Meningococcemia-like illness in the Philippines"
+  },
+  {
+   "UrlName": "2005_01_07-en",
+   "PublicationDateAndTime": "2005-01-07T00:00:00Z",
+   "Title": "Yellow fever in Guinea"
+  },
+  {
+   "UrlName": "2005DON105",
+   "PublicationDateAndTime": "2005-01-06T11:00:00Z",
+   "Title": "Yellow fever - Mali"
+  },
+  {
+   "UrlName": "2005_01_06a-en",
+   "PublicationDateAndTime": "2005-01-06T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam - update"
+  },
+  {
+   "UrlName": "2004_12_30-en",
+   "PublicationDateAndTime": "2004-12-30T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam"
+  },
+  {
+   "UrlName": "2004_12_15-en",
+   "PublicationDateAndTime": "2004-12-15T00:00:00Z",
+   "Title": "Typhoid fever in Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2004_12_03-en",
+   "PublicationDateAndTime": "2004-12-03T00:00:00Z",
+   "Title": "Cholera in Nigeria"
+  },
+  {
+   "UrlName": "2004_11_24-en",
+   "PublicationDateAndTime": "2004-11-24T00:00:00Z",
+   "Title": "Yellow fever in Burkina Faso"
+  },
+  {
+   "UrlName": "2004_11_12-en",
+   "PublicationDateAndTime": "2004-11-12T00:00:00Z",
+   "Title": "Cholera in Senegal - update"
+  },
+  {
+   "UrlName": "2004_11_02-en",
+   "PublicationDateAndTime": "2004-11-02T00:00:00Z",
+   "Title": "Cholera in Senegal"
+  },
+  {
+   "UrlName": "2004_10_29-en",
+   "PublicationDateAndTime": "2004-10-29T00:00:00Z",
+   "Title": "Avian influenza – situation in Asia: altered role of domestic ducks"
+  },
+  {
+   "UrlName": "2004_10_25-en",
+   "PublicationDateAndTime": "2004-10-25T00:00:00Z",
+   "Title": "Avian influenza – situation in Thailand; additional fatal case confirmed"
+  },
+  {
+   "UrlName": "2004_10_04-en",
+   "PublicationDateAndTime": "2004-10-04T00:00:00Z",
+   "Title": "Avian influenza – situation in Thailand; status of pandemic vaccine development"
+  },
+  {
+   "UrlName": "2004DON146",
+   "PublicationDateAndTime": "2004-09-28T10:00:00Z",
+   "Title": "Hepatitis E - Sudan"
+  },
+  {
+   "UrlName": "2004_09_28a-en",
+   "PublicationDateAndTime": "2004-09-28T00:00:00Z",
+   "Title": "Avian influenza – situation in Thailand"
+  },
+  {
+   "UrlName": "2004DON145",
+   "PublicationDateAndTime": "2004-09-27T10:00:00Z",
+   "Title": "Cholera - Chad"
+  },
+  {
+   "UrlName": "2004_09_27a-en",
+   "PublicationDateAndTime": "2004-09-27T00:00:00Z",
+   "Title": "Hepatitis E in Chad - update 4"
+  }
+ ]
+}

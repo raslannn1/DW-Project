@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 5,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2021",
+   "value": 2375117716,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2020",
+   "value": 2369420882,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2019",
+   "value": 2359762190,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2018",
+   "value": 2347576325,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2017",
+   "value": 2333475520,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2016",
+   "value": 2317076058,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2015",
+   "value": 2300844269,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2014",
+   "value": 2284385542,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2013",
+   "value": 2267072102,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2012",
+   "value": 2249081393,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2011",
+   "value": 2230826576,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2010",
+   "value": 2214613815,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2009",
+   "value": 2199148703,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2008",
+   "value": 2183472438,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2007",
+   "value": 2167046538,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2006",
+   "value": 2150688938,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2005",
+   "value": 2134573057,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2004",
+   "value": 2118747885,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2003",
+   "value": 2102761941,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2002",
+   "value": 2086144389,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2001",
+   "value": 2068682053,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "2000",
+   "value": 2050149617,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1999",
+   "value": 2030912462,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1998",
+   "value": 2010443502,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1997",
+   "value": 1988067577,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1996",
+   "value": 1964830092,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1995",
+   "value": 1941185229,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1994",
+   "value": 1917389243,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1993",
+   "value": 1893258583,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1992",
+   "value": 1869074614,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1991",
+   "value": 1844189975,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1990",
+   "value": 1817735909,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1989",
+   "value": 1790597018,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1988",
+   "value": 1762936165,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1987",
+   "value": 1734703629,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1986",
+   "value": 1706848439,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1985",
+   "value": 1680467718,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1984",
+   "value": 1655263328,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1983",
+   "value": 1630462798,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1982",
+   "value": 1604460320,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1981",
+   "value": 1578588756,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1980",
+   "value": 1555055871,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1979",
+   "value": 1532261700,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1978",
+   "value": 1509073118,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1977",
+   "value": 1486397441,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1976",
+   "value": 1463747757,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1975",
+   "value": 1439634332,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1974",
+   "value": 1413496627,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1973",
+   "value": 1384605041,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1972",
+   "value": 1354228289,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1971",
+   "value": 1322856516,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1970",
+   "value": 1288721548,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1969",
+   "value": 1256167955,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1968",
+   "value": 1224397449,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1967",
+   "value": 1194633135,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1966",
+   "value": 1166223463,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1965",
+   "value": 1136869154,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1964",
+   "value": 1110651177,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1963",
+   "value": 1085095424,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1962",
+   "value": 1059216594,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1961",
+   "value": 1044749888,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "Z4",
+    "value": "East Asia & Pacific"
+   },
+   "countryiso3code": "EAS",
+   "date": "1960",
+   "value": 1042818620,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2025",
+   "value": 2143908411,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2024",
+   "value": 2141122258,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2023",
+   "value": 2137527754,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2022",
+   "value": 2133560408,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2021",
+   "value": 2128553744,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2020",
+   "value": 2121866294,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2019",
+   "value": 2112289891,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2018",
+   "value": 2100698838,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2017",
+   "value": 2087238522,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2016",
+   "value": 2071486140,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2015",
+   "value": 2056050896,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2014",
+   "value": 2040383789,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2013",
+   "value": 2023850158,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2012",
+   "value": 2006566431,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2011",
+   "value": 1989106668,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2010",
+   "value": 1973602166,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2009",
+   "value": 1959017463,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2008",
+   "value": 1944305887,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2007",
+   "value": 1929185103,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2006",
+   "value": 1914002124,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2005",
+   "value": 1898853723,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2004",
+   "value": 1883675167,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2003",
+   "value": 1868409996,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2002",
+   "value": 1852659155,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2001",
+   "value": 1836260943,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "2000",
+   "value": 1819011507,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "1999",
+   "value": 1800932833,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "1998",
+   "value": 1781546477,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "1997",
+   "value": 1760512371,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "1996",
+   "value": 1738632397,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "1995",
+   "value": 1716602413,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "1994",
+   "value": 1694244506,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "1993",
+   "value": 1671604370,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "1992",
+   "value": 1648872786,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "1991",
+   "value": 1625498444,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "1990",
+   "value": 1600739173,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "1989",
+   "value": 1575101307,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "4E",
+    "value": "East Asia & Pacific (excluding high income)"
+   },
+   "countryiso3code": "EAP",
+   "date": "1988",
+   "value": 1549038591,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

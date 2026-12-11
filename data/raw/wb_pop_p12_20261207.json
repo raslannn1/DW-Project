@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 12,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1981",
+   "value": 1112639701,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1980",
+   "value": 1104005914,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1979",
+   "value": 1095282220,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1978",
+   "value": 1086358633,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1977",
+   "value": 1077728159,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1976",
+   "value": 1069129380,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1975",
+   "value": 1060472674,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1974",
+   "value": 1051440406,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1973",
+   "value": 1042151537,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1972",
+   "value": 1032671994,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1971",
+   "value": 1022885127,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1970",
+   "value": 1011801481,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1969",
+   "value": 1002359669,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1968",
+   "value": 992893702,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1967",
+   "value": 983598764,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1966",
+   "value": 974216640,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1965",
+   "value": 964459737,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1964",
+   "value": 953477851,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1963",
+   "value": 942141564,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1962",
+   "value": 930832910,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1961",
+   "value": 919449343,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XD",
+    "value": "High income"
+   },
+   "countryiso3code": "",
+   "date": "1960",
+   "value": 908257300,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2025",
+   "value": 5006926951,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2024",
+   "value": 4979670326,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2023",
+   "value": 4952209753,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2022",
+   "value": 4928196300,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2021",
+   "value": 4905212516,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2020",
+   "value": 4878296727,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2019",
+   "value": 4845075024,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2018",
+   "value": 4806981820,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2017",
+   "value": 4765773411,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2016",
+   "value": 4721566970,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2015",
+   "value": 4676773551,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2014",
+   "value": 4630607878,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2013",
+   "value": 4581958556,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2012",
+   "value": 4532100585,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2011",
+   "value": 4483152627,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2010",
+   "value": 4436714947,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2009",
+   "value": 4391389527,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2008",
+   "value": 4346234014,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2007",
+   "value": 4302067550,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2006",
+   "value": 4258827055,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2005",
+   "value": 4214082145,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2004",
+   "value": 4168676771,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2003",
+   "value": 4122775918,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2002",
+   "value": 4077229003,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2001",
+   "value": 4031080605,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "2000",
+   "value": 3983328255,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1999",
+   "value": 3934521819,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1998",
+   "value": 3884078902,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1997",
+   "value": 3832391543,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1996",
+   "value": 3780446473,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1995",
+   "value": 3728290191,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1994",
+   "value": 3675872938,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1993",
+   "value": 3622924380,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1992",
+   "value": 3568890021,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1991",
+   "value": 3513390696,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1990",
+   "value": 3455533853,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1989",
+   "value": 3395765359,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1988",
+   "value": 3334875641,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1987",
+   "value": 3273388723,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1986",
+   "value": 3212177926,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1985",
+   "value": 3152581662,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1984",
+   "value": 3094477559,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1983",
+   "value": 3037252917,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1982",
+   "value": 2980033813,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1981",
+   "value": 2923255528,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1980",
+   "value": 2869277824,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1979",
+   "value": 2816995104,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1978",
+   "value": 2765565797,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1977",
+   "value": 2714845767,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1976",
+   "value": 2664387118,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1975",
+   "value": 2613194091,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1974",
+   "value": 2561343989,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1973",
+   "value": 2508370507,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1972",
+   "value": 2454764228,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1971",
+   "value": 2401008150,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1970",
+   "value": 2346056161,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1969",
+   "value": 2292098651,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1968",
+   "value": 2239610101,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1967",
+   "value": 2188950141,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1966",
+   "value": 2139608511,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1965",
+   "value": 2090209567,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1964",
+   "value": 2043309631,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1963",
+   "value": 1996753344,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1962",
+   "value": 1950274734,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1961",
+   "value": 1915613080,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XF",
+    "value": "IBRD only"
+   },
+   "countryiso3code": "IBD",
+   "date": "1960",
+   "value": 1893704624,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZT",
+    "value": "IDA & IBRD total"
+   },
+   "countryiso3code": "IBT",
+   "date": "2025",
+   "value": 6993790788,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZT",
+    "value": "IDA & IBRD total"
+   },
+   "countryiso3code": "IBT",
+   "date": "2024",
+   "value": 6925362193,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZT",
+    "value": "IDA & IBRD total"
+   },
+   "countryiso3code": "IBT",
+   "date": "2023",
+   "value": 6857438587,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZT",
+    "value": "IDA & IBRD total"
+   },
+   "countryiso3code": "IBT",
+   "date": "2022",
+   "value": 6793703268,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZT",
+    "value": "IDA & IBRD total"
+   },
+   "countryiso3code": "IBT",
+   "date": "2021",
+   "value": 6731708832,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZT",
+    "value": "IDA & IBRD total"
+   },
+   "countryiso3code": "IBT",
+   "date": "2020",
+   "value": 6665588686,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZT",
+    "value": "IDA & IBRD total"
+   },
+   "countryiso3code": "IBT",
+   "date": "2019",
+   "value": 6593373309,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZT",
+    "value": "IDA & IBRD total"
+   },
+   "countryiso3code": "IBT",
+   "date": "2018",
+   "value": 6517257782,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZT",
+    "value": "IDA & IBRD total"
+   },
+   "countryiso3code": "IBT",
+   "date": "2017",
+   "value": 6439279067,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZT",
+    "value": "IDA & IBRD total"
+   },
+   "countryiso3code": "IBT",
+   "date": "2016",
+   "value": 6359496256,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZT",
+    "value": "IDA & IBRD total"
+   },
+   "countryiso3code": "IBT",
+   "date": "2015",
+   "value": 6280370137,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZT",
+    "value": "IDA & IBRD total"
+   },
+   "countryiso3code": "IBT",
+   "date": "2014",
+   "value": 6201072972,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

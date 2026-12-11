@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 20,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1973",
+   "value": 187022551,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1972",
+   "value": 182196590,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1971",
+   "value": 177595385,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1970",
+   "value": 173001652,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1969",
+   "value": 168501378,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1968",
+   "value": 164120038,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1967",
+   "value": 159833587,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1966",
+   "value": 155741468,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1965",
+   "value": 151845067,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1964",
+   "value": 148066642,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1963",
+   "value": 144440410,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1962",
+   "value": 140979674,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1961",
+   "value": 137652607,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XM",
+    "value": "Low income"
+   },
+   "countryiso3code": "",
+   "date": "1960",
+   "value": 134452621,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2025",
+   "value": 2945282634,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2024",
+   "value": 2907379621,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2023",
+   "value": 2869695351,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2022",
+   "value": 2832445640,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2021",
+   "value": 2797047001,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2020",
+   "value": 2761575388,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2019",
+   "value": 2724611683,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2018",
+   "value": 2687882795,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2017",
+   "value": 2650727446,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2016",
+   "value": 2612496538,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2015",
+   "value": 2573897309,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2014",
+   "value": 2535128764,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2013",
+   "value": 2495192785,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2012",
+   "value": 2454758533,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2011",
+   "value": 2414186781,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2010",
+   "value": 2373327552,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2009",
+   "value": 2332514413,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2008",
+   "value": 2292423648,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2007",
+   "value": 2252804798,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2006",
+   "value": 2213010272,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2005",
+   "value": 2173648512,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2004",
+   "value": 2134083088,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2003",
+   "value": 2094151717,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2002",
+   "value": 2054637039,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2001",
+   "value": 2014775934,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "2000",
+   "value": 1974298738,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1999",
+   "value": 1934354545,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1998",
+   "value": 1894943125,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1997",
+   "value": 1855458321,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1996",
+   "value": 1816214193,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1995",
+   "value": 1777225375,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1994",
+   "value": 1738446718,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1993",
+   "value": 1700209813,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1992",
+   "value": 1662376396,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1991",
+   "value": 1624739978,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1990",
+   "value": 1586741428,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1989",
+   "value": 1546984766,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1988",
+   "value": 1510076601,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1987",
+   "value": 1473589757,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1986",
+   "value": 1437418214,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1985",
+   "value": 1401664187,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1984",
+   "value": 1366593845,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1983",
+   "value": 1332340302,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1982",
+   "value": 1298674378,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1981",
+   "value": 1265502117,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1980",
+   "value": 1232653725,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1979",
+   "value": 1200704165,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1978",
+   "value": 1171065358,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1977",
+   "value": 1142829327,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1976",
+   "value": 1115040930,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1975",
+   "value": 1088027758,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1974",
+   "value": 1061326601,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1973",
+   "value": 1035371402,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1972",
+   "value": 1010362470,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1971",
+   "value": 987092489,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1970",
+   "value": 964506609,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1969",
+   "value": 941708582,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1968",
+   "value": 919776153,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1967",
+   "value": 898211555,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1966",
+   "value": 877221685,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1965",
+   "value": 856813564,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1964",
+   "value": 836405725,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1963",
+   "value": 816128186,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1962",
+   "value": 796362764,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1961",
+   "value": 777036946,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "XN",
+    "value": "Lower middle income"
+   },
+   "countryiso3code": "",
+   "date": "1960",
+   "value": 758167554,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2025",
+   "value": 828025185,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2024",
+   "value": 813173936,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2023",
+   "value": 797801454,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2022",
+   "value": 782349366,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2021",
+   "value": 767578451,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2020",
+   "value": 756405281,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2019",
+   "value": 742714463,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2018",
+   "value": 730362334,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2017",
+   "value": 718887744,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2016",
+   "value": 707023525,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2015",
+   "value": 694232973,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2014",
+   "value": 680716578,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2013",
+   "value": 667464006,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2012",
+   "value": 653273442,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2011",
+   "value": 639053870,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2010",
+   "value": 624828664,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2009",
+   "value": 612128501,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2008",
+   "value": 597799097,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2007",
+   "value": 583743828,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZQ",
+    "value": "Middle East, North Africa, Afghanistan & Pakistan"
+   },
+   "countryiso3code": "MEA",
+   "date": "2006",
+   "value": 569898499,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

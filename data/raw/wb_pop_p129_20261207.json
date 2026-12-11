@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 129,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1963",
+   "value": 47973575,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1962",
+   "value": 46965292,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1961",
+   "value": 45989310,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1960",
+   "value": 45053782,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2025",
+   "value": 1820909,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2024",
+   "value": 1824359,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2023",
+   "value": 1827816,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2022",
+   "value": 1831712,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2021",
+   "value": 1837114,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2020",
+   "value": 1856124,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2019",
+   "value": 1876262,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2018",
+   "value": 1889051,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2017",
+   "value": 1898657,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2016",
+   "value": 1906313,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2015",
+   "value": 1912430,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2014",
+   "value": 1917557,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2013",
+   "value": 1922716,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2012",
+   "value": 1929821,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2011",
+   "value": 1937398,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2010",
+   "value": 1946298,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2009",
+   "value": 1958782,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2008",
+   "value": 1971493,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2007",
+   "value": 1982933,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2006",
+   "value": 1994287,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2005",
+   "value": 2005330,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2004",
+   "value": 2016186,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2003",
+   "value": 2022725,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2002",
+   "value": 2020157,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2001",
+   "value": 2034882,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "2000",
+   "value": 2026350,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1999",
+   "value": 2017142,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1998",
+   "value": 2007523,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1997",
+   "value": 1996869,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1996",
+   "value": 2012553,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1995",
+   "value": 1998534,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1994",
+   "value": 1992666,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1993",
+   "value": 2006854,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1992",
+   "value": 2032523,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1991",
+   "value": 2055994,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1990",
+   "value": 2063689,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1989",
+   "value": 2055649,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1988",
+   "value": 2045737,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1987",
+   "value": 2035157,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1986",
+   "value": 2024732,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1985",
+   "value": 2014331,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1984",
+   "value": 2003399,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1983",
+   "value": 1991901,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1982",
+   "value": 1978956,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1981",
+   "value": 1959065,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1980",
+   "value": 1933038,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1979",
+   "value": 1906523,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1978",
+   "value": 1879847,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1977",
+   "value": 1853138,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1976",
+   "value": 1825830,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1975",
+   "value": 1797972,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1974",
+   "value": 1770545,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1973",
+   "value": 1743816,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1972",
+   "value": 1717395,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1971",
+   "value": 1691216,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1970",
+   "value": 1664208,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1969",
+   "value": 1636345,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1968",
+   "value": 1608930,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1967",
+   "value": 1582492,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1966",
+   "value": 1557349,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1965",
+   "value": 1533466,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1964",
+   "value": 1510900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1963",
+   "value": 1488737,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1962",
+   "value": 1471745,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1961",
+   "value": 1455171,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MK",
+    "value": "North Macedonia"
+   },
+   "countryiso3code": "MKD",
+   "date": "1960",
+   "value": 1435059,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2025",
+   "value": 43541,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2024",
+   "value": 44278,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2023",
+   "value": 45143,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2022",
+   "value": 46078,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2021",
+   "value": 46979,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2020",
+   "value": 47528,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2019",
+   "value": 48129,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2018",
+   "value": 49077,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2017",
+   "value": 49959,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2016",
+   "value": 50773,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2015",
+   "value": 51514,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2014",
+   "value": 52178,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2013",
+   "value": 52758,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2012",
+   "value": 53234,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2011",
+   "value": 53608,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2010",
+   "value": 54091,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2009",
+   "value": 55325,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2008",
+   "value": 57150,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2007",
+   "value": 58941,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2006",
+   "value": 60682,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2005",
+   "value": 62354,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2004",
+   "value": 63938,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2003",
+   "value": 65421,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2002",
+   "value": 66778,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2001",
+   "value": 67984,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "2000",
+   "value": 68356,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1999",
+   "value": 65916,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1998",
+   "value": 61337,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1997",
+   "value": 56596,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MP",
+    "value": "Northern Mariana Islands"
+   },
+   "countryiso3code": "MNP",
+   "date": "1996",
+   "value": 51706,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

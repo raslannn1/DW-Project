@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2019-DON172",
+   "PublicationDateAndTime": "2019-07-04T19:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2019-DON163",
+   "PublicationDateAndTime": "2019-07-03T21:00:00Z",
+   "Title": "HIV cases–Pakistan"
+  },
+  {
+   "UrlName": "2019-DON319",
+   "PublicationDateAndTime": "2019-06-27T21:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2019-DON166",
+   "PublicationDateAndTime": "2019-06-20T21:00:00Z",
+   "Title": "Ebola virus disease - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "13-june-2019-ebola-uganda-en",
+   "PublicationDateAndTime": "2019-06-13T00:00:00Z",
+   "Title": "Ebola virus disease – Republic of Uganda"
+  },
+  {
+   "UrlName": "13-june-2019-ebola-drc-en",
+   "PublicationDateAndTime": "2019-06-13T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "06-june-2019-polio-cameroon-en",
+   "PublicationDateAndTime": "2019-06-06T00:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 – Cameroon"
+  },
+  {
+   "UrlName": "06-june-2019-ebola-drc-en",
+   "PublicationDateAndTime": "2019-06-06T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "30-may-2019-ebola-drc-en",
+   "PublicationDateAndTime": "2019-05-30T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "24-may-2019-wild-polio-virus-islamic-republic-of-iran-en",
+   "PublicationDateAndTime": "2019-05-24T00:00:00Z",
+   "Title": "Wild poliovirus type 1 – Islamic Republic of Iran"
+  },
+  {
+   "UrlName": "23-may-2019-ebola-drc-en",
+   "PublicationDateAndTime": "2019-05-23T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "20-may-2019-dengue-reunion-en",
+   "PublicationDateAndTime": "2019-05-20T00:00:00Z",
+   "Title": "Dengue fever – Réunion, France"
+  },
+  {
+   "UrlName": "17-may-2019-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2019-05-17T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – The Kingdom of Saudi Arabia"
+  },
+  {
+   "UrlName": "16-may-2019-monkeypox-singapore-en",
+   "PublicationDateAndTime": "2019-05-16T00:00:00Z",
+   "Title": "Monkeypox – Singapore"
+  },
+  {
+   "UrlName": "16-may-2019-ebola-drc-en",
+   "PublicationDateAndTime": "2019-05-16T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "13-may-2019-rift-valley-fever-mayotte-france-en",
+   "PublicationDateAndTime": "2019-05-13T00:00:00Z",
+   "Title": "Rift Valley Fever – Mayotte (France)"
+  },
+  {
+   "UrlName": "2019-DON152",
+   "PublicationDateAndTime": "2019-05-09T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – The Kingdom of Saudi Arabia"
+  },
+  {
+   "UrlName": "2019-DON150",
+   "PublicationDateAndTime": "2019-05-09T00:00:00Z",
+   "Title": "Measles – Tunisia"
+  },
+  {
+   "UrlName": "2019-DON169",
+   "PublicationDateAndTime": "2019-05-09T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "07-may-2019-measles-western-pacific-region-en",
+   "PublicationDateAndTime": "2019-05-07T00:00:00Z",
+   "Title": "Measles – Western Pacific Region"
+  },
+  {
+   "UrlName": "2019-DON140",
+   "PublicationDateAndTime": "2019-05-06T00:00:00Z",
+   "Title": "Measles – European Region"
+  },
+  {
+   "UrlName": "2019-DON151",
+   "PublicationDateAndTime": "2019-05-02T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "01-may-2019-chikungunya-congo-en",
+   "PublicationDateAndTime": "2019-05-01T00:00:00Z",
+   "Title": "Chikungunya – Congo"
+  },
+  {
+   "UrlName": "2019-DON149",
+   "PublicationDateAndTime": "2019-04-25T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2019-DON145",
+   "PublicationDateAndTime": "2019-04-24T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – The Kingdom of Saudi Arabia"
+  },
+  {
+   "UrlName": "18-april-2019-yellow-fever-brazil-en",
+   "PublicationDateAndTime": "2019-04-18T00:00:00Z",
+   "Title": "Yellow fever – Brazil"
+  },
+  {
+   "UrlName": "2019-DON147",
+   "PublicationDateAndTime": "2019-04-18T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "11-april-2019-ebola-drc-en",
+   "PublicationDateAndTime": "2019-04-11T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2019-DON142",
+   "PublicationDateAndTime": "2019-04-04T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2019-DON139",
+   "PublicationDateAndTime": "2019-03-29T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – The Kingdom of Saudi Arabia"
+  },
+  {
+   "UrlName": "2019-DON141",
+   "PublicationDateAndTime": "2019-03-28T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2019-DON138",
+   "PublicationDateAndTime": "2019-03-21T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2019-DON137",
+   "PublicationDateAndTime": "2019-03-14T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2019-DON136",
+   "PublicationDateAndTime": "2019-03-07T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "5-march-2019-carbapenem-resistant-p-aeruginosa-mex-en",
+   "PublicationDateAndTime": "2019-03-05T00:00:00Z",
+   "Title": "Carbapenem-resistant Pseudomonas aeruginosa infection – Mexico"
+  },
+  {
+   "UrlName": "04-march-2019-mers-oman-en",
+   "PublicationDateAndTime": "2019-03-04T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Oman"
+  },
+  {
+   "UrlName": "2019-DON134",
+   "PublicationDateAndTime": "2019-02-28T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "27-february-2019-polio-indonesia-en",
+   "PublicationDateAndTime": "2019-02-27T00:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 1 – Indonesia"
+  },
+  {
+   "UrlName": "2019-DON132",
+   "PublicationDateAndTime": "2019-02-26T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – The Kingdom of Saudi Arabia"
+  },
+  {
+   "UrlName": "2019-DON131",
+   "PublicationDateAndTime": "2019-02-21T00:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  }
+ ]
+}

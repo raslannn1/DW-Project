@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 110,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2015",
+   "value": 569604,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2014",
+   "value": 556319,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2013",
+   "value": 543360,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2012",
+   "value": 530946,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2011",
+   "value": 518347,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2010",
+   "value": 506953,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2009",
+   "value": 497783,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2008",
+   "value": 488650,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2007",
+   "value": 479993,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2006",
+   "value": 472637,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2005",
+   "value": 465158,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2004",
+   "value": 458095,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2003",
+   "value": 451630,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2002",
+   "value": 446175,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2001",
+   "value": 441525,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "2000",
+   "value": 436300,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1999",
+   "value": 430475,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1998",
+   "value": 424700,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1997",
+   "value": 419450,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1996",
+   "value": 414225,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1995",
+   "value": 408625,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1994",
+   "value": 402925,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1993",
+   "value": 397475,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1992",
+   "value": 392175,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1991",
+   "value": 387000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1990",
+   "value": 381850,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1989",
+   "value": 377100,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1988",
+   "value": 373450,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1987",
+   "value": 370750,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1986",
+   "value": 368355,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1985",
+   "value": 366706,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1984",
+   "value": 365998,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1983",
+   "value": 365622,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1982",
+   "value": 365525,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1981",
+   "value": 365225,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1980",
+   "value": 364150,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1979",
+   "value": 362856,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1978",
+   "value": 362007,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1977",
+   "value": 361358,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1976",
+   "value": 360731,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1975",
+   "value": 358950,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1974",
+   "value": 355050,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1973",
+   "value": 350450,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1972",
+   "value": 346600,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1971",
+   "value": 342421,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1970",
+   "value": 339171,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1969",
+   "value": 337500,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1968",
+   "value": 335850,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1967",
+   "value": 334995,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1966",
+   "value": 333895,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1965",
+   "value": 331500,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1964",
+   "value": 327750,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1963",
+   "value": 324100,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1962",
+   "value": 320750,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1961",
+   "value": 316845,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "LU",
+    "value": "Luxembourg"
+   },
+   "countryiso3code": "LUX",
+   "date": "1960",
+   "value": 313970,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2025",
+   "value": 685900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2024",
+   "value": 687000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2023",
+   "value": 678800,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2022",
+   "value": 677300,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2021",
+   "value": 682500,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2020",
+   "value": 685400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2019",
+   "value": 672000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2018",
+   "value": 658900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2017",
+   "value": 648400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2016",
+   "value": 652500,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2015",
+   "value": 642900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2014",
+   "value": 621700,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2013",
+   "value": 591900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2012",
+   "value": 567900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2011",
+   "value": 549600,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2010",
+   "value": 537000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2009",
+   "value": 535000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2008",
+   "value": 540700,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2007",
+   "value": 520900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2006",
+   "value": 498900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2005",
+   "value": 473500,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2004",
+   "value": 454700,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2003",
+   "value": 443600,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2002",
+   "value": 438400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2001",
+   "value": 433900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "2000",
+   "value": 430600,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1999",
+   "value": 427400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1998",
+   "value": 422300,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1997",
+   "value": 417300,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1996",
+   "value": 415100,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1995",
+   "value": 409300,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1994",
+   "value": 396800,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1993",
+   "value": 384000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1992",
+   "value": 370900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1991",
+   "value": 351650,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1990",
+   "value": 334950,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1989",
+   "value": 325100,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1988",
+   "value": 316000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1987",
+   "value": 306850,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1986",
+   "value": 296050,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1985",
+   "value": 289700,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1984",
+   "value": 282850,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1983",
+   "value": 269300,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "MO",
+    "value": "Macao SAR, China"
+   },
+   "countryiso3code": "MAC",
+   "date": "1982",
+   "value": 254650,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

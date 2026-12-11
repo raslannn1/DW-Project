@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 146,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SL",
+    "value": "Sierra Leone"
+   },
+   "countryiso3code": "SLE",
+   "date": "1979",
+   "value": 3207499,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SL",
+    "value": "Sierra Leone"
+   },
+   "countryiso3code": "SLE",
+   "date": "1978",
+   "value": 3145517,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SL",
+    "value": "Sierra Leone"
+   },
+   "countryiso3code": "SLE",
+   "date": "1977",
+   "value": 3085354,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SL",
+    "value": "Sierra Leone"
+   },
+   "countryiso3code": "SLE",
+   "date": "1976",
+   "value": 3028820,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SL",
+    "value": "Sierra Leone"
+   },
+   "countryiso3code": "SLE",
+   "date": "1975",
+   "value": 2974657,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SL",
+    "value": "Sierra Leone"
+   },
+   "countryiso3code": "SLE",
+   "date": "1974",
+   "value": 2920459,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SL",
+    "value": "Sierra Leone"
+   },
+   "countryiso3code": "SLE",
+   "date": "1973",
+   "value": 2866955,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SL",
+    "value": "Sierra Leone"
+   },
+   "countryiso3code": "SLE",
+   "date": "1972",
+   "value": 2814388,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SL",
+    "value": "Sierra Leone"
+   },
+   "countryiso3code": "SLE",
+   "date": "1971",
+   "value": 2763222,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SL",
+    "value": "Sierra Leone"
+   },
+   "countryiso3code": "SLE",
+   "date": "1970",
+   "value": 2712286,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SL",
+    "value": "Sierra Leone"
+   },
+   "countryiso3code": "SLE",
+   "date": "1969",
+   "value": 2661365,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SL",
+    "value": "Sierra Leone"
+   },
+   "countryiso3code": "SLE",
+   "date": "1968",
+   "value": 2611532,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SL",
+    "value": "Sierra Leone"
+   },
+   "countryiso3code": "SLE",
+   "date": "1967",
+   "value": 2562384,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SL",
+    "value": "Sierra Leone"
+   },
+   "countryiso3code": "SLE",
+   "date": "1966",
+   "value": 2514638,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SL",
+    "value": "Sierra Leone"
+   },
+   "countryiso3code": "SLE",
+   "date": "1965",
+   "value": 2468666,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SL",
+    "value": "Sierra Leone"
+   },
+   "countryiso3code": "SLE",
+   "date": "1964",
+   "value": 2424390,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SL",
+    "value": "Sierra Leone"
+   },
+   "countryiso3code": "SLE",
+   "date": "1963",
+   "value": 2382258,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SL",
+    "value": "Sierra Leone"
+   },
+   "countryiso3code": "SLE",
+   "date": "1962",
+   "value": 2342242,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SL",
+    "value": "Sierra Leone"
+   },
+   "countryiso3code": "SLE",
+   "date": "1961",
+   "value": 2304227,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SL",
+    "value": "Sierra Leone"
+   },
+   "countryiso3code": "SLE",
+   "date": "1960",
+   "value": 2268356,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2025",
+   "value": 6111175,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2024",
+   "value": 6036860,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2023",
+   "value": 5917648,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2022",
+   "value": 5637022,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2021",
+   "value": 5453566,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2020",
+   "value": 5685807,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2019",
+   "value": 5703569,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2018",
+   "value": 5638676,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2017",
+   "value": 5612253,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2016",
+   "value": 5607283,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2015",
+   "value": 5535002,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2014",
+   "value": 5469724,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2013",
+   "value": 5399162,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2012",
+   "value": 5312437,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2011",
+   "value": 5183688,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2010",
+   "value": 5076732,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2009",
+   "value": 4987573,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2008",
+   "value": 4839396,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2007",
+   "value": 4588599,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2006",
+   "value": 4401365,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2005",
+   "value": 4265762,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2004",
+   "value": 4166664,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2003",
+   "value": 4114826,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2002",
+   "value": 4175950,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2001",
+   "value": 4138012,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "2000",
+   "value": 4027887,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1999",
+   "value": 3958723,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1998",
+   "value": 3927213,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1997",
+   "value": 3796038,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1996",
+   "value": 3670704,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1995",
+   "value": 3524506,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1994",
+   "value": 3419048,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1993",
+   "value": 3313471,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1992",
+   "value": 3230698,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1991",
+   "value": 3135083,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1990",
+   "value": 3047132,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1989",
+   "value": 2930901,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1988",
+   "value": 2846108,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1987",
+   "value": 2774789,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1986",
+   "value": 2733373,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1985",
+   "value": 2735957,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1984",
+   "value": 2732221,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1983",
+   "value": 2681061,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1982",
+   "value": 2646466,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1981",
+   "value": 2532835,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1980",
+   "value": 2413945,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1979",
+   "value": 2383500,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1978",
+   "value": 2353600,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1977",
+   "value": 2325300,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1976",
+   "value": 2293300,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1975",
+   "value": 2262600,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1974",
+   "value": 2229800,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1973",
+   "value": 2193000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1972",
+   "value": 2152400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1971",
+   "value": 2112900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1970",
+   "value": 2074507,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1969",
+   "value": 2042500,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1968",
+   "value": 2012000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1967",
+   "value": 1977600,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1966",
+   "value": 1934400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1965",
+   "value": 1886900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1964",
+   "value": 1841600,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1963",
+   "value": 1795000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1962",
+   "value": 1750200,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1961",
+   "value": 1702400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SG",
+    "value": "Singapore"
+   },
+   "countryiso3code": "SGP",
+   "date": "1960",
+   "value": 1646400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2025",
+   "value": 43923,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2024",
+   "value": 43350,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2023",
+   "value": 42749,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2022",
+   "value": 42139,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2021",
+   "value": 41571,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2020",
+   "value": 41008,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2019",
+   "value": 40385,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2018",
+   "value": 39712,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2017",
+   "value": 38996,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2016",
+   "value": 38249,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2015",
+   "value": 37471,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2014",
+   "value": 36672,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2013",
+   "value": 35854,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "SX",
+    "value": "Sint Maarten (Dutch part)"
+   },
+   "countryiso3code": "SXM",
+   "date": "2012",
+   "value": 35023,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

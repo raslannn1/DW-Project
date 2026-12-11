@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2003DON179",
+   "PublicationDateAndTime": "2003-12-04T11:00:00Z",
+   "Title": "Cholera - Mali"
+  },
+  {
+   "UrlName": "2003_12_04a-en",
+   "PublicationDateAndTime": "2003-12-04T00:00:00Z",
+   "Title": "Human influenza A/H3N2 epidemic continues in northern hemisphere update 2"
+  },
+  {
+   "UrlName": "2003_12_03-en",
+   "PublicationDateAndTime": "2003-12-03T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in the Republic of the Congo - Update 4"
+  },
+  {
+   "UrlName": "2003DON178",
+   "PublicationDateAndTime": "2003-11-25T11:00:00Z",
+   "Title": "Cholera - Mali"
+  },
+  {
+   "UrlName": "2003_11_25a-en",
+   "PublicationDateAndTime": "2003-11-25T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in the Republic of the Congo - Update 3"
+  },
+  {
+   "UrlName": "2003DON177",
+   "PublicationDateAndTime": "2003-11-21T11:00:00Z",
+   "Title": "Ebola virus disease - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2003_11_21a-en",
+   "PublicationDateAndTime": "2003-11-21T00:00:00Z",
+   "Title": "Early start of human influenza activity in the northern hemisphere"
+  },
+  {
+   "UrlName": "2003_11_20-en",
+   "PublicationDateAndTime": "2003-11-20T00:00:00Z",
+   "Title": "Cholera in Benin"
+  },
+  {
+   "UrlName": "2003_11_17-en",
+   "PublicationDateAndTime": "2003-11-17T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in the Republic of the Congo - Update"
+  },
+  {
+   "UrlName": "2003_11_12-en",
+   "PublicationDateAndTime": "2003-11-12T00:00:00Z",
+   "Title": "Dengue fever in India - update"
+  },
+  {
+   "UrlName": "2003_11_07-en",
+   "PublicationDateAndTime": "2003-11-07T00:00:00Z",
+   "Title": "Suspected acute haemorrhagic fever syndrome in the Republic of the Congo"
+  },
+  {
+   "UrlName": "2003DON176",
+   "PublicationDateAndTime": "2003-11-05T11:00:00Z",
+   "Title": "Bloody diarrhoea - Liberia"
+  },
+  {
+   "UrlName": "2003_11_05a-en",
+   "PublicationDateAndTime": "2003-11-05T00:00:00Z",
+   "Title": "Shigellosis  in Central African Republic"
+  },
+  {
+   "UrlName": "2003_10_30-en",
+   "PublicationDateAndTime": "2003-10-30T00:00:00Z",
+   "Title": "Dengue fever in India"
+  },
+  {
+   "UrlName": "2003_10_29-en",
+   "PublicationDateAndTime": "2003-10-29T00:00:00Z",
+   "Title": "Poliomyelitis in Chad"
+  },
+  {
+   "UrlName": "2003_10_10-en",
+   "PublicationDateAndTime": "2003-10-10T00:00:00Z",
+   "Title": "Yellow fever in Burkina Faso"
+  },
+  {
+   "UrlName": "2003_10_09-en",
+   "PublicationDateAndTime": "2003-10-09T00:00:00Z",
+   "Title": "Poliomyelitis in West Africa: Togo, Burkina Faso and Ghana"
+  },
+  {
+   "UrlName": "2003DON175",
+   "PublicationDateAndTime": "2003-09-30T10:00:00Z",
+   "Title": "Cholera - Liberia"
+  },
+  {
+   "UrlName": "2003_09_30a-en",
+   "PublicationDateAndTime": "2003-09-30T00:00:00Z",
+   "Title": "Yellow fever in Sierra Leone - update"
+  },
+  {
+   "UrlName": "2003_09_24-en",
+   "PublicationDateAndTime": "2003-09-24T00:00:00Z",
+   "Title": "Severe acute respiratory syndrome (SARS) in Singapore - update 2"
+  },
+  {
+   "UrlName": "2003_09_16-en",
+   "PublicationDateAndTime": "2003-09-16T00:00:00Z",
+   "Title": "Severe acute respiratory syndrome (SARS) in Singapore - update"
+  },
+  {
+   "UrlName": "2003_09_10-en",
+   "PublicationDateAndTime": "2003-09-10T00:00:00Z",
+   "Title": "Severe acute respiratory syndrome (SARS) in Singapore"
+  },
+  {
+   "UrlName": "2003_09_02-en",
+   "PublicationDateAndTime": "2003-09-02T00:00:00Z",
+   "Title": "Cholera in Liberia - Update 5"
+  },
+  {
+   "UrlName": "2003_08_29-en",
+   "PublicationDateAndTime": "2003-08-29T00:00:00Z",
+   "Title": "Diphtheria in Afghanistan"
+  },
+  {
+   "UrlName": "2003DON174",
+   "PublicationDateAndTime": "2003-08-25T10:00:00Z",
+   "Title": "Cholera - Liberia"
+  },
+  {
+   "UrlName": "2003_08_25a-en",
+   "PublicationDateAndTime": "2003-08-25T00:00:00Z",
+   "Title": "Outbreak in British Columbia, Canada is not SARS"
+  },
+  {
+   "UrlName": "2003_08_19-en",
+   "PublicationDateAndTime": "2003-08-19T00:00:00Z",
+   "Title": "Yellow fever in Sierra Leone"
+  },
+  {
+   "UrlName": "2003DON173",
+   "PublicationDateAndTime": "2003-08-18T10:00:00Z",
+   "Title": "Legionellosis - France"
+  },
+  {
+   "UrlName": "2003_08_18a-en",
+   "PublicationDateAndTime": "2003-08-18T00:00:00Z",
+   "Title": "Cholera in Liberia - Update 3"
+  },
+  {
+   "UrlName": "2003_08_14a-en",
+   "PublicationDateAndTime": "2003-08-14T00:00:00Z",
+   "Title": "Legionellosis in France"
+  },
+  {
+   "UrlName": "2003_08_13-en",
+   "PublicationDateAndTime": "2003-08-13T00:00:00Z",
+   "Title": "Cholera in Liberia - Update 2"
+  },
+  {
+   "UrlName": "2003DON148",
+   "PublicationDateAndTime": "2003-08-01T10:00:00Z",
+   "Title": "Cholera - Côte d'Ivoire"
+  },
+  {
+   "UrlName": "2003_07_28-en",
+   "PublicationDateAndTime": "2003-07-28T00:00:00Z",
+   "Title": "Influenza in Hong Kong, Special Administrative Region of China"
+  },
+  {
+   "UrlName": "2003_07_15-en",
+   "PublicationDateAndTime": "2003-07-15T00:00:00Z",
+   "Title": "Cholera in Liberia - Update"
+  },
+  {
+   "UrlName": "2003_07_10-en",
+   "PublicationDateAndTime": "2003-07-10T00:00:00Z",
+   "Title": "Plague in Algeria - Update 2"
+  },
+  {
+   "UrlName": "2003_07_05-en",
+   "PublicationDateAndTime": "2003-07-05T00:00:00Z",
+   "Title": "Update 96 - Taiwan, China: SARS transmission interrupted in last outbreak area"
+  },
+  {
+   "UrlName": "2003_07_04-en",
+   "PublicationDateAndTime": "2003-07-04T00:00:00Z",
+   "Title": "Update 95 - SARS: Chronology of a serial killer"
+  },
+  {
+   "UrlName": "2003_07_03a-en",
+   "PublicationDateAndTime": "2003-07-03T00:00:00Z",
+   "Title": "Cholera in Liberia"
+  },
+  {
+   "UrlName": "2003_07_03b-en",
+   "PublicationDateAndTime": "2003-07-03T00:00:00Z",
+   "Title": "Plague in Algeria - Update"
+  },
+  {
+   "UrlName": "2003_07_03-en",
+   "PublicationDateAndTime": "2003-07-03T00:00:00Z",
+   "Title": "Update 94 – Preparing for the next influenza season in a world altered by SARS"
+  }
+ ]
+}

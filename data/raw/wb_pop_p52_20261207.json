@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 52,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2007",
+   "value": 370873,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2006",
+   "value": 364663,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2005",
+   "value": 358916,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2004",
+   "value": 352911,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2003",
+   "value": 346637,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2002",
+   "value": 340099,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2001",
+   "value": 333345,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "2000",
+   "value": 326424,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1999",
+   "value": 319411,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1998",
+   "value": 312385,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1997",
+   "value": 305341,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1996",
+   "value": 298276,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1995",
+   "value": 291195,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1994",
+   "value": 284091,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1993",
+   "value": 276971,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1992",
+   "value": 269839,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1991",
+   "value": 262596,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1990",
+   "value": 255292,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1989",
+   "value": 248064,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1988",
+   "value": 240913,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1987",
+   "value": 233860,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1986",
+   "value": 226495,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1985",
+   "value": 218919,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1984",
+   "value": 211661,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1983",
+   "value": 204741,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1982",
+   "value": 198165,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1981",
+   "value": 191977,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1980",
+   "value": 186111,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1979",
+   "value": 180422,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1978",
+   "value": 174884,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1977",
+   "value": 169277,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1976",
+   "value": 163607,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1975",
+   "value": 158070,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1974",
+   "value": 152656,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1973",
+   "value": 147369,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1972",
+   "value": 142189,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1971",
+   "value": 137921,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1970",
+   "value": 135138,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1969",
+   "value": 131446,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1968",
+   "value": 126222,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1967",
+   "value": 121017,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1966",
+   "value": 115874,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1965",
+   "value": 110838,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1964",
+   "value": 105922,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1963",
+   "value": 101159,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1962",
+   "value": 96719,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1961",
+   "value": 92517,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BN",
+    "value": "Brunei Darussalam"
+   },
+   "countryiso3code": "BRN",
+   "date": "1960",
+   "value": 88347,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2025",
+   "value": 6433302,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2024",
+   "value": 6441421,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2023",
+   "value": 6446596,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2022",
+   "value": 6465097,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2021",
+   "value": 6507301,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2020",
+   "value": 6550696,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2019",
+   "value": 6616726,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2018",
+   "value": 6710798,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2017",
+   "value": 6803468,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2016",
+   "value": 6894139,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2015",
+   "value": 6984225,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2014",
+   "value": 7073572,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2013",
+   "value": 7160005,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2012",
+   "value": 7305888,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2011",
+   "value": 7348328,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2010",
+   "value": 7395599,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2009",
+   "value": 7444443,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2008",
+   "value": 7492561,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2007",
+   "value": 7545338,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2006",
+   "value": 7601022,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2005",
+   "value": 7658972,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2004",
+   "value": 7716860,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2003",
+   "value": 7775327,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2002",
+   "value": 7837161,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2001",
+   "value": 8009142,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "2000",
+   "value": 8170172,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1999",
+   "value": 8210624,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1998",
+   "value": 8256786,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1997",
+   "value": 8312068,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1996",
+   "value": 8362826,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1995",
+   "value": 8406067,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1994",
+   "value": 8443591,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1993",
+   "value": 8472313,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1992",
+   "value": 8540164,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1991",
+   "value": 8632367,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1990",
+   "value": 8718289,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1989",
+   "value": 8876972,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1988",
+   "value": 8981446,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1987",
+   "value": 8971359,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1986",
+   "value": 8958171,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1985",
+   "value": 8960547,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1984",
+   "value": 8960679,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1983",
+   "value": 8939738,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1982",
+   "value": 8917457,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1981",
+   "value": 8891117,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1980",
+   "value": 8861535,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1979",
+   "value": 8825940,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1978",
+   "value": 8814032,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1977",
+   "value": 8804183,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1976",
+   "value": 8758599,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1975",
+   "value": 8720742,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "BG",
+    "value": "Bulgaria"
+   },
+   "countryiso3code": "BGR",
+   "date": "1974",
+   "value": 8678745,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

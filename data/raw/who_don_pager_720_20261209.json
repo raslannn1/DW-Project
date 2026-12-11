@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "29-june-2016-mers-qatar-en",
+   "PublicationDateAndTime": "2016-06-29T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Qatar"
+  },
+  {
+   "UrlName": "22-june-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-06-22T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "21-june-2016-mers-uae-en",
+   "PublicationDateAndTime": "2016-06-21T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – United Arab Emirates"
+  },
+  {
+   "UrlName": "21-june-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-06-21T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "19-june-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-06-19T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "14-june-2016-yellow-fever-angola-en",
+   "PublicationDateAndTime": "2016-06-14T00:00:00Z",
+   "Title": "Yellow fever – Angola"
+  },
+  {
+   "UrlName": "14-june-2016-chikungunya-usa-en",
+   "PublicationDateAndTime": "2016-06-14T00:00:00Z",
+   "Title": "Chikungunya – United States of America"
+  },
+  {
+   "UrlName": "13-june-2016-lassa-fever-benin-en",
+   "PublicationDateAndTime": "2016-06-13T00:00:00Z",
+   "Title": "Lassa Fever – Benin"
+  },
+  {
+   "UrlName": "08-june-2016-ah5n6-china-en",
+   "PublicationDateAndTime": "2016-06-08T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H5N6) virus – China"
+  },
+  {
+   "UrlName": "03-june-2016-oropouche-peru-en",
+   "PublicationDateAndTime": "2016-06-03T00:00:00Z",
+   "Title": "Oropouche virus disease - Peru"
+  },
+  {
+   "UrlName": "02-june-2016-yellow-fever-drc-en",
+   "PublicationDateAndTime": "2016-06-02T00:00:00Z",
+   "Title": "Yellow fever – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "27-may-2016-lassa-fever-nigeria-en",
+   "PublicationDateAndTime": "2016-05-27T00:00:00Z",
+   "Title": "Lassa Fever – Nigeria"
+  },
+  {
+   "UrlName": "19-may-2016-hf-south-sudan-en",
+   "PublicationDateAndTime": "2016-05-19T00:00:00Z",
+   "Title": "Haemorrhagic fever syndrome – South Sudan"
+  },
+  {
+   "UrlName": "18-may-2016-lassa-fever-liberia-en",
+   "PublicationDateAndTime": "2016-05-18T00:00:00Z",
+   "Title": "Lassa Fever – Liberia"
+  },
+  {
+   "UrlName": "17-may-2016-ah7n9-china-en",
+   "PublicationDateAndTime": "2016-05-17T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "16-may-2016-mers-qatar-en",
+   "PublicationDateAndTime": "2016-05-16T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Qatar"
+  },
+  {
+   "UrlName": "16-may-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-05-16T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "10-may-2016-ah5n6-china-en",
+   "PublicationDateAndTime": "2016-05-10T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H5N6) virus – China"
+  },
+  {
+   "UrlName": "6-may-2016-ah5n6-china-en",
+   "PublicationDateAndTime": "2016-05-06T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H5N6) virus – China"
+  },
+  {
+   "UrlName": "3-may-2016-ah7n9-china-en",
+   "PublicationDateAndTime": "2016-05-03T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "02-may-2016-yellow-fever-uganda-en",
+   "PublicationDateAndTime": "2016-05-02T00:00:00Z",
+   "Title": "Yellow fever – Uganda"
+  },
+  {
+   "UrlName": "02-may-2016-yellow-fever-drc-en",
+   "PublicationDateAndTime": "2016-05-02T00:00:00Z",
+   "Title": "Yellow fever – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "28-april-2016-salmonellosis-usa-en",
+   "PublicationDateAndTime": "2016-04-28T00:00:00Z",
+   "Title": "Salmonellosis - United States of America"
+  },
+  {
+   "UrlName": "27-april-2016-lassa-fever-germany-en",
+   "PublicationDateAndTime": "2016-04-27T00:00:00Z",
+   "Title": "Lassa Fever – Germany"
+  },
+  {
+   "UrlName": "26-april-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-04-26T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "26-april-2016-avian-ah7n9-china-en",
+   "PublicationDateAndTime": "2016-04-26T00:00:00Z",
+   "Title": "Human infection with avian influenza A(H7N9) virus – China"
+  },
+  {
+   "UrlName": "25-april-2016-mers-bahrain-en",
+   "PublicationDateAndTime": "2016-04-25T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Bahrain"
+  },
+  {
+   "UrlName": "22-april-2016-yellow-fever-china-en",
+   "PublicationDateAndTime": "2016-04-22T00:00:00Z",
+   "Title": "Yellow Fever – China"
+  },
+  {
+   "UrlName": "22-april-2016-zika-png-en",
+   "PublicationDateAndTime": "2016-04-22T00:00:00Z",
+   "Title": "Zika virus infection – Papua New Guinea"
+  },
+  {
+   "UrlName": "22-april-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-04-22T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "21-april-2016-elizabethkingia-usa-en",
+   "PublicationDateAndTime": "2016-04-21T00:00:00Z",
+   "Title": "Elizabethkingia – United States of America"
+  },
+  {
+   "UrlName": "21-april-2016-zika-peru-en",
+   "PublicationDateAndTime": "2016-04-21T00:00:00Z",
+   "Title": "Zika virus infection – Peru"
+  },
+  {
+   "UrlName": "20-april-2016-zika-saint-lucia-en",
+   "PublicationDateAndTime": "2016-04-20T00:00:00Z",
+   "Title": "Zika virus infection – Saint Lucia"
+  },
+  {
+   "UrlName": "15-april-2016-zika-chile-en",
+   "PublicationDateAndTime": "2016-04-15T00:00:00Z",
+   "Title": "Zika virus infection – Chile"
+  },
+  {
+   "UrlName": "14-april-2016-mers-saudi-arabia-en",
+   "PublicationDateAndTime": "2016-04-14T00:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "13-april-2016-yellow-fever-angola-en",
+   "PublicationDateAndTime": "2016-04-13T00:00:00Z",
+   "Title": "Yellow fever – Angola"
+  },
+  {
+   "UrlName": "12-april-2016-zika-viet-nam-en",
+   "PublicationDateAndTime": "2016-04-12T00:00:00Z",
+   "Title": "Zika virus infection – Viet Nam"
+  },
+  {
+   "UrlName": "11-april-2016-yellow-fever-drc-en",
+   "PublicationDateAndTime": "2016-04-11T00:00:00Z",
+   "Title": "Yellow Fever – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "9-april-2016-microcephaly-france-en",
+   "PublicationDateAndTime": "2016-04-09T00:00:00Z",
+   "Title": "Microcephaly – France - Martinique"
+  },
+  {
+   "UrlName": "8-april-2016-lassa-fever-sweden-en",
+   "PublicationDateAndTime": "2016-04-08T00:00:00Z",
+   "Title": "Lassa fever – Sweden"
+  }
+ ]
+}

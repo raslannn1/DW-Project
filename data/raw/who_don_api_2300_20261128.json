@@ -1,0 +1,505 @@
+{
+ "@odata.context": "http://www.who.int/api/news/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "value": [
+  {
+   "UrlName": "2004_01_19-en",
+   "PublicationDateAndTime": "2004-01-19T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) in humans in Viet Nam - update 3"
+  },
+  {
+   "UrlName": "2004_01_16-en",
+   "PublicationDateAndTime": "2004-01-16T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) in humans in Viet Nam and in poultry in Asian countries - update 2"
+  },
+  {
+   "UrlName": "2004_01_14-en",
+   "PublicationDateAndTime": "2004-01-14T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) in humans in Viet Nam and poultry in Asia - update"
+  },
+  {
+   "UrlName": "2004DON132",
+   "PublicationDateAndTime": "2004-01-13T11:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Viet Nam"
+  },
+  {
+   "UrlName": "2004_01_13a-en",
+   "PublicationDateAndTime": "2004-01-13T00:00:00Z",
+   "Title": "Human influenza A(H3N2) activity remains widespread in many countries - update 7"
+  },
+  {
+   "UrlName": "2004_01_08-en",
+   "PublicationDateAndTime": "2004-01-08T00:00:00Z",
+   "Title": "Update 3: Announcement of suspected SARS case in southern China; Investigation of source of infection for confirmed case begins tomorrow"
+  },
+  {
+   "UrlName": "2004_01_07-en",
+   "PublicationDateAndTime": "2004-01-07T00:00:00Z",
+   "Title": "Human influenza activity still increasing in many countries and moving eastwards - update 6"
+  },
+  {
+   "UrlName": "2004_01_06-en",
+   "PublicationDateAndTime": "2004-01-06T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in the Republic of the Congo - update 6"
+  },
+  {
+   "UrlName": "2004_01_05-en",
+   "PublicationDateAndTime": "2004-01-05T00:00:00Z",
+   "Title": "Laboratory confirmation of a SARS case in southern China - update 2"
+  },
+  {
+   "UrlName": "2003_12_30-en",
+   "PublicationDateAndTime": "2003-12-30T00:00:00Z",
+   "Title": "Suspected Severe Acute Respiratory Syndrome (SARS) case in southern China - update"
+  },
+  {
+   "UrlName": "2003_12_28-en",
+   "PublicationDateAndTime": "2003-12-28T00:00:00Z",
+   "Title": "Suspected Severe Acute Respiratory Syndrome (SARS) case in southern China"
+  },
+  {
+   "UrlName": "2003_12_23-en",
+   "PublicationDateAndTime": "2003-12-23T00:00:00Z",
+   "Title": "Widespread human influenza activity persists in northern hemisphere - update 5"
+  },
+  {
+   "UrlName": "2003DON181",
+   "PublicationDateAndTime": "2003-12-17T11:00:00Z",
+   "Title": "Severe acute respiratory syndrome - China"
+  },
+  {
+   "UrlName": "2003_12_17c-en",
+   "PublicationDateAndTime": "2003-12-17T00:00:00Z",
+   "Title": "Cholera in Mali - update 2"
+  },
+  {
+   "UrlName": "2003_12_17a-en",
+   "PublicationDateAndTime": "2003-12-17T00:00:00Z",
+   "Title": "Human influenza activity further increases and spreads to more countries in northern hemisphere - update 4"
+  },
+  {
+   "UrlName": "2003_12_12-en",
+   "PublicationDateAndTime": "2003-12-12T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in the Republic of the Congo - update 5"
+  },
+  {
+   "UrlName": "2003DON180",
+   "PublicationDateAndTime": "2003-12-10T11:00:00Z",
+   "Title": "Influenza A (H9N2) virus - China"
+  },
+  {
+   "UrlName": "2003_12_10a-en",
+   "PublicationDateAndTime": "2003-12-10T00:00:00Z",
+   "Title": "Human influenza epidemic spreads to more countries in northern hemisphere - update 3"
+  },
+  {
+   "UrlName": "2003DON179",
+   "PublicationDateAndTime": "2003-12-04T11:00:00Z",
+   "Title": "Cholera - Mali"
+  },
+  {
+   "UrlName": "2003_12_04a-en",
+   "PublicationDateAndTime": "2003-12-04T00:00:00Z",
+   "Title": "Human influenza A/H3N2 epidemic continues in northern hemisphere update 2"
+  },
+  {
+   "UrlName": "2003_12_03-en",
+   "PublicationDateAndTime": "2003-12-03T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in the Republic of the Congo - Update 4"
+  },
+  {
+   "UrlName": "2003DON178",
+   "PublicationDateAndTime": "2003-11-25T11:00:00Z",
+   "Title": "Cholera - Mali"
+  },
+  {
+   "UrlName": "2003_11_25a-en",
+   "PublicationDateAndTime": "2003-11-25T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in the Republic of the Congo - Update 3"
+  },
+  {
+   "UrlName": "2003DON177",
+   "PublicationDateAndTime": "2003-11-21T11:00:00Z",
+   "Title": "Ebola virus disease - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2003_11_21a-en",
+   "PublicationDateAndTime": "2003-11-21T00:00:00Z",
+   "Title": "Early start of human influenza activity in the northern hemisphere"
+  },
+  {
+   "UrlName": "2003_11_20-en",
+   "PublicationDateAndTime": "2003-11-20T00:00:00Z",
+   "Title": "Cholera in Benin"
+  },
+  {
+   "UrlName": "2003_11_17-en",
+   "PublicationDateAndTime": "2003-11-17T00:00:00Z",
+   "Title": "Ebola haemorrhagic fever in the Republic of the Congo - Update"
+  },
+  {
+   "UrlName": "2003_11_12-en",
+   "PublicationDateAndTime": "2003-11-12T00:00:00Z",
+   "Title": "Dengue fever in India - update"
+  },
+  {
+   "UrlName": "2003_11_07-en",
+   "PublicationDateAndTime": "2003-11-07T00:00:00Z",
+   "Title": "Suspected acute haemorrhagic fever syndrome in the Republic of the Congo"
+  },
+  {
+   "UrlName": "2003DON176",
+   "PublicationDateAndTime": "2003-11-05T11:00:00Z",
+   "Title": "Bloody diarrhoea - Liberia"
+  },
+  {
+   "UrlName": "2003_11_05a-en",
+   "PublicationDateAndTime": "2003-11-05T00:00:00Z",
+   "Title": "Shigellosis  in Central African Republic"
+  },
+  {
+   "UrlName": "2003_10_30-en",
+   "PublicationDateAndTime": "2003-10-30T00:00:00Z",
+   "Title": "Dengue fever in India"
+  },
+  {
+   "UrlName": "2003_10_29-en",
+   "PublicationDateAndTime": "2003-10-29T00:00:00Z",
+   "Title": "Poliomyelitis in Chad"
+  },
+  {
+   "UrlName": "2003_10_10-en",
+   "PublicationDateAndTime": "2003-10-10T00:00:00Z",
+   "Title": "Yellow fever in Burkina Faso"
+  },
+  {
+   "UrlName": "2003_10_09-en",
+   "PublicationDateAndTime": "2003-10-09T00:00:00Z",
+   "Title": "Poliomyelitis in West Africa: Togo, Burkina Faso and Ghana"
+  },
+  {
+   "UrlName": "2003DON175",
+   "PublicationDateAndTime": "2003-09-30T10:00:00Z",
+   "Title": "Cholera - Liberia"
+  },
+  {
+   "UrlName": "2003_09_30a-en",
+   "PublicationDateAndTime": "2003-09-30T00:00:00Z",
+   "Title": "Yellow fever in Sierra Leone - update"
+  },
+  {
+   "UrlName": "2003_09_24-en",
+   "PublicationDateAndTime": "2003-09-24T00:00:00Z",
+   "Title": "Severe acute respiratory syndrome (SARS) in Singapore - update 2"
+  },
+  {
+   "UrlName": "2003_09_16-en",
+   "PublicationDateAndTime": "2003-09-16T00:00:00Z",
+   "Title": "Severe acute respiratory syndrome (SARS) in Singapore - update"
+  },
+  {
+   "UrlName": "2003_09_10-en",
+   "PublicationDateAndTime": "2003-09-10T00:00:00Z",
+   "Title": "Severe acute respiratory syndrome (SARS) in Singapore"
+  },
+  {
+   "UrlName": "2003_09_02-en",
+   "PublicationDateAndTime": "2003-09-02T00:00:00Z",
+   "Title": "Cholera in Liberia - Update 5"
+  },
+  {
+   "UrlName": "2003_08_29-en",
+   "PublicationDateAndTime": "2003-08-29T00:00:00Z",
+   "Title": "Diphtheria in Afghanistan"
+  },
+  {
+   "UrlName": "2003DON174",
+   "PublicationDateAndTime": "2003-08-25T10:00:00Z",
+   "Title": "Cholera - Liberia"
+  },
+  {
+   "UrlName": "2003_08_25a-en",
+   "PublicationDateAndTime": "2003-08-25T00:00:00Z",
+   "Title": "Outbreak in British Columbia, Canada is not SARS"
+  },
+  {
+   "UrlName": "2003_08_19-en",
+   "PublicationDateAndTime": "2003-08-19T00:00:00Z",
+   "Title": "Yellow fever in Sierra Leone"
+  },
+  {
+   "UrlName": "2003DON173",
+   "PublicationDateAndTime": "2003-08-18T10:00:00Z",
+   "Title": "Legionellosis - France"
+  },
+  {
+   "UrlName": "2003_08_18a-en",
+   "PublicationDateAndTime": "2003-08-18T00:00:00Z",
+   "Title": "Cholera in Liberia - Update 3"
+  },
+  {
+   "UrlName": "2003_08_14a-en",
+   "PublicationDateAndTime": "2003-08-14T00:00:00Z",
+   "Title": "Legionellosis in France"
+  },
+  {
+   "UrlName": "2003_08_13-en",
+   "PublicationDateAndTime": "2003-08-13T00:00:00Z",
+   "Title": "Cholera in Liberia - Update 2"
+  },
+  {
+   "UrlName": "2003DON148",
+   "PublicationDateAndTime": "2003-08-01T10:00:00Z",
+   "Title": "Cholera - Côte d'Ivoire"
+  },
+  {
+   "UrlName": "2003_07_28-en",
+   "PublicationDateAndTime": "2003-07-28T00:00:00Z",
+   "Title": "Influenza in Hong Kong, Special Administrative Region of China"
+  },
+  {
+   "UrlName": "2003_07_15-en",
+   "PublicationDateAndTime": "2003-07-15T00:00:00Z",
+   "Title": "Cholera in Liberia - Update"
+  },
+  {
+   "UrlName": "2003_07_10-en",
+   "PublicationDateAndTime": "2003-07-10T00:00:00Z",
+   "Title": "Plague in Algeria - Update 2"
+  },
+  {
+   "UrlName": "2003_07_05-en",
+   "PublicationDateAndTime": "2003-07-05T00:00:00Z",
+   "Title": "Update 96 - Taiwan, China: SARS transmission interrupted in last outbreak area"
+  },
+  {
+   "UrlName": "2003_07_04-en",
+   "PublicationDateAndTime": "2003-07-04T00:00:00Z",
+   "Title": "Update 95 - SARS: Chronology of a serial killer"
+  },
+  {
+   "UrlName": "2003_07_03a-en",
+   "PublicationDateAndTime": "2003-07-03T00:00:00Z",
+   "Title": "Cholera in Liberia"
+  },
+  {
+   "UrlName": "2003_07_03b-en",
+   "PublicationDateAndTime": "2003-07-03T00:00:00Z",
+   "Title": "Plague in Algeria - Update"
+  },
+  {
+   "UrlName": "2003_07_03-en",
+   "PublicationDateAndTime": "2003-07-03T00:00:00Z",
+   "Title": "Update 94 – Preparing for the next influenza season in a world altered by SARS"
+  },
+  {
+   "UrlName": "2003_07_02-en",
+   "PublicationDateAndTime": "2003-07-02T00:00:00Z",
+   "Title": "Update 93 – Toronto removed from list of areas with recent local transmission"
+  },
+  {
+   "UrlName": "2003_07_01-en",
+   "PublicationDateAndTime": "2003-07-01T00:00:00Z",
+   "Title": "Update 92 – Chronology of travel recommendations, areas with local transmission"
+  },
+  {
+   "UrlName": "2003_06_30-en",
+   "PublicationDateAndTime": "2003-06-30T00:00:00Z",
+   "Title": "Update 91 – SARS research: the effect of patents and patent applications"
+  },
+  {
+   "UrlName": "2003_06_27-en",
+   "PublicationDateAndTime": "2003-06-27T00:00:00Z",
+   "Title": "Update 90 – Case in Japan discarded, criteria for removal from the list of countries with recent local transmission"
+  },
+  {
+   "UrlName": "2003_06_26-en",
+   "PublicationDateAndTime": "2003-06-26T00:00:00Z",
+   "Title": "Update 89 – What happens if SARS returns?"
+  },
+  {
+   "UrlName": "2003_06_25-en",
+   "PublicationDateAndTime": "2003-06-25T00:00:00Z",
+   "Title": "Update 88 – New cases reported in China and Japan"
+  },
+  {
+   "UrlName": "2003_06_24a-en",
+   "PublicationDateAndTime": "2003-06-24T00:00:00Z",
+   "Title": "Plague in Algeria"
+  },
+  {
+   "UrlName": "2003_06_24-en",
+   "PublicationDateAndTime": "2003-06-24T00:00:00Z",
+   "Title": "Update 87 - World Health Organization changes last remaining travel recommendation -- for Beijing, China"
+  },
+  {
+   "UrlName": "2003_06_23-en",
+   "PublicationDateAndTime": "2003-06-23T00:00:00Z",
+   "Title": "Update 86 - Hong Kong removed from list of areas with local transmission"
+  },
+  {
+   "UrlName": "2003_06_20-en",
+   "PublicationDateAndTime": "2003-06-20T00:00:00Z",
+   "Title": "Update 85 - WHO case definition for diagnostic purposes, Hong Kong close to being removed from list of areas with local transmission"
+  },
+  {
+   "UrlName": "2003_06_17A-en",
+   "PublicationDateAndTime": "2003-06-19T00:00:00Z",
+   "Title": "Cholera in Iraq - Update 3"
+  },
+  {
+   "UrlName": "2003_06_19-en",
+   "PublicationDateAndTime": "2003-06-19T00:00:00Z",
+   "Title": "Update 84 – Can SARS be eradicated or eliminated?"
+  },
+  {
+   "UrlName": "2003_06_18-en",
+   "PublicationDateAndTime": "2003-06-18T00:00:00Z",
+   "Title": "Update 83 – One hundred days into the outbreak"
+  },
+  {
+   "UrlName": "2003DON171",
+   "PublicationDateAndTime": "2003-06-17T10:00:00Z",
+   "Title": "Severe acute respiratory syndrome - China"
+  },
+  {
+   "UrlName": "2003DON172",
+   "PublicationDateAndTime": "2003-06-17T10:00:00Z",
+   "Title": "Typhoid fever - Haiti"
+  },
+  {
+   "UrlName": "2003DON170",
+   "PublicationDateAndTime": "2003-06-16T10:00:00Z",
+   "Title": "WHO scientific meeting on SARS opens tomorrow"
+  },
+  {
+   "UrlName": "2003_06_16a-en",
+   "PublicationDateAndTime": "2003-06-16T00:00:00Z",
+   "Title": "Cholera in Mozambique - Update"
+  },
+  {
+   "UrlName": "2003_06_13-en",
+   "PublicationDateAndTime": "2003-06-13T00:00:00Z",
+   "Title": "Update 80 - Change in travel recommendations for parts of China, situation in Toronto"
+  },
+  {
+   "UrlName": "2003_06_13a-en",
+   "PublicationDateAndTime": "2003-06-13T00:00:00Z",
+   "Title": "Cholera in Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2003_06_12-en",
+   "PublicationDateAndTime": "2003-06-12T00:00:00Z",
+   "Title": "Update 79 – Situation in China"
+  },
+  {
+   "UrlName": "2003DON169",
+   "PublicationDateAndTime": "2003-06-11T10:00:00Z",
+   "Title": "Yellow fever - Sudan"
+  },
+  {
+   "UrlName": "2003_06_11a-en",
+   "PublicationDateAndTime": "2003-06-11T00:00:00Z",
+   "Title": "Update 78 – Situation in Toronto"
+  },
+  {
+   "UrlName": "2003_06_10-en",
+   "PublicationDateAndTime": "2003-06-10T00:00:00Z",
+   "Title": "Update 77 - WHO officials to visit China"
+  },
+  {
+   "UrlName": "2003_06_09-en",
+   "PublicationDateAndTime": "2003-06-09T00:00:00Z",
+   "Title": "Update 76 - Situation in China, Taiwan and Hong Kong"
+  },
+  {
+   "UrlName": "2003_06_06-en",
+   "PublicationDateAndTime": "2003-06-06T00:00:00Z",
+   "Title": "Update 75 - Update on Situation in Singapore"
+  },
+  {
+   "UrlName": "2003_06_05-en",
+   "PublicationDateAndTime": "2003-06-05T00:00:00Z",
+   "Title": "Update 74 - Global decline in cases and deaths continues"
+  },
+  {
+   "UrlName": "2003_06_04-en",
+   "PublicationDateAndTime": "2003-06-04T00:00:00Z",
+   "Title": "Update 73 - No new deaths, but vigilance needed for imported cases"
+  },
+  {
+   "UrlName": "2003_06_03-en",
+   "PublicationDateAndTime": "2003-06-03T00:00:00Z",
+   "Title": "Update 72 - Situation in China"
+  },
+  {
+   "UrlName": "2003_06_02a-en",
+   "PublicationDateAndTime": "2003-06-02T00:00:00Z",
+   "Title": "Update 71 - Status of diagnostic tests, training course in China"
+  },
+  {
+   "UrlName": "2003_05_30a-en",
+   "PublicationDateAndTime": "2003-05-30T00:00:00Z",
+   "Title": "Update 70 - Singapore removed from list of areas with local SARS transmission"
+  },
+  {
+   "UrlName": "2003_05_29-en",
+   "PublicationDateAndTime": "2003-05-29T00:00:00Z",
+   "Title": "Update 69 - Situation in China"
+  },
+  {
+   "UrlName": "2003_05_28-en",
+   "PublicationDateAndTime": "2003-05-28T00:00:00Z",
+   "Title": "Update 68 - SARS situation in Taiwan"
+  },
+  {
+   "UrlName": "2003DON168",
+   "PublicationDateAndTime": "2003-05-27T10:00:00Z",
+   "Title": "Yellow fever - Sudan"
+  },
+  {
+   "UrlName": "2003_05_27a-en",
+   "PublicationDateAndTime": "2003-05-27T00:00:00Z",
+   "Title": "Update 67 - SARS resolution approved, situation in Taiwan"
+  },
+  {
+   "UrlName": "2003_05_26-en",
+   "PublicationDateAndTime": "2003-05-26T00:00:00Z",
+   "Title": "Update 66 - Situation in Toronto, interpretation of “areas with recent local transmission”"
+  },
+  {
+   "UrlName": "2003_05_24-en",
+   "PublicationDateAndTime": "2003-05-24T00:00:00Z",
+   "Title": "Update 65 - Situation in Toronto"
+  },
+  {
+   "UrlName": "2003DON167",
+   "PublicationDateAndTime": "2003-05-23T10:00:00Z",
+   "Title": "Severe acute respiratory syndrome - China"
+  },
+  {
+   "UrlName": "2003_05_23b-en",
+   "PublicationDateAndTime": "2003-05-23T00:00:00Z",
+   "Title": "Update 64 - Situation in Toronto, detection of SARS-like virus in wild animals"
+  },
+  {
+   "UrlName": "2003_05_23a-en",
+   "PublicationDateAndTime": "2003-05-23T00:00:00Z",
+   "Title": "Cholera in South Africa"
+  },
+  {
+   "UrlName": "2003_05_22-en",
+   "PublicationDateAndTime": "2003-05-22T00:00:00Z",
+   "Title": "Update 62 - More than 8000 cases reported globally, situation in Taiwan, data on in-flight transmission, report on Henan Province, China"
+  },
+  {
+   "UrlName": "2003DON166",
+   "PublicationDateAndTime": "2003-05-21T10:00:00Z",
+   "Title": "Cholera - Mozambique"
+  },
+  {
+   "UrlName": "2003_05_21a-en",
+   "PublicationDateAndTime": "2003-05-21T00:00:00Z",
+   "Title": "Update 61 - WHO extends its SARS related travel advice to all of Taiwan province, China"
+  }
+ ]
+}

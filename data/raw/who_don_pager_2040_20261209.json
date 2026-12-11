@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2005_11_25-en",
+   "PublicationDateAndTime": "2005-11-25T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam  – update 43"
+  },
+  {
+   "UrlName": "2005_11_24-en",
+   "PublicationDateAndTime": "2005-11-24T00:00:00Z",
+   "Title": "Avian influenza – situation in China – update 42"
+  },
+  {
+   "UrlName": "2005_11_21-en",
+   "PublicationDateAndTime": "2005-11-21T00:00:00Z",
+   "Title": "Yellow fever in Sudan"
+  },
+  {
+   "UrlName": "2005_11_17-en",
+   "PublicationDateAndTime": "2005-11-17T00:00:00Z",
+   "Title": "Avian influenza – situation in China, Indonesia – update 41"
+  },
+  {
+   "UrlName": "2005_11_16-en",
+   "PublicationDateAndTime": "2005-11-16T00:00:00Z",
+   "Title": "Yellow fever in Mali - update 2"
+  },
+  {
+   "UrlName": "2005_11_14-en",
+   "PublicationDateAndTime": "2005-11-14T00:00:00Z",
+   "Title": "Avian influenza – situation in Thailand – update 40"
+  },
+  {
+   "UrlName": "2005_11_10-en",
+   "PublicationDateAndTime": "2005-11-10T00:00:00Z",
+   "Title": "Yellow fever in Mali - update"
+  },
+  {
+   "UrlName": "2005_11_09-en",
+   "PublicationDateAndTime": "2005-11-09T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam – update 39"
+  },
+  {
+   "UrlName": "2005_11_07-en",
+   "PublicationDateAndTime": "2005-11-07T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 38"
+  },
+  {
+   "UrlName": "2005_11_07a-en",
+   "PublicationDateAndTime": "2005-11-07T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola – update 26 : MOH declares outbreak over"
+  },
+  {
+   "UrlName": "2005_11_03-en",
+   "PublicationDateAndTime": "2005-11-03T00:00:00Z",
+   "Title": "Yellow fever in Mali"
+  },
+  {
+   "UrlName": "2005_11_02-en",
+   "PublicationDateAndTime": "2005-11-02T00:00:00Z",
+   "Title": "Yellow fever in Guinea"
+  },
+  {
+   "UrlName": "2005_11_01-en",
+   "PublicationDateAndTime": "2005-11-01T00:00:00Z",
+   "Title": "Avian influenza – situation in Thailand – update 37"
+  },
+  {
+   "UrlName": "2005_10_24-en",
+   "PublicationDateAndTime": "2005-10-24T00:00:00Z",
+   "Title": "Avian influenza – situation in Thailand, Indonesia – update 36"
+  },
+  {
+   "UrlName": "2005DON129",
+   "PublicationDateAndTime": "2005-10-20T10:00:00Z",
+   "Title": "Yellow fever - Senegal"
+  },
+  {
+   "UrlName": "2005_10_20a-en",
+   "PublicationDateAndTime": "2005-10-20T00:00:00Z",
+   "Title": "Avian influenza – situation in Thailand – update 35"
+  },
+  {
+   "UrlName": "2005_10_13-en",
+   "PublicationDateAndTime": "2005-10-13T00:00:00Z",
+   "Title": "Avian influenza – new areas with infection in birds – update 34"
+  },
+  {
+   "UrlName": "2005_10_10-en",
+   "PublicationDateAndTime": "2005-10-10T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 33"
+  },
+  {
+   "UrlName": "2005_09_30-en",
+   "PublicationDateAndTime": "2005-09-30T00:00:00Z",
+   "Title": "Poliomyelitis in Indonesia - update 14"
+  },
+  {
+   "UrlName": "2005_09_29-en",
+   "PublicationDateAndTime": "2005-09-29T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 32"
+  },
+  {
+   "UrlName": "2005_09_23-en",
+   "PublicationDateAndTime": "2005-09-23T00:00:00Z",
+   "Title": "Cholera in West Africa - update"
+  },
+  {
+   "UrlName": "2005DON128",
+   "PublicationDateAndTime": "2005-09-22T10:00:00Z",
+   "Title": "Yellow fever - Burkina Faso and Côte d'Ivoire"
+  },
+  {
+   "UrlName": "2005_09_22a-en",
+   "PublicationDateAndTime": "2005-09-22T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 31"
+  },
+  {
+   "UrlName": "2005_09_19-en",
+   "PublicationDateAndTime": "2005-09-19T00:00:00Z",
+   "Title": "Avian influenza - situation in Viet Nam – update 30"
+  },
+  {
+   "UrlName": "2005_09_16-en",
+   "PublicationDateAndTime": "2005-09-16T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update 29"
+  },
+  {
+   "UrlName": "2005DON127",
+   "PublicationDateAndTime": "2005-09-13T10:00:00Z",
+   "Title": "Poliomyelitis - Somalia"
+  },
+  {
+   "UrlName": "2005_09_13a-en",
+   "PublicationDateAndTime": "2005-09-13T00:00:00Z",
+   "Title": "Japanese Encephalitis (JE) in India"
+  },
+  {
+   "UrlName": "2005_09_06-en",
+   "PublicationDateAndTime": "2005-09-06T00:00:00Z",
+   "Title": "Poliomyelitis in Ethiopia"
+  },
+  {
+   "UrlName": "2005_08_31-en",
+   "PublicationDateAndTime": "2005-08-31T00:00:00Z",
+   "Title": "Yellow fever in Guinea"
+  },
+  {
+   "UrlName": "2005_08_26-en",
+   "PublicationDateAndTime": "2005-08-26T00:00:00Z",
+   "Title": "Cholera in West Africa"
+  },
+  {
+   "UrlName": "2005_08_25-en",
+   "PublicationDateAndTime": "2005-08-25T00:00:00Z",
+   "Title": "Poliomyelitis in Angola - Update"
+  },
+  {
+   "UrlName": "2005_08_25a-en",
+   "PublicationDateAndTime": "2005-08-25T00:00:00Z",
+   "Title": "Poliomyelitis in Indonesia - update 13"
+  },
+  {
+   "UrlName": "2005_08_24-en",
+   "PublicationDateAndTime": "2005-08-24T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Angola – update 25"
+  },
+  {
+   "UrlName": "2005_08_18-en",
+   "PublicationDateAndTime": "2005-08-18T00:00:00Z",
+   "Title": "Geographical spread of H5N1 avian influenza in birds - update 28"
+  },
+  {
+   "UrlName": "2005_08_17-en",
+   "PublicationDateAndTime": "2005-08-17T00:00:00Z",
+   "Title": "Outbreak associated with Streptococcus suis in pigs in China: Update"
+  },
+  {
+   "UrlName": "2005_08_05-en",
+   "PublicationDateAndTime": "2005-08-05T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam – update 27"
+  },
+  {
+   "UrlName": "2005_08_03-en",
+   "PublicationDateAndTime": "2005-08-03T00:00:00Z",
+   "Title": "Outbreak associated with Streptococcus suis in pigs in China"
+  },
+  {
+   "UrlName": "2005DON125",
+   "PublicationDateAndTime": "2005-07-29T10:00:00Z",
+   "Title": "Poliomyelitis - Indonesia"
+  },
+  {
+   "UrlName": "2005_07_29b-en",
+   "PublicationDateAndTime": "2005-07-29T00:00:00Z",
+   "Title": "Cholera in Niger"
+  },
+  {
+   "UrlName": "2005_07_29c-en",
+   "PublicationDateAndTime": "2005-07-29T00:00:00Z",
+   "Title": "Avian influenza- situation in Indonesia – update 26"
+  }
+ ]
+}

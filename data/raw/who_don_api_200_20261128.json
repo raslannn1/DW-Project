@@ -1,0 +1,505 @@
+{
+ "@odata.context": "http://www.who.int/api/news/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "value": [
+  {
+   "UrlName": "2022-DON422",
+   "PublicationDateAndTime": "2022-11-16T19:00:27Z",
+   "Title": "Middle East Respiratory Syndrome Coronavirus –Saudi Arabia"
+  },
+  {
+   "UrlName": "2022-DON423",
+   "PublicationDateAndTime": "2022-11-10T19:00:13Z",
+   "Title": "Ebola disease caused by Sudan ebolavirus – Uganda"
+  },
+  {
+   "UrlName": "2022-DON419",
+   "PublicationDateAndTime": "2022-11-07T19:00:55Z",
+   "Title": "Cholera - Malawi"
+  },
+  {
+   "UrlName": "2022-DON420",
+   "PublicationDateAndTime": "2022-11-03T19:00:00Z",
+   "Title": "Avian Influenza A (H5N1) – Spain"
+  },
+  {
+   "UrlName": "2022-DON421",
+   "PublicationDateAndTime": "2022-10-28T18:00:00Z",
+   "Title": "Ebola disease caused by Sudan Ebola virus – Uganda"
+  },
+  {
+   "UrlName": "2022-DON417",
+   "PublicationDateAndTime": "2022-10-20T18:00:41Z",
+   "Title": "Rift Valley fever - Mauritania"
+  },
+  {
+   "UrlName": "2022-DON416",
+   "PublicationDateAndTime": "2022-10-19T18:00:45Z",
+   "Title": "Cholera – Lebanon"
+  },
+  {
+   "UrlName": "2022-DON413",
+   "PublicationDateAndTime": "2022-10-17T18:00:05Z",
+   "Title": "Malaria – Pakistan"
+  },
+  {
+   "UrlName": "2022-DON414",
+   "PublicationDateAndTime": "2022-10-13T18:00:00Z",
+   "Title": "Dengue - Pakistan"
+  },
+  {
+   "UrlName": "2022-DON415",
+   "PublicationDateAndTime": "2022-10-12T19:32:07Z",
+   "Title": "Cholera - Haiti"
+  },
+  {
+   "UrlName": "2022-DON412",
+   "PublicationDateAndTime": "2022-10-10T18:00:41Z",
+   "Title": "Dengue - Nepal"
+  },
+  {
+   "UrlName": "2022-DON411",
+   "PublicationDateAndTime": "2022-09-29T17:00:36Z",
+   "Title": "Ebola Virus Disease –Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2022-DON409",
+   "PublicationDateAndTime": "2022-09-26T18:00:54Z",
+   "Title": "Marburg virus disease - Ghana"
+  },
+  {
+   "UrlName": "2022-DON410",
+   "PublicationDateAndTime": "2022-09-26T18:00:37Z",
+   "Title": "Ebola Disease caused by Sudan virus – Uganda"
+  },
+  {
+   "UrlName": "2022-DON408",
+   "PublicationDateAndTime": "2022-09-14T19:00:28Z",
+   "Title": "Detection of circulating vaccine derived polio virus 2 (cVDPV2) in environmental samples– the United Kingdom of Great Britain and Northern Ireland and the United States of America"
+  },
+  {
+   "UrlName": "2022-DON406",
+   "PublicationDateAndTime": "2022-09-13T18:00:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 (cVDPV2) - Algeria"
+  },
+  {
+   "UrlName": "2022-DON407",
+   "PublicationDateAndTime": "2022-09-05T18:00:05Z",
+   "Title": "Legionellosis - Argentina"
+  },
+  {
+   "UrlName": "2022-DON405",
+   "PublicationDateAndTime": "2022-09-02T18:00:16Z",
+   "Title": "Yellow fever - East, West, and Central Africa"
+  },
+  {
+   "UrlName": "2022-DON404",
+   "PublicationDateAndTime": "2022-08-25T18:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2022-DON403",
+   "PublicationDateAndTime": "2022-08-12T08:15:52Z",
+   "Title": "Leptospirosis - the United Republic of Tanzania"
+  },
+  {
+   "UrlName": "2022-DON401",
+   "PublicationDateAndTime": "2022-08-03T14:39:50Z",
+   "Title": "Dengue in Rohingya refugee/Forcibly Displaced Myanmar Nationals (FDMN) camps in Cox’s Bazar - Bangladesh"
+  },
+  {
+   "UrlName": "2022-DON402",
+   "PublicationDateAndTime": "2022-07-22T16:28:32Z",
+   "Title": "Marburg virus disease - Ghana"
+  },
+  {
+   "UrlName": "2022-DON398_1",
+   "PublicationDateAndTime": "2022-07-20T15:25:53Z",
+   "Title": "Cholera – Somalia"
+  },
+  {
+   "UrlName": "2022-DON400",
+   "PublicationDateAndTime": "2022-07-12T21:00:22Z",
+   "Title": "Severe acute hepatitis of unknown aetiology in children - Multi-country"
+  },
+  {
+   "UrlName": "2022-DON398",
+   "PublicationDateAndTime": "2022-07-04T17:28:11Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2022-DON396",
+   "PublicationDateAndTime": "2022-06-27T20:51:23Z",
+   "Title": "Multi-country monkeypox outbreak: situation update"
+  },
+  {
+   "UrlName": "2022-DON394",
+   "PublicationDateAndTime": "2022-06-24T16:55:32Z",
+   "Title": "Severe acute hepatitis of unknown aetiology in children - Multi-country"
+  },
+  {
+   "UrlName": "2022-DON395",
+   "PublicationDateAndTime": "2022-06-23T18:00:00Z",
+   "Title": "Wild poliovirus type 1 (WPV1) – Mozambique"
+  },
+  {
+   "UrlName": "2022-DON393",
+   "PublicationDateAndTime": "2022-06-17T18:00:00Z",
+   "Title": "Multi-country monkeypox outbreak: situation update"
+  },
+  {
+   "UrlName": "2022-DON391",
+   "PublicationDateAndTime": "2022-06-17T18:00:00Z",
+   "Title": "Cholera – Pakistan"
+  },
+  {
+   "UrlName": "2022-DON392",
+   "PublicationDateAndTime": "2022-06-10T19:56:57Z",
+   "Title": "Multi-country monkeypox outbreak: situation update"
+  },
+  {
+   "UrlName": "2022-DON390",
+   "PublicationDateAndTime": "2022-06-04T21:21:16Z",
+   "Title": "Multi-country monkeypox outbreak: situation update"
+  },
+  {
+   "UrlName": "2022-DON386",
+   "PublicationDateAndTime": "2022-06-01T18:00:00Z",
+   "Title": "Crimean-Congo Hemorrhagic Fever - Iraq"
+  },
+  {
+   "UrlName": "2022-DON388",
+   "PublicationDateAndTime": "2022-05-29T18:00:00Z",
+   "Title": "Multi-country monkeypox outbreak in non-endemic countries: Update"
+  },
+  {
+   "UrlName": "DON-389",
+   "PublicationDateAndTime": "2022-05-27T18:00:00Z",
+   "Title": "Acute hepatitis of unknown aetiology in children - Multi-country"
+  },
+  {
+   "UrlName": "2022-DON387",
+   "PublicationDateAndTime": "2022-05-26T10:48:03Z",
+   "Title": "Dengue - São Tomé and Príncipe"
+  },
+  {
+   "UrlName": "2022-DON385",
+   "PublicationDateAndTime": "2022-05-21T20:58:29Z",
+   "Title": "Multi-country monkeypox outbreak in non-endemic countries"
+  },
+  {
+   "UrlName": "2022-DON384",
+   "PublicationDateAndTime": "2022-05-19T14:04:03Z",
+   "Title": "Influenza A(H1N1) - Germany"
+  },
+  {
+   "UrlName": "2022-DON383",
+   "PublicationDateAndTime": "2022-05-18T18:00:00Z",
+   "Title": "Monkeypox - United Kingdom of Great Britain and Northern Ireland"
+  },
+  {
+   "UrlName": "2022-DON380",
+   "PublicationDateAndTime": "2022-05-17T18:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus – Oman"
+  },
+  {
+   "UrlName": "2022-DON381",
+   "PublicationDateAndTime": "2022-05-16T18:00:00Z",
+   "Title": "Monkeypox - United Kingdom of Great Britain and Northern Ireland"
+  },
+  {
+   "UrlName": "2022-DON374",
+   "PublicationDateAndTime": "2022-05-16T18:00:00Z",
+   "Title": "Cholera – Cameroon"
+  },
+  {
+   "UrlName": "2022-DON382",
+   "PublicationDateAndTime": "2022-05-13T16:27:46Z",
+   "Title": "Lassa fever - Guinea"
+  },
+  {
+   "UrlName": "2022-DON370",
+   "PublicationDateAndTime": "2022-05-12T18:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Qatar"
+  },
+  {
+   "UrlName": "2022-DON378",
+   "PublicationDateAndTime": "2022-05-09T18:00:00Z",
+   "Title": "Avian Influenza A(H3N8) - China"
+  },
+  {
+   "UrlName": "2022-DON379",
+   "PublicationDateAndTime": "2022-05-06T18:00:00Z",
+   "Title": "Avian Influenza A (H5N1) – the United States of America"
+  },
+  {
+   "UrlName": "2022-DON365",
+   "PublicationDateAndTime": "2022-04-28T18:00:00Z",
+   "Title": "Japanese Encephalitis - Australia"
+  },
+  {
+   "UrlName": "2022-DON377",
+   "PublicationDateAndTime": "2022-04-28T18:00:00Z",
+   "Title": "Ebola virus disease - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2022-DON371",
+   "PublicationDateAndTime": "2022-04-27T18:00:00Z",
+   "Title": "Measles - Somalia"
+  },
+  {
+   "UrlName": "2022-DON369",
+   "PublicationDateAndTime": "2022-04-27T18:00:00Z",
+   "Title": "Multi-country outbreak of Salmonella Typhimurium linked to chocolate products – Europe and the United States of America"
+  },
+  {
+   "UrlName": "2022-DON372",
+   "PublicationDateAndTime": "2022-04-27T18:00:00Z",
+   "Title": "Cholera – Malawi"
+  },
+  {
+   "UrlName": "2022-DON367",
+   "PublicationDateAndTime": "2022-04-25T18:00:00Z",
+   "Title": "Yellow Fever – Uganda"
+  },
+  {
+   "UrlName": "2022-DON376",
+   "PublicationDateAndTime": "2022-04-23T16:12:56Z",
+   "Title": "Multi-Country – Acute, severe hepatitis of unknown origin in children"
+  },
+  {
+   "UrlName": "2022-DON366",
+   "PublicationDateAndTime": "2022-04-15T12:50:45Z",
+   "Title": "Circulating vaccine-derived poliovirus type 3 – Israel"
+  },
+  {
+   "UrlName": "2022-DON368",
+   "PublicationDateAndTime": "2022-04-15T09:14:51Z",
+   "Title": "Acute hepatitis of unknown aetiology – the United Kingdom of Great Britain and Northern Ireland"
+  },
+  {
+   "UrlName": "2022-DON363",
+   "PublicationDateAndTime": "2022-04-07T10:22:40Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "2022-DON361",
+   "PublicationDateAndTime": "2022-03-25T10:11:00Z",
+   "Title": "Yellow Fever - Kenya"
+  },
+  {
+   "UrlName": "2022-DON364",
+   "PublicationDateAndTime": "2022-03-24T15:19:00Z",
+   "Title": "Extensively drug-resistant Shigella sonnei infections - Europe"
+  },
+  {
+   "UrlName": "2022-DON362",
+   "PublicationDateAndTime": "2022-03-24T13:07:00Z",
+   "Title": "Lassa Fever – Togo"
+  },
+  {
+   "UrlName": "wild-poliovirus-type-1-(WPV1)-malawi",
+   "PublicationDateAndTime": "2022-03-03T19:00:00Z",
+   "Title": "Wild poliovirus type 1 (WPV1) - Malawi"
+  },
+  {
+   "UrlName": "lassa-fever-united-kingdom-of-great-britain-and-northern-ireland",
+   "PublicationDateAndTime": "2022-02-21T19:00:00Z",
+   "Title": "Lassa fever – United Kingdom of Great Britain and Northern Ireland"
+  },
+  {
+   "UrlName": "lassa-fever---nigeria",
+   "PublicationDateAndTime": "2022-02-14T20:00:00Z",
+   "Title": "Lassa Fever - Nigeria"
+  },
+  {
+   "UrlName": "measles-afghanistan",
+   "PublicationDateAndTime": "2022-02-10T19:00:00Z",
+   "Title": "Measles – Afghanistan"
+  },
+  {
+   "UrlName": "dengue---timor-leste",
+   "PublicationDateAndTime": "2022-02-04T16:54:00Z",
+   "Title": "Dengue - Timor-Leste"
+  },
+  {
+   "UrlName": "cholera-benin",
+   "PublicationDateAndTime": "2022-01-25T15:18:00Z",
+   "Title": "Cholera – Benin"
+  },
+  {
+   "UrlName": "2022-DON352",
+   "PublicationDateAndTime": "2022-01-17T11:17:41Z",
+   "Title": "Hepatitis E – Chad"
+  },
+  {
+   "UrlName": "influenza-a-(h5)---united-kingdom-of-great-britain-and-northern-ireland",
+   "PublicationDateAndTime": "2022-01-14T14:51:00Z",
+   "Title": "Influenza A (H5) - United Kingdom of Great Britain and Northern Ireland"
+  },
+  {
+   "UrlName": "yellow-fever---west-and-central-africa",
+   "PublicationDateAndTime": "2021-12-23T20:00:00Z",
+   "Title": "Yellow Fever - West and Central Africa"
+  },
+  {
+   "UrlName": "hepatitis-e-virus-republic-of-south-sudan",
+   "PublicationDateAndTime": "2021-12-23T16:57:00Z",
+   "Title": "Hepatitis E Virus – Republic of South Sudan"
+  },
+  {
+   "UrlName": "2021-DON351",
+   "PublicationDateAndTime": "2021-12-16T18:10:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "cholera-cameroon",
+   "PublicationDateAndTime": "2021-12-16T11:41:00Z",
+   "Title": "Cholera – Cameroon"
+  },
+  {
+   "UrlName": "dengue-fever-pakistan",
+   "PublicationDateAndTime": "2021-12-14T17:16:00Z",
+   "Title": "Dengue fever – Pakistan"
+  },
+  {
+   "UrlName": "middle-east-respiratory-syndrome-coronavirus-(mers-cov)-united-arab-emirates",
+   "PublicationDateAndTime": "2021-12-13T13:57:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – United Arab Emirates"
+  },
+  {
+   "UrlName": "circulating-vaccine-derived-poliovirus-type-2-(cvdpv2)-yemen",
+   "PublicationDateAndTime": "2021-12-09T14:13:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 (cVDPV2) – Yemen"
+  },
+  {
+   "UrlName": "yellow-fever---ghana",
+   "PublicationDateAndTime": "2021-12-01T19:43:00Z",
+   "Title": "Yellow Fever - Ghana"
+  },
+  {
+   "UrlName": "2021-DON344",
+   "PublicationDateAndTime": "2021-11-25T19:00:00Z",
+   "Title": "Monkeypox - United States of America"
+  },
+  {
+   "UrlName": "circulating-vaccine-derived-poliovirus-type-2-(cvdpv2)-ukraine",
+   "PublicationDateAndTime": "2021-10-22T13:08:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 (cVDPV2) – Ukraine"
+  },
+  {
+   "UrlName": "zika-virus-disease-india",
+   "PublicationDateAndTime": "2021-10-14T10:23:00Z",
+   "Title": "Zika Virus Disease – India"
+  },
+  {
+   "UrlName": "yellow-fever---bolivarian-republic-of-venezuela",
+   "PublicationDateAndTime": "2021-10-13T19:00:00Z",
+   "Title": "Yellow Fever - Venezuela (Bolivarian Republic of)"
+  },
+  {
+   "UrlName": "ebola-virus-disease-democratic-republic-of-the-congo_1",
+   "PublicationDateAndTime": "2021-10-10T17:17:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2021-DON336",
+   "PublicationDateAndTime": "2021-10-01T16:37:00Z",
+   "Title": "Yellow Fever – Nigeria"
+  },
+  {
+   "UrlName": "plague---madagascar",
+   "PublicationDateAndTime": "2021-10-01T07:54:00Z",
+   "Title": "Plague - Madagascar"
+  },
+  {
+   "UrlName": "nipah-virus-disease---india",
+   "PublicationDateAndTime": "2021-09-24T16:18:00Z",
+   "Title": "Nipah virus disease - India"
+  },
+  {
+   "UrlName": "2021-DON334",
+   "PublicationDateAndTime": "2021-09-20T18:00:00Z",
+   "Title": "Meningitis - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "marburg-virus-disease---guinea",
+   "PublicationDateAndTime": "2021-09-17T19:04:00Z",
+   "Title": "Marburg virus disease - Guinea"
+  },
+  {
+   "UrlName": "2021-DON333",
+   "PublicationDateAndTime": "2021-08-17T18:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "human-infection-with-avian-influenza-a(h5n1)-ｰ-india",
+   "PublicationDateAndTime": "2021-08-16T18:00:00Z",
+   "Title": "Human infection with avian influenza A(H5N1) ｰ India"
+  },
+  {
+   "UrlName": "2021-DON331",
+   "PublicationDateAndTime": "2021-08-09T19:00:00Z",
+   "Title": "Marburg virus disease - Guinea"
+  },
+  {
+   "UrlName": "monkeypox---the-united-states-of-america",
+   "PublicationDateAndTime": "2021-07-27T18:00:00Z",
+   "Title": "Monkeypox - the United States of America"
+  },
+  {
+   "UrlName": "monkeypox---united-kingdom-of-great-britain-and-northern-ireland",
+   "PublicationDateAndTime": "2021-07-08T18:00:00Z",
+   "Title": "Monkeypox - United Kingdom of Great Britain and Northern Ireland"
+  },
+  {
+   "UrlName": "2021-DON328",
+   "PublicationDateAndTime": "2021-06-19T19:00:00Z",
+   "Title": "Ebola virus disease – Guinea"
+  },
+  {
+   "UrlName": "monkeypox---united-kingdom-of-great-britain-and-northern-ireland-ex-nigeria",
+   "PublicationDateAndTime": "2021-06-11T19:00:00Z",
+   "Title": "Monkeypox - United Kingdom of Great Britain and Northern Ireland ex Nigeria"
+  },
+  {
+   "UrlName": "human-infection-with-avian-influenza-a(h10n3)-china",
+   "PublicationDateAndTime": "2021-06-10T15:02:00Z",
+   "Title": "Human infection with avian influenza A(H10N3) – China"
+  },
+  {
+   "UrlName": "2021-DON325",
+   "PublicationDateAndTime": "2021-05-04T19:00:00Z",
+   "Title": "Ebola virus disease- Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2021-DON317",
+   "PublicationDateAndTime": "2021-04-14T18:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV)"
+  },
+  {
+   "UrlName": "circulating-vaccine-derived-poliovirus-type-2-global-update",
+   "PublicationDateAndTime": "2021-03-26T14:08:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 – Global update"
+  },
+  {
+   "UrlName": "2021-DON314",
+   "PublicationDateAndTime": "2021-03-17T19:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – United Arab Emirates"
+  },
+  {
+   "UrlName": "2021-DON313",
+   "PublicationDateAndTime": "2021-02-26T19:00:00Z",
+   "Title": "Human infection with avian influenza A (H5N8) - Russian Federation"
+  },
+  {
+   "UrlName": "2021-DON312",
+   "PublicationDateAndTime": "2021-02-17T19:00:00Z",
+   "Title": "Ebola virus disease – Guinea"
+  },
+  {
+   "UrlName": "2021-DON311",
+   "PublicationDateAndTime": "2021-02-12T19:00:00Z",
+   "Title": "Rift Valley fever – Kenya"
+  }
+ ]
+}

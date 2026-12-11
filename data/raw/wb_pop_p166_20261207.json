@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 166,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2025",
+   "value": 9492,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2024",
+   "value": 9646,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2023",
+   "value": 9816,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2022",
+   "value": 9992,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2021",
+   "value": 10194,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2020",
+   "value": 10399,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2019",
+   "value": 10581,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2018",
+   "value": 10751,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2017",
+   "value": 10869,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2016",
+   "value": 10930,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2015",
+   "value": 10963,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2014",
+   "value": 10984,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2013",
+   "value": 11001,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2012",
+   "value": 10934,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2011",
+   "value": 10780,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2010",
+   "value": 10614,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2009",
+   "value": 10461,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2008",
+   "value": 10321,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2007",
+   "value": 10182,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2006",
+   "value": 10056,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2005",
+   "value": 9940,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2004",
+   "value": 9816,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2003",
+   "value": 9695,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2002",
+   "value": 9623,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2001",
+   "value": 9586,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "2000",
+   "value": 9544,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1999",
+   "value": 9496,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1998",
+   "value": 9451,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1997",
+   "value": 9400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1996",
+   "value": 9342,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1995",
+   "value": 9280,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1994",
+   "value": 9207,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1993",
+   "value": 9126,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1992",
+   "value": 9038,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1991",
+   "value": 8928,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1990",
+   "value": 8798,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1989",
+   "value": 8662,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1988",
+   "value": 8518,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1987",
+   "value": 8371,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1986",
+   "value": 8217,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1985",
+   "value": 8046,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1984",
+   "value": 7902,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1983",
+   "value": 7789,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1982",
+   "value": 7664,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1981",
+   "value": 7526,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1980",
+   "value": 7366,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1979",
+   "value": 7184,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1978",
+   "value": 6957,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1977",
+   "value": 6686,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1976",
+   "value": 6404,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1975",
+   "value": 6117,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1974",
+   "value": 5822,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1973",
+   "value": 5681,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1972",
+   "value": 5692,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1971",
+   "value": 5685,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1970",
+   "value": 5663,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1969",
+   "value": 5631,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1968",
+   "value": 5624,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1967",
+   "value": 5652,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1966",
+   "value": 5686,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1965",
+   "value": 5715,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1964",
+   "value": 5752,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1963",
+   "value": 5751,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1962",
+   "value": 5699,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1961",
+   "value": 5648,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TV",
+    "value": "Tuvalu"
+   },
+   "countryiso3code": "TUV",
+   "date": "1960",
+   "value": 5598,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2025",
+   "value": 51384894,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2024",
+   "value": 50015092,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2023",
+   "value": 48656601,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2022",
+   "value": 47312719,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2021",
+   "value": 45910930,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2020",
+   "value": 44457152,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2019",
+   "value": 42999637,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2018",
+   "value": 41565831,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2017",
+   "value": 40177388,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2016",
+   "value": 38799152,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2015",
+   "value": 37531446,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2014",
+   "value": 36395539,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2013",
+   "value": 35337042,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2012",
+   "value": 34337438,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2011",
+   "value": 33354543,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2010",
+   "value": 32390802,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2009",
+   "value": 31451151,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2008",
+   "value": 30539553,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2007",
+   "value": 29653430,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2006",
+   "value": 28794003,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2005",
+   "value": 27963289,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2004",
+   "value": 27154515,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2003",
+   "value": 26352124,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2002",
+   "value": 25532870,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2001",
+   "value": 24745676,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "2000",
+   "value": 24000150,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1999",
+   "value": 23257281,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1998",
+   "value": 22515806,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1997",
+   "value": 21856046,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1996",
+   "value": 21231550,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1995",
+   "value": 20665667,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1994",
+   "value": 20108801,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1993",
+   "value": 19445161,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1992",
+   "value": 18785032,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

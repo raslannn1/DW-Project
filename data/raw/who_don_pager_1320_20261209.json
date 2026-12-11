@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2012_11_22-en",
+   "PublicationDateAndTime": "2012-11-22T00:00:00Z",
+   "Title": "Yellow fever in Sudan - update"
+  },
+  {
+   "UrlName": "2012_11_17-en",
+   "PublicationDateAndTime": "2012-11-17T00:00:00Z",
+   "Title": "Ebola in Uganda"
+  },
+  {
+   "UrlName": "2012_11_13-en",
+   "PublicationDateAndTime": "2012-11-13T00:00:00Z",
+   "Title": "Yellow fever in Sudan"
+  },
+  {
+   "UrlName": "2012_11_01-en",
+   "PublicationDateAndTime": "2012-11-01T00:00:00Z",
+   "Title": "Rift Valley fever in Mauritania"
+  },
+  {
+   "UrlName": "2012_10_31-en",
+   "PublicationDateAndTime": "2012-10-31T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Uganda - update"
+  },
+  {
+   "UrlName": "2012_10_26-en",
+   "PublicationDateAndTime": "2012-10-26T00:00:00Z",
+   "Title": "Ebola outbreak in Democratic Republic of Congo – update"
+  },
+  {
+   "UrlName": "2012_10_22-en",
+   "PublicationDateAndTime": "2012-10-22T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Uganda - update"
+  },
+  {
+   "UrlName": "2012_10_21-en",
+   "PublicationDateAndTime": "2012-10-21T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Uganda"
+  },
+  {
+   "UrlName": "2012_10_17-en",
+   "PublicationDateAndTime": "2012-10-17T00:00:00Z",
+   "Title": "Dengue Fever in Madeira, Portugal"
+  },
+  {
+   "UrlName": "2012_10_10-en",
+   "PublicationDateAndTime": "2012-10-10T00:00:00Z",
+   "Title": "Novel coronavirus infection - update"
+  },
+  {
+   "UrlName": "2012DON034",
+   "PublicationDateAndTime": "2012-10-08T10:00:00Z",
+   "Title": "Cholera - Sierra Leone"
+  },
+  {
+   "UrlName": "2012_10_08a-en",
+   "PublicationDateAndTime": "2012-10-08T00:00:00Z",
+   "Title": "Ebola outbreak in Democratic Republic of Congo – update"
+  },
+  {
+   "UrlName": "2012_10_04-en",
+   "PublicationDateAndTime": "2012-10-04T00:00:00Z",
+   "Title": "End of Ebola outbreak in Uganda"
+  },
+  {
+   "UrlName": "2012_09_29-en",
+   "PublicationDateAndTime": "2012-09-29T00:00:00Z",
+   "Title": "Novel coronavirus infection - update - revised interim case definition"
+  },
+  {
+   "UrlName": "2012_09_28-en",
+   "PublicationDateAndTime": "2012-09-28T00:00:00Z",
+   "Title": "Novel coronavirus infection - update"
+  },
+  {
+   "UrlName": "2012_09_27-en",
+   "PublicationDateAndTime": "2012-09-27T00:00:00Z",
+   "Title": "Ebola outbreak in Democratic Republic of Congo – update"
+  },
+  {
+   "UrlName": "2012_09_25-en",
+   "PublicationDateAndTime": "2012-09-25T00:00:00Z",
+   "Title": "Novel coronavirus infection - update"
+  },
+  {
+   "UrlName": "2012_09_23-en",
+   "PublicationDateAndTime": "2012-09-23T00:00:00Z",
+   "Title": "Novel coronavirus infection in the United Kingdom"
+  },
+  {
+   "UrlName": "2012DON033",
+   "PublicationDateAndTime": "2012-09-18T10:00:00Z",
+   "Title": "Ebola - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2012_09_18b-en",
+   "PublicationDateAndTime": "2012-09-18T00:00:00Z",
+   "Title": "Cholera in Sierra Leone - update"
+  },
+  {
+   "UrlName": "2012_09_14-en",
+   "PublicationDateAndTime": "2012-09-14T00:00:00Z",
+   "Title": "Ebola outbreak in Democratic Republic of Congo – update"
+  },
+  {
+   "UrlName": "2012_09_12-en",
+   "PublicationDateAndTime": "2012-09-12T00:00:00Z",
+   "Title": "Hantavirus pulmonary syndrome – Yosemite National Park, United States of America – update"
+  },
+  {
+   "UrlName": "2012_09_08-en",
+   "PublicationDateAndTime": "2012-09-08T00:00:00Z",
+   "Title": "Cholera in Sierra Leone - update"
+  },
+  {
+   "UrlName": "2012_09_05-en",
+   "PublicationDateAndTime": "2012-09-05T00:00:00Z",
+   "Title": "Ebola outbreak in Democratic Republic of Congo – update"
+  },
+  {
+   "UrlName": "2012_09_04-en",
+   "PublicationDateAndTime": "2012-09-04T00:00:00Z",
+   "Title": "Hantavirus pulmonary syndrome – Yosemite National Park, United States of America"
+  },
+  {
+   "UrlName": "2012_09_03-en",
+   "PublicationDateAndTime": "2012-09-03T00:00:00Z",
+   "Title": "Ebola in Uganda – update"
+  },
+  {
+   "UrlName": "2012_08_30-en",
+   "PublicationDateAndTime": "2012-08-30T00:00:00Z",
+   "Title": "Ebola outbreak in Democratic Republic of Congo - update"
+  },
+  {
+   "UrlName": "2012_08_30a-en",
+   "PublicationDateAndTime": "2012-08-30T00:00:00Z",
+   "Title": "Cholera in Sierra Leone - update"
+  },
+  {
+   "UrlName": "2012_08_22-en",
+   "PublicationDateAndTime": "2012-08-22T00:00:00Z",
+   "Title": "Cholera in Sierra Leone"
+  },
+  {
+   "UrlName": "2012_08_21-en",
+   "PublicationDateAndTime": "2012-08-21T00:00:00Z",
+   "Title": "Ebola outbreak in Democratic Republic of Congo - update"
+  },
+  {
+   "UrlName": "2012_08_17-en",
+   "PublicationDateAndTime": "2012-08-17T00:00:00Z",
+   "Title": "Ebola in Uganda – update"
+  },
+  {
+   "UrlName": "2012_08_18-en",
+   "PublicationDateAndTime": "2012-08-17T00:00:00Z",
+   "Title": "Ebola outbreak in Democratic Republic of Congo"
+  },
+  {
+   "UrlName": "2012_08_14-en",
+   "PublicationDateAndTime": "2012-08-14T00:00:00Z",
+   "Title": "Ebola in Uganda – update"
+  },
+  {
+   "UrlName": "ebola---uganda",
+   "PublicationDateAndTime": "2012-08-10T10:00:00Z",
+   "Title": "Ebola - Uganda"
+  },
+  {
+   "UrlName": "2012_08_10b-en",
+   "PublicationDateAndTime": "2012-08-10T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update"
+  },
+  {
+   "UrlName": "2012_08_03-en",
+   "PublicationDateAndTime": "2012-08-03T00:00:00Z",
+   "Title": "Ebola in Uganda – update"
+  },
+  {
+   "UrlName": "2012_07_29-en",
+   "PublicationDateAndTime": "2012-07-29T00:00:00Z",
+   "Title": "Ebola in Uganda"
+  },
+  {
+   "UrlName": "2012_07_23-en",
+   "PublicationDateAndTime": "2012-07-23T00:00:00Z",
+   "Title": "Cholera outbreaks in the Democratic Republic of Congo (DRC)"
+  },
+  {
+   "UrlName": "2012_07_13-en",
+   "PublicationDateAndTime": "2012-07-13T00:00:00Z",
+   "Title": "Severe complications of hand, foot and mouth disease (HFMD) caused by EV-71 in Cambodia – conclusion of the joint investigation"
+  },
+  {
+   "UrlName": "2012_07_09-en",
+   "PublicationDateAndTime": "2012-07-09T00:00:00Z",
+   "Title": "Undiagnosed illness in Cambodia - update"
+  }
+ ]
+}

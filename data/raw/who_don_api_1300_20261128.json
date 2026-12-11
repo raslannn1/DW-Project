@@ -1,0 +1,505 @@
+{
+ "@odata.context": "http://www.who.int/api/news/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "value": [
+  {
+   "UrlName": "2013_03_23-en",
+   "PublicationDateAndTime": "2013-03-23T00:00:00Z",
+   "Title": "Novel coronavirus infection - update"
+  },
+  {
+   "UrlName": "2013_03_12-en",
+   "PublicationDateAndTime": "2013-03-12T00:00:00Z",
+   "Title": "Novel coronavirus infection - update"
+  },
+  {
+   "UrlName": "2013_03_06-en",
+   "PublicationDateAndTime": "2013-03-06T00:00:00Z",
+   "Title": "Novel coronavirus infection - update"
+  },
+  {
+   "UrlName": "2013_02_21-en",
+   "PublicationDateAndTime": "2013-02-21T00:00:00Z",
+   "Title": "Novel coronavirus infection - update"
+  },
+  {
+   "UrlName": "2013_02_16-en",
+   "PublicationDateAndTime": "2013-02-16T00:00:00Z",
+   "Title": "Novel coronavirus infection – update"
+  },
+  {
+   "UrlName": "2013_02_14-en",
+   "PublicationDateAndTime": "2013-02-14T00:00:00Z",
+   "Title": "Yellow fever in Chad"
+  },
+  {
+   "UrlName": "2013_02_13-en",
+   "PublicationDateAndTime": "2013-02-13T00:00:00Z",
+   "Title": "Novel coronavirus infection – update"
+  },
+  {
+   "UrlName": "2013_02_12-en",
+   "PublicationDateAndTime": "2013-02-12T00:00:00Z",
+   "Title": "Polio in Niger"
+  },
+  {
+   "UrlName": "2013DON018",
+   "PublicationDateAndTime": "2013-02-11T11:00:00Z",
+   "Title": "Wild poliovirus type 1 - Egypt"
+  },
+  {
+   "UrlName": "2013_02_11b-en",
+   "PublicationDateAndTime": "2013-02-11T00:00:00Z",
+   "Title": "Novel coronavirus infection – update"
+  },
+  {
+   "UrlName": "2013_02_01-en",
+   "PublicationDateAndTime": "2013-02-01T00:00:00Z",
+   "Title": "Avian influenza – situation in Cambodia – update"
+  },
+  {
+   "UrlName": "2012_12_12-en",
+   "PublicationDateAndTime": "2012-12-12T00:00:00Z",
+   "Title": "Yellow fever in the Republic of Congo"
+  },
+  {
+   "UrlName": "2012_12_06-en",
+   "PublicationDateAndTime": "2012-12-06T00:00:00Z",
+   "Title": "Yellow fever in Sudan - update"
+  },
+  {
+   "UrlName": "2012DON028",
+   "PublicationDateAndTime": "2012-11-30T11:00:00Z",
+   "Title": "Novel coronavirus infection - Saudi Arabia and Jordan"
+  },
+  {
+   "UrlName": "2012_11_30_ebola-en",
+   "PublicationDateAndTime": "2012-11-30T00:00:00Z",
+   "Title": "Ebola in Uganda - update"
+  },
+  {
+   "UrlName": "novel-coronavirus-infection---saudi-arabia-and-qatar",
+   "PublicationDateAndTime": "2012-11-23T11:00:00Z",
+   "Title": "Novel coronavirus infection - Saudi Arabia and Qatar"
+  },
+  {
+   "UrlName": "2012_11_23_ebola-en",
+   "PublicationDateAndTime": "2012-11-23T00:00:00Z",
+   "Title": "Ebola in Uganda"
+  },
+  {
+   "UrlName": "2012_11_23_update-en",
+   "PublicationDateAndTime": "2012-11-23T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Uganda - update"
+  },
+  {
+   "UrlName": "2012_11_22-en",
+   "PublicationDateAndTime": "2012-11-22T00:00:00Z",
+   "Title": "Yellow fever in Sudan - update"
+  },
+  {
+   "UrlName": "2012_11_17-en",
+   "PublicationDateAndTime": "2012-11-17T00:00:00Z",
+   "Title": "Ebola in Uganda"
+  },
+  {
+   "UrlName": "2012_11_13-en",
+   "PublicationDateAndTime": "2012-11-13T00:00:00Z",
+   "Title": "Yellow fever in Sudan"
+  },
+  {
+   "UrlName": "2012_11_01-en",
+   "PublicationDateAndTime": "2012-11-01T00:00:00Z",
+   "Title": "Rift Valley fever in Mauritania"
+  },
+  {
+   "UrlName": "2012_10_31-en",
+   "PublicationDateAndTime": "2012-10-31T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Uganda - update"
+  },
+  {
+   "UrlName": "2012_10_26-en",
+   "PublicationDateAndTime": "2012-10-26T00:00:00Z",
+   "Title": "Ebola outbreak in Democratic Republic of Congo – update"
+  },
+  {
+   "UrlName": "2012_10_22-en",
+   "PublicationDateAndTime": "2012-10-22T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Uganda - update"
+  },
+  {
+   "UrlName": "2012_10_21-en",
+   "PublicationDateAndTime": "2012-10-21T00:00:00Z",
+   "Title": "Marburg haemorrhagic fever in Uganda"
+  },
+  {
+   "UrlName": "2012_10_17-en",
+   "PublicationDateAndTime": "2012-10-17T00:00:00Z",
+   "Title": "Dengue Fever in Madeira, Portugal"
+  },
+  {
+   "UrlName": "2012_10_10-en",
+   "PublicationDateAndTime": "2012-10-10T00:00:00Z",
+   "Title": "Novel coronavirus infection - update"
+  },
+  {
+   "UrlName": "2012DON034",
+   "PublicationDateAndTime": "2012-10-08T10:00:00Z",
+   "Title": "Cholera - Sierra Leone"
+  },
+  {
+   "UrlName": "2012_10_08a-en",
+   "PublicationDateAndTime": "2012-10-08T00:00:00Z",
+   "Title": "Ebola outbreak in Democratic Republic of Congo – update"
+  },
+  {
+   "UrlName": "2012_10_04-en",
+   "PublicationDateAndTime": "2012-10-04T00:00:00Z",
+   "Title": "End of Ebola outbreak in Uganda"
+  },
+  {
+   "UrlName": "2012_09_29-en",
+   "PublicationDateAndTime": "2012-09-29T00:00:00Z",
+   "Title": "Novel coronavirus infection - update - revised interim case definition"
+  },
+  {
+   "UrlName": "2012_09_28-en",
+   "PublicationDateAndTime": "2012-09-28T00:00:00Z",
+   "Title": "Novel coronavirus infection - update"
+  },
+  {
+   "UrlName": "2012_09_27-en",
+   "PublicationDateAndTime": "2012-09-27T00:00:00Z",
+   "Title": "Ebola outbreak in Democratic Republic of Congo – update"
+  },
+  {
+   "UrlName": "2012_09_25-en",
+   "PublicationDateAndTime": "2012-09-25T00:00:00Z",
+   "Title": "Novel coronavirus infection - update"
+  },
+  {
+   "UrlName": "2012_09_23-en",
+   "PublicationDateAndTime": "2012-09-23T00:00:00Z",
+   "Title": "Novel coronavirus infection in the United Kingdom"
+  },
+  {
+   "UrlName": "2012DON033",
+   "PublicationDateAndTime": "2012-09-18T10:00:00Z",
+   "Title": "Ebola - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2012_09_18b-en",
+   "PublicationDateAndTime": "2012-09-18T00:00:00Z",
+   "Title": "Cholera in Sierra Leone - update"
+  },
+  {
+   "UrlName": "2012_09_14-en",
+   "PublicationDateAndTime": "2012-09-14T00:00:00Z",
+   "Title": "Ebola outbreak in Democratic Republic of Congo – update"
+  },
+  {
+   "UrlName": "2012_09_12-en",
+   "PublicationDateAndTime": "2012-09-12T00:00:00Z",
+   "Title": "Hantavirus pulmonary syndrome – Yosemite National Park, United States of America – update"
+  },
+  {
+   "UrlName": "2012_09_08-en",
+   "PublicationDateAndTime": "2012-09-08T00:00:00Z",
+   "Title": "Cholera in Sierra Leone - update"
+  },
+  {
+   "UrlName": "2012_09_05-en",
+   "PublicationDateAndTime": "2012-09-05T00:00:00Z",
+   "Title": "Ebola outbreak in Democratic Republic of Congo – update"
+  },
+  {
+   "UrlName": "2012_09_04-en",
+   "PublicationDateAndTime": "2012-09-04T00:00:00Z",
+   "Title": "Hantavirus pulmonary syndrome – Yosemite National Park, United States of America"
+  },
+  {
+   "UrlName": "2012_09_03-en",
+   "PublicationDateAndTime": "2012-09-03T00:00:00Z",
+   "Title": "Ebola in Uganda – update"
+  },
+  {
+   "UrlName": "2012_08_30-en",
+   "PublicationDateAndTime": "2012-08-30T00:00:00Z",
+   "Title": "Ebola outbreak in Democratic Republic of Congo - update"
+  },
+  {
+   "UrlName": "2012_08_30a-en",
+   "PublicationDateAndTime": "2012-08-30T00:00:00Z",
+   "Title": "Cholera in Sierra Leone - update"
+  },
+  {
+   "UrlName": "2012_08_22-en",
+   "PublicationDateAndTime": "2012-08-22T00:00:00Z",
+   "Title": "Cholera in Sierra Leone"
+  },
+  {
+   "UrlName": "2012_08_21-en",
+   "PublicationDateAndTime": "2012-08-21T00:00:00Z",
+   "Title": "Ebola outbreak in Democratic Republic of Congo - update"
+  },
+  {
+   "UrlName": "2012_08_17-en",
+   "PublicationDateAndTime": "2012-08-17T00:00:00Z",
+   "Title": "Ebola in Uganda – update"
+  },
+  {
+   "UrlName": "2012_08_18-en",
+   "PublicationDateAndTime": "2012-08-17T00:00:00Z",
+   "Title": "Ebola outbreak in Democratic Republic of Congo"
+  },
+  {
+   "UrlName": "2012_08_14-en",
+   "PublicationDateAndTime": "2012-08-14T00:00:00Z",
+   "Title": "Ebola in Uganda – update"
+  },
+  {
+   "UrlName": "ebola---uganda",
+   "PublicationDateAndTime": "2012-08-10T10:00:00Z",
+   "Title": "Ebola - Uganda"
+  },
+  {
+   "UrlName": "2012_08_10b-en",
+   "PublicationDateAndTime": "2012-08-10T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update"
+  },
+  {
+   "UrlName": "2012_08_03-en",
+   "PublicationDateAndTime": "2012-08-03T00:00:00Z",
+   "Title": "Ebola in Uganda – update"
+  },
+  {
+   "UrlName": "2012_07_29-en",
+   "PublicationDateAndTime": "2012-07-29T00:00:00Z",
+   "Title": "Ebola in Uganda"
+  },
+  {
+   "UrlName": "2012_07_23-en",
+   "PublicationDateAndTime": "2012-07-23T00:00:00Z",
+   "Title": "Cholera outbreaks in the Democratic Republic of Congo (DRC)"
+  },
+  {
+   "UrlName": "2012_07_13-en",
+   "PublicationDateAndTime": "2012-07-13T00:00:00Z",
+   "Title": "Severe complications of hand, foot and mouth disease (HFMD) caused by EV-71 in Cambodia – conclusion of the joint investigation"
+  },
+  {
+   "UrlName": "2012_07_09-en",
+   "PublicationDateAndTime": "2012-07-09T00:00:00Z",
+   "Title": "Undiagnosed illness in Cambodia - update"
+  },
+  {
+   "UrlName": "2012_07_06a-en",
+   "PublicationDateAndTime": "2012-07-06T00:00:00Z",
+   "Title": "Undiagnosed illness in Cambodia - update"
+  },
+  {
+   "UrlName": "2012_07_06-en",
+   "PublicationDateAndTime": "2012-07-06T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update"
+  },
+  {
+   "UrlName": "2012_07_04-en",
+   "PublicationDateAndTime": "2012-07-04T00:00:00Z",
+   "Title": "Undiagnosed illness in Cambodia"
+  },
+  {
+   "UrlName": "2012_06_07-en",
+   "PublicationDateAndTime": "2012-06-07T00:00:00Z",
+   "Title": "Avian influenza – situation in Egypt – update"
+  },
+  {
+   "UrlName": "2012_06_05-en",
+   "PublicationDateAndTime": "2012-06-05T00:00:00Z",
+   "Title": "Avian influenza - situation in China, Hong Kong Special Administrative Region (Hong Kong, SAR) - update"
+  },
+  {
+   "UrlName": "2012_05_29-en",
+   "PublicationDateAndTime": "2012-05-29T00:00:00Z",
+   "Title": "Avian influenza – situation in Cambodia – update"
+  },
+  {
+   "UrlName": "2012_05_24-en",
+   "PublicationDateAndTime": "2012-05-24T00:00:00Z",
+   "Title": "Meningococcal disease: situation in the African Meningitis Belt"
+  },
+  {
+   "UrlName": "2012_05_02-en",
+   "PublicationDateAndTime": "2012-05-02T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update"
+  },
+  {
+   "UrlName": "2012_04_12-en",
+   "PublicationDateAndTime": "2012-04-12T00:00:00Z",
+   "Title": "Avian influenza – situation in Egypt – update"
+  },
+  {
+   "UrlName": "2012_04_05-en",
+   "PublicationDateAndTime": "2012-04-05T00:00:00Z",
+   "Title": "Avian influenza – situation in Cambodia – update"
+  },
+  {
+   "UrlName": "2012_04_04-en",
+   "PublicationDateAndTime": "2012-04-04T00:00:00Z",
+   "Title": "Lassa fever in Nigeria"
+  },
+  {
+   "UrlName": "2012_04_02-en",
+   "PublicationDateAndTime": "2012-04-02T00:00:00Z",
+   "Title": "Avian influenza – situation in Egypt – update"
+  },
+  {
+   "UrlName": "2012_03_26-en",
+   "PublicationDateAndTime": "2012-03-26T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update"
+  },
+  {
+   "UrlName": "2012_03_23-en",
+   "PublicationDateAndTime": "2012-03-23T00:00:00Z",
+   "Title": "Meningococcal disease: situation in the African Meningitis Belt"
+  },
+  {
+   "UrlName": "2012_03_19-en",
+   "PublicationDateAndTime": "2012-03-19T00:00:00Z",
+   "Title": "Avian influenza – situation in Egypt – update"
+  },
+  {
+   "UrlName": "2012DON031",
+   "PublicationDateAndTime": "2012-03-12T11:00:00Z",
+   "Title": "Influenza A(H5N1) virus - Viet Nam"
+  },
+  {
+   "UrlName": "2012_03_12b-en",
+   "PublicationDateAndTime": "2012-03-12T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update"
+  },
+  {
+   "UrlName": "2012_03_07-en",
+   "PublicationDateAndTime": "2012-03-07T00:00:00Z",
+   "Title": "Avian influenza – situation in Bangladesh – update"
+  },
+  {
+   "UrlName": "2012_03_05-en",
+   "PublicationDateAndTime": "2012-03-05T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam – update"
+  },
+  {
+   "UrlName": "2012_03_02-en",
+   "PublicationDateAndTime": "2012-03-02T00:00:00Z",
+   "Title": "Avian influenza – situation in Bangladesh"
+  },
+  {
+   "UrlName": "2012_03_01-en",
+   "PublicationDateAndTime": "2012-03-01T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update"
+  },
+  {
+   "UrlName": "2012_02_28-en",
+   "PublicationDateAndTime": "2012-02-28T00:00:00Z",
+   "Title": "Avian influenza – situation in Egypt – update"
+  },
+  {
+   "UrlName": "2012_02_24-en",
+   "PublicationDateAndTime": "2012-02-24T00:00:00Z",
+   "Title": "Avian influenza – situation in Egypt – update"
+  },
+  {
+   "UrlName": "2012_02_22-en",
+   "PublicationDateAndTime": "2012-02-22T00:00:00Z",
+   "Title": "Avian influenza – situation in Egypt – update"
+  },
+  {
+   "UrlName": "2012_02_21-en",
+   "PublicationDateAndTime": "2012-02-21T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia – update"
+  },
+  {
+   "UrlName": "2012_02_08-en",
+   "PublicationDateAndTime": "2012-02-08T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam – update"
+  },
+  {
+   "UrlName": "2012_02_03b-en",
+   "PublicationDateAndTime": "2012-02-03T00:00:00Z",
+   "Title": "Yellow fever in Ghana"
+  },
+  {
+   "UrlName": "2012_02_03-en",
+   "PublicationDateAndTime": "2012-02-03T00:00:00Z",
+   "Title": "Yellow fever in Cameroon"
+  },
+  {
+   "UrlName": "2012_01_24-en",
+   "PublicationDateAndTime": "2012-01-24T00:00:00Z",
+   "Title": "Avian influenza - situation in China - update"
+  },
+  {
+   "UrlName": "2012_01_20-en",
+   "PublicationDateAndTime": "2012-01-20T00:00:00Z",
+   "Title": "Avian influenza – situation in Viet Nam"
+  },
+  {
+   "UrlName": "2012_01_19b-en",
+   "PublicationDateAndTime": "2012-01-19T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update"
+  },
+  {
+   "UrlName": "2012_01_19-en",
+   "PublicationDateAndTime": "2012-01-19T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia - update"
+  },
+  {
+   "UrlName": "2012_01_18-en",
+   "PublicationDateAndTime": "2012-01-18T00:00:00Z",
+   "Title": "Avian influenza – situation in Cambodia – update"
+  },
+  {
+   "UrlName": "2012_01_17-en",
+   "PublicationDateAndTime": "2012-01-17T00:00:00Z",
+   "Title": "Silicone implants"
+  },
+  {
+   "UrlName": "2012_01_16-en",
+   "PublicationDateAndTime": "2012-01-16T00:00:00Z",
+   "Title": "Avian influenza – situation in Cambodia"
+  },
+  {
+   "UrlName": "2012_01_11-en",
+   "PublicationDateAndTime": "2012-01-11T00:00:00Z",
+   "Title": "Avian influenza – situation in Indonesia"
+  },
+  {
+   "UrlName": "2012_01_05b-en",
+   "PublicationDateAndTime": "2012-01-05T00:00:00Z",
+   "Title": "Avian influenza - situation in China"
+  },
+  {
+   "UrlName": "2012_01_05-en",
+   "PublicationDateAndTime": "2012-01-05T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt"
+  },
+  {
+   "UrlName": "2011_12_21-en",
+   "PublicationDateAndTime": "2011-12-21T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 59"
+  },
+  {
+   "UrlName": "2011_12_15-en",
+   "PublicationDateAndTime": "2011-12-15T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 58"
+  },
+  {
+   "UrlName": "2011_12_01-en",
+   "PublicationDateAndTime": "2011-12-01T00:00:00Z",
+   "Title": "Yellow Fever in Senegal"
+  },
+  {
+   "UrlName": "2011_11_29-en",
+   "PublicationDateAndTime": "2011-11-29T00:00:00Z",
+   "Title": "Avian influenza - situation in Egypt - update 57"
+  }
+ ]
+}

@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 167,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1991",
+   "value": 18155901,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1990",
+   "value": 17569897,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1989",
+   "value": 17010698,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1988",
+   "value": 16470483,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1987",
+   "value": 15954170,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1986",
+   "value": 15467579,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1985",
+   "value": 15023681,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1984",
+   "value": 14607677,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1983",
+   "value": 14221881,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1982",
+   "value": 13873631,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1981",
+   "value": 13556452,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1980",
+   "value": 13275741,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1979",
+   "value": 13002163,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1978",
+   "value": 12692113,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1977",
+   "value": 12359669,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1976",
+   "value": 12037294,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1975",
+   "value": 11725240,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1974",
+   "value": 11424846,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1973",
+   "value": 11144236,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1972",
+   "value": 10885796,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1971",
+   "value": 10618206,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1970",
+   "value": 10321603,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1969",
+   "value": 10014858,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1968",
+   "value": 9708632,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1967",
+   "value": 9408924,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1966",
+   "value": 9122864,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1965",
+   "value": 8849203,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1964",
+   "value": 8586363,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1963",
+   "value": 8333663,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1962",
+   "value": 8092231,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1961",
+   "value": 7862217,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UG",
+    "value": "Uganda"
+   },
+   "countryiso3code": "UGA",
+   "date": "1960",
+   "value": 7640973,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2025",
+   "value": 38980376,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2024",
+   "value": 37860221,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2023",
+   "value": 37732836,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2022",
+   "value": 41048766,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2021",
+   "value": 44298640,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2020",
+   "value": 44680014,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2019",
+   "value": 44957458,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2018",
+   "value": 45208907,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2017",
+   "value": 45436041,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2016",
+   "value": 45616832,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2015",
+   "value": 45784896,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2014",
+   "value": 45972380,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2013",
+   "value": 46126770,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2012",
+   "value": 46210056,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2011",
+   "value": 46307853,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2010",
+   "value": 46456003,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2009",
+   "value": 46623731,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2008",
+   "value": 46819175,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2007",
+   "value": 47062798,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2006",
+   "value": 47278694,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2005",
+   "value": 47585556,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2004",
+   "value": 47979507,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2003",
+   "value": 48315136,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2002",
+   "value": 48677281,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2001",
+   "value": 49106855,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "2000",
+   "value": 49556660,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1999",
+   "value": 49976446,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1998",
+   "value": 50379731,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1997",
+   "value": 50786885,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1996",
+   "value": 51226109,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1995",
+   "value": 51665539,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1994",
+   "value": 52075998,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1993",
+   "value": 52350126,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1992",
+   "value": 52323671,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1991",
+   "value": 52170961,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1990",
+   "value": 52054092,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1989",
+   "value": 51917817,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1988",
+   "value": 51724853,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1987",
+   "value": 51515732,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1986",
+   "value": 51318745,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1985",
+   "value": 51108770,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1984",
+   "value": 50887599,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1983",
+   "value": 50637029,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1982",
+   "value": 50402724,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1981",
+   "value": 50189281,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1980",
+   "value": 49955152,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1979",
+   "value": 49721381,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1978",
+   "value": 49521243,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1977",
+   "value": 49336481,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1976",
+   "value": 49120842,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1975",
+   "value": 48865229,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1974",
+   "value": 48576570,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1973",
+   "value": 48277121,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1972",
+   "value": 47946893,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1971",
+   "value": 47573287,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1970",
+   "value": 47261306,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1969",
+   "value": 46976256,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1968",
+   "value": 46614325,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1967",
+   "value": 46215988,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1966",
+   "value": 45802519,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1965",
+   "value": 45386892,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1964",
+   "value": 44951156,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1963",
+   "value": 44462372,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1962",
+   "value": 43943674,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1961",
+   "value": 43399766,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "UA",
+    "value": "Ukraine"
+   },
+   "countryiso3code": "UKR",
+   "date": "1960",
+   "value": 42824093,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AE",
+    "value": "United Arab Emirates"
+   },
+   "countryiso3code": "ARE",
+   "date": "2025",
+   "value": 11513149,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AE",
+    "value": "United Arab Emirates"
+   },
+   "countryiso3code": "ARE",
+   "date": "2024",
+   "value": 10986400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

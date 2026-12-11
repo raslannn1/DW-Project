@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "yellow-fever---bolivarian-republic-of-venezuela",
+   "PublicationDateAndTime": "2021-10-13T19:00:00Z",
+   "Title": "Yellow Fever - Venezuela (Bolivarian Republic of)"
+  },
+  {
+   "UrlName": "ebola-virus-disease-democratic-republic-of-the-congo_1",
+   "PublicationDateAndTime": "2021-10-10T17:17:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2021-DON336",
+   "PublicationDateAndTime": "2021-10-01T16:37:00Z",
+   "Title": "Yellow Fever – Nigeria"
+  },
+  {
+   "UrlName": "plague---madagascar",
+   "PublicationDateAndTime": "2021-10-01T07:54:00Z",
+   "Title": "Plague - Madagascar"
+  },
+  {
+   "UrlName": "nipah-virus-disease---india",
+   "PublicationDateAndTime": "2021-09-24T16:18:00Z",
+   "Title": "Nipah virus disease - India"
+  },
+  {
+   "UrlName": "2021-DON334",
+   "PublicationDateAndTime": "2021-09-20T18:00:00Z",
+   "Title": "Meningitis - Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "marburg-virus-disease---guinea",
+   "PublicationDateAndTime": "2021-09-17T19:04:00Z",
+   "Title": "Marburg virus disease - Guinea"
+  },
+  {
+   "UrlName": "2021-DON333",
+   "PublicationDateAndTime": "2021-08-17T18:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Saudi Arabia"
+  },
+  {
+   "UrlName": "human-infection-with-avian-influenza-a(h5n1)-ｰ-india",
+   "PublicationDateAndTime": "2021-08-16T18:00:00Z",
+   "Title": "Human infection with avian influenza A(H5N1) ｰ India"
+  },
+  {
+   "UrlName": "2021-DON331",
+   "PublicationDateAndTime": "2021-08-09T19:00:00Z",
+   "Title": "Marburg virus disease - Guinea"
+  },
+  {
+   "UrlName": "monkeypox---the-united-states-of-america",
+   "PublicationDateAndTime": "2021-07-27T18:00:00Z",
+   "Title": "Monkeypox - the United States of America"
+  },
+  {
+   "UrlName": "monkeypox---united-kingdom-of-great-britain-and-northern-ireland",
+   "PublicationDateAndTime": "2021-07-08T18:00:00Z",
+   "Title": "Monkeypox - United Kingdom of Great Britain and Northern Ireland"
+  },
+  {
+   "UrlName": "2021-DON328",
+   "PublicationDateAndTime": "2021-06-19T19:00:00Z",
+   "Title": "Ebola virus disease – Guinea"
+  },
+  {
+   "UrlName": "monkeypox---united-kingdom-of-great-britain-and-northern-ireland-ex-nigeria",
+   "PublicationDateAndTime": "2021-06-11T19:00:00Z",
+   "Title": "Monkeypox - United Kingdom of Great Britain and Northern Ireland ex Nigeria"
+  },
+  {
+   "UrlName": "human-infection-with-avian-influenza-a(h10n3)-china",
+   "PublicationDateAndTime": "2021-06-10T15:02:00Z",
+   "Title": "Human infection with avian influenza A(H10N3) – China"
+  },
+  {
+   "UrlName": "2021-DON325",
+   "PublicationDateAndTime": "2021-05-04T19:00:00Z",
+   "Title": "Ebola virus disease- Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2021-DON317",
+   "PublicationDateAndTime": "2021-04-14T18:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV)"
+  },
+  {
+   "UrlName": "circulating-vaccine-derived-poliovirus-type-2-global-update",
+   "PublicationDateAndTime": "2021-03-26T14:08:00Z",
+   "Title": "Circulating vaccine-derived poliovirus type 2 – Global update"
+  },
+  {
+   "UrlName": "2021-DON314",
+   "PublicationDateAndTime": "2021-03-17T19:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – United Arab Emirates"
+  },
+  {
+   "UrlName": "2021-DON313",
+   "PublicationDateAndTime": "2021-02-26T19:00:00Z",
+   "Title": "Human infection with avian influenza A (H5N8) - Russian Federation"
+  },
+  {
+   "UrlName": "2021-DON312",
+   "PublicationDateAndTime": "2021-02-17T19:00:00Z",
+   "Title": "Ebola virus disease – Guinea"
+  },
+  {
+   "UrlName": "2021-DON311",
+   "PublicationDateAndTime": "2021-02-12T19:00:00Z",
+   "Title": "Rift Valley fever – Kenya"
+  },
+  {
+   "UrlName": "2021-DON310",
+   "PublicationDateAndTime": "2021-02-10T19:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "2021-DON309",
+   "PublicationDateAndTime": "2021-02-05T19:00:00Z",
+   "Title": "Influenza A (H3N2) variant virus – United States of America"
+  },
+  {
+   "UrlName": "2021-DON308",
+   "PublicationDateAndTime": "2021-02-01T19:00:00Z",
+   "Title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – The Kingdom of Saudi Arabia"
+  },
+  {
+   "UrlName": "cholera-togo",
+   "PublicationDateAndTime": "2021-01-04T20:00:00Z",
+   "Title": "Cholera – Togo"
+  },
+  {
+   "UrlName": "2021-DON306",
+   "PublicationDateAndTime": "2021-01-04T19:00:00Z",
+   "Title": "Influenza A(H1N2) variant virus – Brazil"
+  },
+  {
+   "UrlName": "2020-DON305",
+   "PublicationDateAndTime": "2020-12-31T19:00:00Z",
+   "Title": "SARS-CoV-2 Variants"
+  },
+  {
+   "UrlName": "2020-DON303",
+   "PublicationDateAndTime": "2020-12-29T19:00:00Z",
+   "Title": "Yellow fever – Senegal"
+  },
+  {
+   "UrlName": "2020-DON302",
+   "PublicationDateAndTime": "2020-12-23T19:00:00Z",
+   "Title": "Yellow fever – Guinea"
+  },
+  {
+   "UrlName": "2020-DON304",
+   "PublicationDateAndTime": "2020-12-21T19:00:00Z",
+   "Title": "SARS-CoV-2 Variant – United Kingdom of Great Britain and Northern Ireland"
+  },
+  {
+   "UrlName": "2020-DON301",
+   "PublicationDateAndTime": "2020-12-03T19:00:00Z",
+   "Title": "SARS-CoV-2 mink- associated variant strain – Denmark"
+  },
+  {
+   "UrlName": "2020-DON300",
+   "PublicationDateAndTime": "2020-11-27T19:00:00Z",
+   "Title": "Acute hepatitis E – Burkina Faso"
+  },
+  {
+   "UrlName": "2020-DON299",
+   "PublicationDateAndTime": "2020-11-24T19:00:00Z",
+   "Title": "Yellow fever – Nigeria"
+  },
+  {
+   "UrlName": "ebola-virus-disease-democratic-republic-of-the-congo-draft",
+   "PublicationDateAndTime": "2020-11-18T19:00:00Z",
+   "Title": "Ebola virus disease – Democratic Republic of the Congo"
+  },
+  {
+   "UrlName": "avian-influenza-a(h5n1)--lao-people-s-democratic-republic",
+   "PublicationDateAndTime": "2020-11-17T19:00:00Z",
+   "Title": "Avian Influenza A(H5N1)- Lao People's Democratic Republic"
+  },
+  {
+   "UrlName": "rift-valley-fever-mauritania",
+   "PublicationDateAndTime": "2020-11-13T19:00:00Z",
+   "Title": "Rift Valley Fever – Mauritania"
+  },
+  {
+   "UrlName": "2020-DON297",
+   "PublicationDateAndTime": "2020-11-06T19:00:00Z",
+   "Title": "SARS-CoV-2 mink-associated variant strain"
+  },
+  {
+   "UrlName": "mayaro-virus-disease---french-guiana-france",
+   "PublicationDateAndTime": "2020-10-24T18:00:00Z",
+   "Title": "Mayaro virus disease - French Guiana, France"
+  },
+  {
+   "UrlName": "oropouche-virus-disease---french-guiana-france",
+   "PublicationDateAndTime": "2020-10-13T18:00:00Z",
+   "Title": "Oropouche virus disease - French Guiana, France"
+  }
+ ]
+}

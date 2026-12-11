@@ -1,0 +1,206 @@
+{
+ "@odata.context": "http://www.who.int/api/emergencies/$metadata#diseaseoutbreaknews(Title,UrlName,PublicationDateAndTime)",
+ "@odata.count": 3211,
+ "value": [
+  {
+   "UrlName": "2004_05_11a-en",
+   "PublicationDateAndTime": "2004-05-11T00:00:00Z",
+   "Title": "Dengue fever in Indonesia - update 4"
+  },
+  {
+   "UrlName": "2004_05_05-en",
+   "PublicationDateAndTime": "2004-05-05T00:00:00Z",
+   "Title": "SARS in China: investigation continues – Update 6"
+  },
+  {
+   "UrlName": "2004_04_30-en",
+   "PublicationDateAndTime": "2004-04-30T00:00:00Z",
+   "Title": "China confirms SARS infection in another previously reported case; summary of cases to date – Update 5"
+  },
+  {
+   "UrlName": "2004_04_29-en",
+   "PublicationDateAndTime": "2004-04-29T00:00:00Z",
+   "Title": "China confirms SARS infection in two previously reported cases – update 4"
+  },
+  {
+   "UrlName": "2004_04_28-en",
+   "PublicationDateAndTime": "2004-04-28T00:00:00Z",
+   "Title": "China reports additional SARS case - update 3"
+  },
+  {
+   "UrlName": "2004_04_26-en",
+   "PublicationDateAndTime": "2004-04-26T00:00:00Z",
+   "Title": "Additional patients in China under investigation for SARS; WHO team travels to Beijing - update 2"
+  },
+  {
+   "UrlName": "2004_04_23-en",
+   "PublicationDateAndTime": "2004-04-23T00:00:00Z",
+   "Title": "China reports additional SARS cases - update"
+  },
+  {
+   "UrlName": "2004_04_22-en",
+   "PublicationDateAndTime": "2004-04-22T00:00:00Z",
+   "Title": "SARS: one suspected case reported in China"
+  },
+  {
+   "UrlName": "2004DON138",
+   "PublicationDateAndTime": "2004-04-20T10:00:00Z",
+   "Title": "Nipah virus - Bangladesh"
+  },
+  {
+   "UrlName": "2004_04_20a-en",
+   "PublicationDateAndTime": "2004-04-20T00:00:00Z",
+   "Title": "Lassa fever in Sierra Leone"
+  },
+  {
+   "UrlName": "2004DON137",
+   "PublicationDateAndTime": "2004-04-08T10:00:00Z",
+   "Title": "Dengue - Indonesia"
+  },
+  {
+   "UrlName": "2004_04_08a-en",
+   "PublicationDateAndTime": "2004-04-08T00:00:00Z",
+   "Title": "Meningococcal disease in Central African Republic"
+  },
+  {
+   "UrlName": "2004_04_08b-en",
+   "PublicationDateAndTime": "2004-04-08T00:00:00Z",
+   "Title": "Meningococcal disease in Chad"
+  },
+  {
+   "UrlName": "2004_04_05-en",
+   "PublicationDateAndTime": "2004-04-05T00:00:00Z",
+   "Title": "Avian influenza A(H7) human infections in Canada"
+  },
+  {
+   "UrlName": "2004_03_29-en",
+   "PublicationDateAndTime": "2004-03-29T00:00:00Z",
+   "Title": "Dengue fever in Indonesia - update 2"
+  },
+  {
+   "UrlName": "2004_03_26a-en",
+   "PublicationDateAndTime": "2004-03-26T00:00:00Z",
+   "Title": "Meningococcal disease in Nigeria"
+  },
+  {
+   "UrlName": "2004_03_26-en",
+   "PublicationDateAndTime": "2004-03-26T00:00:00Z",
+   "Title": "Meningococcal disease in Burkina Faso"
+  },
+  {
+   "UrlName": "2004_03_23-en",
+   "PublicationDateAndTime": "2004-03-23T00:00:00Z",
+   "Title": "Cholera in Mozambique"
+  },
+  {
+   "UrlName": "2004DON136",
+   "PublicationDateAndTime": "2004-03-22T11:00:00Z",
+   "Title": "Influenza - Global"
+  },
+  {
+   "UrlName": "2004_03_22a-en",
+   "PublicationDateAndTime": "2004-03-22T00:00:00Z",
+   "Title": "Avian influenza A(H5N1)- update 34: Situation (human) in Viet Nam"
+  },
+  {
+   "UrlName": "2004_03_17-en",
+   "PublicationDateAndTime": "2004-03-17T00:00:00Z",
+   "Title": "Avian influenza A(H5N1)- update 33: Situation (human) in Thailand"
+  },
+  {
+   "UrlName": "2004_03_11-en",
+   "PublicationDateAndTime": "2004-03-11T00:00:00Z",
+   "Title": "Yellow fever in Liberia - update 2"
+  },
+  {
+   "UrlName": "2004_03_09-en",
+   "PublicationDateAndTime": "2004-03-09T00:00:00Z",
+   "Title": "Avian influenza A(H5N1)- update 32: Situation (human) in Thailand"
+  },
+  {
+   "UrlName": "2004_03_05-en",
+   "PublicationDateAndTime": "2004-03-05T00:00:00Z",
+   "Title": "Dengue fever in Indonesia - update"
+  },
+  {
+   "UrlName": "2004_03_04-en",
+   "PublicationDateAndTime": "2004-03-04T00:00:00Z",
+   "Title": "Yellow fever in Liberia - update"
+  },
+  {
+   "UrlName": "2004_03_02-en",
+   "PublicationDateAndTime": "2004-03-02T00:00:00Z",
+   "Title": "Avian influenza A(H5N1)- update 31: Situation (poultry) in Asia: need for a long-term response, comparison with previous outbreaks"
+  },
+  {
+   "UrlName": "2004_02_27-en",
+   "PublicationDateAndTime": "2004-02-27T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 30: Situation (human) in Thailand"
+  },
+  {
+   "UrlName": "2004DON135",
+   "PublicationDateAndTime": "2004-02-26T11:00:00Z",
+   "Title": "Nipah-like virus - Bangladesh"
+  },
+  {
+   "UrlName": "2004_02_26a-en",
+   "PublicationDateAndTime": "2004-02-26T00:00:00Z",
+   "Title": "Dengue fever in Indonesia"
+  },
+  {
+   "UrlName": "2004_02_25a-en",
+   "PublicationDateAndTime": "2004-02-25T00:00:00Z",
+   "Title": "Yellow fever in Liberia"
+  },
+  {
+   "UrlName": "2004_02_23-en",
+   "PublicationDateAndTime": "2004-02-23T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 29: Situation (human) in Viet Nam"
+  },
+  {
+   "UrlName": "2004_02_20-en",
+   "PublicationDateAndTime": "2004-02-20T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 28: Reports of infection in domestic cats (Thailand), Situation (human) in Thailand, Situation (poultry) in Japan and China"
+  },
+  {
+   "UrlName": "2004_02_19-en",
+   "PublicationDateAndTime": "2004-02-19T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 27: Situation (human) in Viet Nam"
+  },
+  {
+   "UrlName": "2004DON133",
+   "PublicationDateAndTime": "2004-02-18T11:00:00Z",
+   "Title": "Influenza A (H5N1) virus - Thailand, Viet Nam and Asian regions"
+  },
+  {
+   "UrlName": "2004_02_18a-en",
+   "PublicationDateAndTime": "2004-02-18T00:00:00Z",
+   "Title": "Recent outbreaks of cholera in Africa"
+  },
+  {
+   "UrlName": "2004_02_17-en",
+   "PublicationDateAndTime": "2004-02-17T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 25: Situation (human) in Viet Nam"
+  },
+  {
+   "UrlName": "2004_02_16-en",
+   "PublicationDateAndTime": "2004-02-16T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 24: Situation (human) in Viet Nam"
+  },
+  {
+   "UrlName": "2004_02_13-en",
+   "PublicationDateAndTime": "2004-02-13T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 23: Situation (human) in Thailand"
+  },
+  {
+   "UrlName": "2004_02_12a-en",
+   "PublicationDateAndTime": "2004-02-12T00:00:00Z",
+   "Title": "Avian influenza A(H5N1) - update 22: First data on patients from Viet Nam, Clinical data from Hong Kong 1997, Susceptibility of H5N1 viruses to antiviral drugs"
+  },
+  {
+   "UrlName": "2004_02_12-en",
+   "PublicationDateAndTime": "2004-02-12T00:00:00Z",
+   "Title": "Nipah-like virus in Bangladesh"
+  }
+ ]
+}

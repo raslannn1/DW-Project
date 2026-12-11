@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 128,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1997",
+   "value": 10383969,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1996",
+   "value": 10044852,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1995",
+   "value": 9714529,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1994",
+   "value": 9398258,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1993",
+   "value": 9100789,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1992",
+   "value": 8817633,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1991",
+   "value": 8546900,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1990",
+   "value": 8286059,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1989",
+   "value": 8034780,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1988",
+   "value": 7793748,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1987",
+   "value": 7561150,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1986",
+   "value": 7335811,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1985",
+   "value": 7118457,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1984",
+   "value": 6909971,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1983",
+   "value": 6708644,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1982",
+   "value": 6512732,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1981",
+   "value": 6322006,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1980",
+   "value": 6135971,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1979",
+   "value": 5955556,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1978",
+   "value": 5782932,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1977",
+   "value": 5619716,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1976",
+   "value": 5464962,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1975",
+   "value": 5317019,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1974",
+   "value": 5174953,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1973",
+   "value": 5037865,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1972",
+   "value": 4904845,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1971",
+   "value": 4776225,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1970",
+   "value": 4650275,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1969",
+   "value": 4525725,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1968",
+   "value": 4403637,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1967",
+   "value": 4283590,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1966",
+   "value": 4165544,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1965",
+   "value": 4049695,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1964",
+   "value": 3935814,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1963",
+   "value": 3823873,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1962",
+   "value": 3714520,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1961",
+   "value": 3608162,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NE",
+    "value": "Niger"
+   },
+   "countryiso3code": "NER",
+   "date": "1960",
+   "value": 3505050,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2025",
+   "value": 237527782,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2024",
+   "value": 232679478,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2023",
+   "value": 227882945,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2022",
+   "value": 223150896,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2021",
+   "value": 218529286,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2020",
+   "value": 213996181,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2019",
+   "value": 209485641,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2018",
+   "value": 204938755,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2017",
+   "value": 200254579,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2016",
+   "value": 195443700,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2015",
+   "value": 190671878,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2014",
+   "value": 185896915,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2013",
+   "value": 181049443,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2012",
+   "value": 176200625,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2011",
+   "value": 171379598,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2010",
+   "value": 166642886,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2009",
+   "value": 162049464,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2008",
+   "value": 157595014,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2007",
+   "value": 153267261,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2006",
+   "value": 149077334,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2005",
+   "value": 145017253,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2004",
+   "value": 141057045,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2003",
+   "value": 137202644,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2002",
+   "value": 133471989,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2001",
+   "value": 129862595,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "2000",
+   "value": 126382494,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1999",
+   "value": 123047320,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1998",
+   "value": 119846254,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1997",
+   "value": 116754792,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1996",
+   "value": 113754779,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1995",
+   "value": 110819428,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1994",
+   "value": 107935714,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1993",
+   "value": 105122069,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1992",
+   "value": 102372770,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1991",
+   "value": 99720162,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1990",
+   "value": 97120925,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1989",
+   "value": 94531014,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1988",
+   "value": 92020090,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1987",
+   "value": 89591716,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1986",
+   "value": 87235953,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1985",
+   "value": 84897973,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1984",
+   "value": 82526443,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1983",
+   "value": 80438260,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1982",
+   "value": 78378701,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1981",
+   "value": 76068103,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1980",
+   "value": 73764641,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1979",
+   "value": 71498242,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1978",
+   "value": 69326532,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1977",
+   "value": 67234590,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1976",
+   "value": 65258009,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1975",
+   "value": 63410815,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1974",
+   "value": 61679144,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1973",
+   "value": 60082139,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1972",
+   "value": 58601748,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1971",
+   "value": 57214684,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1970",
+   "value": 55893838,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1969",
+   "value": 54631914,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1968",
+   "value": 53432783,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1967",
+   "value": 52293065,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1966",
+   "value": 51188234,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1965",
+   "value": 50086764,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "NG",
+    "value": "Nigeria"
+   },
+   "countryiso3code": "NGA",
+   "date": "1964",
+   "value": 49012016,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

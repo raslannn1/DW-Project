@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 30,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1963",
+   "value": 546111213,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1962",
+   "value": 533162544,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1961",
+   "value": 520416897,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "T5",
+    "value": "South Asia (IDA & IBRD)"
+   },
+   "countryiso3code": "TSA",
+   "date": "1960",
+   "value": 507919318,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2025",
+   "value": 1321654217,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2024",
+   "value": 1289936286,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2023",
+   "value": 1258809472,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2022",
+   "value": 1228187451,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2021",
+   "value": 1198069722,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2020",
+   "value": 1168133785,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2019",
+   "value": 1138472475,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2018",
+   "value": 1109196428,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2017",
+   "value": 1080208893,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2016",
+   "value": 1052166739,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2015",
+   "value": 1024659421,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2014",
+   "value": 997426231,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2013",
+   "value": 970746312,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2012",
+   "value": 944523292,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2011",
+   "value": 919112234,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2010",
+   "value": 894259855,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2009",
+   "value": 869926373,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2008",
+   "value": 846224198,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2007",
+   "value": 823124982,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2006",
+   "value": 800828364,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2005",
+   "value": 779233636,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2004",
+   "value": 758237956,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2003",
+   "value": 737918076,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2002",
+   "value": 718276009,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2001",
+   "value": 699215347,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "2000",
+   "value": 680768792,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1999",
+   "value": 662922716,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1998",
+   "value": 645494313,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1997",
+   "value": 628567583,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1996",
+   "value": 612267246,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1995",
+   "value": 596081868,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1994",
+   "value": 580483156,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1993",
+   "value": 565251301,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1992",
+   "value": 549973046,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1991",
+   "value": 535328746,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1990",
+   "value": 521029972,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1989",
+   "value": 506724902,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1988",
+   "value": 492715455,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1987",
+   "value": 478911799,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1986",
+   "value": 465259300,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1985",
+   "value": 452014893,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1984",
+   "value": 439111854,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1983",
+   "value": 426709978,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1982",
+   "value": 414253738,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1981",
+   "value": 401671969,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1980",
+   "value": 389829761,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1979",
+   "value": 378570328,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1978",
+   "value": 367355255,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1977",
+   "value": 356821508,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1976",
+   "value": 347025940,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1975",
+   "value": 337373665,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1974",
+   "value": 327990755,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1973",
+   "value": 318869838,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1972",
+   "value": 310201919,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1971",
+   "value": 301997112,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1970",
+   "value": 293976226,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1969",
+   "value": 286170368,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1968",
+   "value": 278647329,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1967",
+   "value": 271416274,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1966",
+   "value": 264483132,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1965",
+   "value": 257787921,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1964",
+   "value": 251288504,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1963",
+   "value": 245034711,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1962",
+   "value": 239026415,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1961",
+   "value": 233241597,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZG",
+    "value": "Sub-Saharan Africa"
+   },
+   "countryiso3code": "SSF",
+   "date": "1960",
+   "value": 227706653,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2025",
+   "value": 1321531487,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2024",
+   "value": 1289814932,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2023",
+   "value": 1258689699,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2022",
+   "value": 1228067573,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2021",
+   "value": 1197970464,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2020",
+   "value": 1168035323,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2019",
+   "value": 1138374850,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2018",
+   "value": 1109099666,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2017",
+   "value": 1080113050,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2016",
+   "value": 1052072062,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2015",
+   "value": 1024566002,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2014",
+   "value": 997334872,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2013",
+   "value": 970656363,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2012",
+   "value": 944434989,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2011",
+   "value": 919024793,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2010",
+   "value": 894170085,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2009",
+   "value": 869839075,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2008",
+   "value": 846137242,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2007",
+   "value": 823039949,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2006",
+   "value": 800743764,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2005",
+   "value": 779150778,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2004",
+   "value": 758155481,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2003",
+   "value": 737835295,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2002",
+   "value": 718192286,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2001",
+   "value": 699134145,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "2000",
+   "value": 680687661,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "1999",
+   "value": 662842306,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "1998",
+   "value": 645415467,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "1997",
+   "value": 628490264,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "ZF",
+    "value": "Sub-Saharan Africa (excluding high income)"
+   },
+   "countryiso3code": "SSA",
+   "date": "1996",
+   "value": 612190829,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

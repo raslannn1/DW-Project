@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 35,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1991",
+   "value": 25987928,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1990",
+   "value": 25375810,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1989",
+   "value": 24754485,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1988",
+   "value": 24109536,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1987",
+   "value": 23443624,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1986",
+   "value": 22745499,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1985",
+   "value": 22008544,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1984",
+   "value": 21271969,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1983",
+   "value": 20558115,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1982",
+   "value": 19872348,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1981",
+   "value": 19220704,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1980",
+   "value": 18607174,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1979",
+   "value": 18036655,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1978",
+   "value": 17506974,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1977",
+   "value": 17015994,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1976",
+   "value": 16409170,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1975",
+   "value": 15678596,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1974",
+   "value": 15133502,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1973",
+   "value": 14771147,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1972",
+   "value": 14427072,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1971",
+   "value": 14098936,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1970",
+   "value": 13783719,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1969",
+   "value": 13475960,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1968",
+   "value": 13172614,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1967",
+   "value": 12876118,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1966",
+   "value": 12590069,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1965",
+   "value": 12365976,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1964",
+   "value": 12179813,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1963",
+   "value": 11982118,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1962",
+   "value": 11800771,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1961",
+   "value": 11628883,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "DZ",
+    "value": "Algeria"
+   },
+   "countryiso3code": "DZA",
+   "date": "1960",
+   "value": 11424922,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2025",
+   "value": 46029,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2024",
+   "value": 46765,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2023",
+   "value": 47521,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2022",
+   "value": 48342,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2021",
+   "value": 49225,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2020",
+   "value": 49761,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2019",
+   "value": 50209,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2018",
+   "value": 50908,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2017",
+   "value": 51586,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2016",
+   "value": 52245,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2015",
+   "value": 52878,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2014",
+   "value": 53466,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2013",
+   "value": 54006,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2012",
+   "value": 54489,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2011",
+   "value": 54895,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2010",
+   "value": 55228,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2009",
+   "value": 55528,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2008",
+   "value": 55828,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2007",
+   "value": 56113,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2006",
+   "value": 56374,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2005",
+   "value": 56617,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2004",
+   "value": 56818,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2003",
+   "value": 56971,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2002",
+   "value": 57062,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2001",
+   "value": 57053,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "2000",
+   "value": 56855,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1999",
+   "value": 56248,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1998",
+   "value": 55334,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1997",
+   "value": 54362,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1996",
+   "value": 53353,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1995",
+   "value": 52316,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1994",
+   "value": 51251,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1993",
+   "value": 50159,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1992",
+   "value": 49038,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1991",
+   "value": 47882,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1990",
+   "value": 46640,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1989",
+   "value": 45191,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1988",
+   "value": 43615,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1987",
+   "value": 42072,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1986",
+   "value": 40571,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1985",
+   "value": 39103,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1984",
+   "value": 37667,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1983",
+   "value": 36271,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1982",
+   "value": 34909,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1981",
+   "value": 33584,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1980",
+   "value": 32403,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1979",
+   "value": 31611,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1978",
+   "value": 31076,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1977",
+   "value": 30521,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1976",
+   "value": 29959,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1975",
+   "value": 29390,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1974",
+   "value": 28875,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1973",
+   "value": 28436,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1972",
+   "value": 27995,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1971",
+   "value": 27533,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1970",
+   "value": 27026,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1969",
+   "value": 26375,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1968",
+   "value": 25614,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1967",
+   "value": 24863,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1966",
+   "value": 24136,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1965",
+   "value": 23406,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1964",
+   "value": 22673,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1963",
+   "value": 21966,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1962",
+   "value": 21298,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1961",
+   "value": 20666,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AS",
+    "value": "American Samoa"
+   },
+   "countryiso3code": "ASM",
+   "date": "1960",
+   "value": 20133,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AD",
+    "value": "Andorra"
+   },
+   "countryiso3code": "AND",
+   "date": "2025",
+   "value": 82904,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "AD",
+    "value": "Andorra"
+   },
+   "countryiso3code": "AND",
+   "date": "2024",
+   "value": 81938,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

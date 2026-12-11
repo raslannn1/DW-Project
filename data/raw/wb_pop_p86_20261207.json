@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 86,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1973",
+   "value": 94781,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1972",
+   "value": 92619,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1971",
+   "value": 90466,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1970",
+   "value": 88365,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1969",
+   "value": 86404,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1968",
+   "value": 84563,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1967",
+   "value": 82719,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1966",
+   "value": 80844,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1965",
+   "value": 78932,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1964",
+   "value": 77008,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1963",
+   "value": 75095,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1962",
+   "value": 73192,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1961",
+   "value": 71311,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GU",
+    "value": "Guam"
+   },
+   "countryiso3code": "GUM",
+   "date": "1960",
+   "value": 69525,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2025",
+   "value": 18687881,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2024",
+   "value": 18406359,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2023",
+   "value": 18124838,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2022",
+   "value": 17847877,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2021",
+   "value": 17598650,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2020",
+   "value": 17357325,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2019",
+   "value": 17103803,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2018",
+   "value": 16845685,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2017",
+   "value": 16567357,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2016",
+   "value": 16268760,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2015",
+   "value": 15971743,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2014",
+   "value": 15681725,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2013",
+   "value": 15387337,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2012",
+   "value": 15089647,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2011",
+   "value": 14792126,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2010",
+   "value": 14500112,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2009",
+   "value": 14215611,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2008",
+   "value": 13935174,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2007",
+   "value": 13652040,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2006",
+   "value": 13367459,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2005",
+   "value": 13087629,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2004",
+   "value": 12807402,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2003",
+   "value": 12525842,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2002",
+   "value": 12246915,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2001",
+   "value": 11969422,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "2000",
+   "value": 11697592,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1999",
+   "value": 11422965,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1998",
+   "value": 11139145,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1997",
+   "value": 10857754,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1996",
+   "value": 10583526,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1995",
+   "value": 10312996,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1994",
+   "value": 10043718,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1993",
+   "value": 9779761,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1992",
+   "value": 9522266,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1991",
+   "value": 9272584,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1990",
+   "value": 9024773,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1989",
+   "value": 8775546,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1988",
+   "value": 8532099,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1987",
+   "value": 8296485,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1986",
+   "value": 8070818,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1985",
+   "value": 7849693,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1984",
+   "value": 7630682,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1983",
+   "value": 7419642,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1982",
+   "value": 7240241,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1981",
+   "value": 7075648,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1980",
+   "value": 6900212,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1979",
+   "value": 6727797,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1978",
+   "value": 6561534,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1977",
+   "value": 6401515,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1976",
+   "value": 6262404,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1975",
+   "value": 6128731,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1974",
+   "value": 5981197,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1973",
+   "value": 5831631,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1972",
+   "value": 5682833,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1971",
+   "value": 5538355,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1970",
+   "value": 5396966,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1969",
+   "value": 5257081,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1968",
+   "value": 5118111,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1967",
+   "value": 4978862,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1966",
+   "value": 4840958,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1965",
+   "value": 4704965,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1964",
+   "value": 4571109,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1963",
+   "value": 4440264,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1962",
+   "value": 4312044,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1961",
+   "value": 4186201,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GT",
+    "value": "Guatemala"
+   },
+   "countryiso3code": "GTM",
+   "date": "1960",
+   "value": 4063655,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2025",
+   "value": 15099727,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2024",
+   "value": 14754785,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2023",
+   "value": 14405468,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2022",
+   "value": 14055137,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2021",
+   "value": 13710513,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2020",
+   "value": 13371183,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2019",
+   "value": 13034346,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2018",
+   "value": 12704774,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2017",
+   "value": 12385659,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2016",
+   "value": 12073030,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2015",
+   "value": 11767070,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2014",
+   "value": 11472924,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2013",
+   "value": 11191873,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2012",
+   "value": 10921581,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2011",
+   "value": 10656810,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2010",
+   "value": 10396086,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2009",
+   "value": 10143534,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2008",
+   "value": 9898870,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2007",
+   "value": 9662281,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "GN",
+    "value": "Guinea"
+   },
+   "countryiso3code": "GIN",
+   "date": "2006",
+   "value": 9441171,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

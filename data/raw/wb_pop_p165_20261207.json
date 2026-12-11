@@ -1,0 +1,1612 @@
+[
+ {
+  "page": 165,
+  "pages": 176,
+  "per_page": 100,
+  "total": 17556,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1993",
+   "value": 4032407,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1992",
+   "value": 3944689,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1991",
+   "value": 3855894,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1990",
+   "value": 3760562,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1989",
+   "value": 3662459,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1988",
+   "value": 3559363,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1987",
+   "value": 3452731,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1986",
+   "value": 3347809,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1985",
+   "value": 3247534,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1984",
+   "value": 3154079,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1983",
+   "value": 3067534,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1982",
+   "value": 2985557,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1981",
+   "value": 2907187,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1980",
+   "value": 2832203,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1979",
+   "value": 2760358,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1978",
+   "value": 2691088,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1977",
+   "value": 2623948,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1976",
+   "value": 2558521,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1975",
+   "value": 2494570,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1974",
+   "value": 2432028,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1973",
+   "value": 2370919,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1972",
+   "value": 2311430,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1971",
+   "value": 2253119,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1970",
+   "value": 2195616,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1969",
+   "value": 2139024,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1968",
+   "value": 2083069,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1967",
+   "value": 2027403,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1966",
+   "value": 1971737,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1965",
+   "value": 1915916,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1964",
+   "value": 1859997,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1963",
+   "value": 1804272,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1962",
+   "value": 1749214,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1961",
+   "value": 1695400,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TM",
+    "value": "Turkmenistan"
+   },
+   "countryiso3code": "TKM",
+   "date": "1960",
+   "value": 1643457,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2025",
+   "value": 46855,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2024",
+   "value": 46535,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2023",
+   "value": 46198,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2022",
+   "value": 45847,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2021",
+   "value": 45243,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2020",
+   "value": 44386,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2019",
+   "value": 43166,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2018",
+   "value": 41559,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2017",
+   "value": 39913,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2016",
+   "value": 38315,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2015",
+   "value": 36605,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2014",
+   "value": 35050,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2013",
+   "value": 33653,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2012",
+   "value": 32127,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2011",
+   "value": 30846,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2010",
+   "value": 29739,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2009",
+   "value": 28588,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2008",
+   "value": 27427,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2007",
+   "value": 26270,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2006",
+   "value": 25123,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2005",
+   "value": 23988,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2004",
+   "value": 22856,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2003",
+   "value": 21727,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2002",
+   "value": 20597,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2001",
+   "value": 19576,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "2000",
+   "value": 18730,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1999",
+   "value": 17959,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1998",
+   "value": 17212,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1997",
+   "value": 16482,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1996",
+   "value": 15765,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1995",
+   "value": 15052,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1994",
+   "value": 14344,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1993",
+   "value": 13648,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1992",
+   "value": 12970,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1991",
+   "value": 12305,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1990",
+   "value": 11688,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1989",
+   "value": 11193,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1988",
+   "value": 10775,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1987",
+   "value": 10361,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1986",
+   "value": 9941,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1985",
+   "value": 9521,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1984",
+   "value": 9107,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1983",
+   "value": 8697,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1982",
+   "value": 8297,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1981",
+   "value": 7908,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1980",
+   "value": 7564,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1979",
+   "value": 7306,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1978",
+   "value": 7083,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1977",
+   "value": 6864,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1976",
+   "value": 6660,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1975",
+   "value": 6463,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1974",
+   "value": 6273,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1973",
+   "value": 6090,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1972",
+   "value": 5915,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1971",
+   "value": 5754,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1970",
+   "value": 5667,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1969",
+   "value": 5652,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1968",
+   "value": 5656,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1967",
+   "value": 5657,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1966",
+   "value": 5654,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1965",
+   "value": 5658,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1964",
+   "value": 5657,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1963",
+   "value": 5647,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1962",
+   "value": 5636,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1961",
+   "value": 5622,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.TOTL",
+    "value": "Population, total"
+   },
+   "country": {
+    "id": "TC",
+    "value": "Turks and Caicos Islands"
+   },
+   "countryiso3code": "TCA",
+   "date": "1960",
+   "value": 5599,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]
