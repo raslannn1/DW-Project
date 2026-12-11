@@ -1,0 +1,5 @@
+stage,step,column,rule,rows_affected,example
+dates,parse_dates,pub_date,"formats ['%d %B %Y', 'ISO8601'] -> UTC",3200,all parsed
+dates,reject_invalid_date,pub_date,no explicit format matched,0,
+dates,reject_future,pub_date,date after now (UTC),0,
+dates,reject_out_of_window,pub_date,outside 2020-01-01..2026-12-11,2818,

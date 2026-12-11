@@ -1,0 +1,3 @@
+stage,step,column,rule,rows_affected,example
+transform,aggregate_country_week,n_reports,distinct reports per country/ISO week/disease,5,338 report-country rows -> 333 country-week-disease rows
+transform,pivot_wide,disease,"one column per focus disease ['cholera', 'measles', 'dengue', 'mpox'] + other",332,
