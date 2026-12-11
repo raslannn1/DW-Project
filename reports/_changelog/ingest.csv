@@ -1,0 +1,3 @@
+stage,step,column,rule,rows_affected,example
+ingest,dedupe_listing,url,one row per article URL,0,
+ingest,fill_dates_from_article,date_raw,open article page when listing has no date,0,

@@ -1,0 +1,20 @@
+{
+ "n_listing_items": 3200,
+ "n_wb": 296,
+ "n_gho": 234,
+ "n_titles_multi_country": 23,
+ "n_rows_after_explode": 348,
+ "n_parse_rejected": 61,
+ "n_cleaned_rows": 338,
+ "n_clean_rejected": 10,
+ "n_fuzzy_matches": 0,
+ "n_dated_rows": 347,
+ "n_dates_rejected": 2818,
+ "n_weekly_long": 333,
+ "n_weekly_wide": 332,
+ "n_final_rows": 332,
+ "n_final_cols": 18,
+ "n_articles_in_window": 382,
+ "n_pop": 261,
+ "n_gho_ind": 10270
+}

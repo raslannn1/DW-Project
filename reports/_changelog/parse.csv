@@ -1,0 +1,8 @@
+stage,step,column,rule,rows_affected,example
+parse,split_title,title,split on first dash -> disease | countries,382,Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo
+parse,explode_multi_country,country_raw,one row per country named in title,27,23 titles name >1 country: 382 items -> 348 rows (+27)
+parse,tight_hyphen_fallback,title,no spaced dash -> split at tight hyphen 'Disease-Country',9,
+parse,comma_fallback,title,no dash found -> split at first comma (newer WHO title style),8,
+parse,reject_title,title,title could not be split: non_country,27,
+parse,reject_title,title,title could not be split: multi_country_unspecified,18,
+parse,reject_title,title,title could not be split: no_separator,16,
